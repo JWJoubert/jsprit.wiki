@@ -6,5 +6,5 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - VRP with heterogeneous fleet
 - Time-dependent VRP
 
-To get a brief introduction of how jsprit can be installed see [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started). A [Simple Example](https://github.com/jsprit/jsprit/wiki/Example) introduces you to the basic concept of jsprit. Here you learn how to setup a problem, define and run an algorithm and analyse the discovered solution. Algorithms can be configured via and xml-file. To see how this works out visit: [Configure Algorithm]().
+To get a brief introduction of how jsprit can be installed see [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started). A [Simple Example](https://github.com/jsprit/jsprit/wiki/Example) introduces you to the basic concept of jsprit. Here you learn how to setup a problem, define and run an algorithm and analyse the discovered solution. Algorithms can be configured via and xml-file. To see how this works out visit: [Configure Algorithm](https://github.com/jsprit/jsprit/wiki/Configure-Algorithm). To get a more detailled description of the modules and its dependencies visit: [Modules](https://github.com/jsprit/jsprit/wiki/Modules).
 
