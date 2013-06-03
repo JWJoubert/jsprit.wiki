@@ -5,3 +5,5 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - [VRP with time windows](http://neo.lcc.uma.es/vrp/vrp-flavors/vrp-with-time-windows/)
 - VRP with heterogeneous fleet
 - Time-dependent VRP
+
+To get to know how jsprit can be installed see: [Getting Started](
