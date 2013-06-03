@@ -6,5 +6,5 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - VRP with heterogeneous fleet
 - Time-dependent VRP
 
-To get to know how jsprit can be installed see: [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
+To get a brief introduction of how jsprit can be installed see [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started).
 
