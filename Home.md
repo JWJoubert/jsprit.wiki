@@ -16,6 +16,10 @@ introduces you to the basic concept of jsprit. Here you learn how to setup a pro
 
 ## [Configure Algorithm](https://github.com/jsprit/jsprit/wiki/Configure-Algorithm) 
 
-To get a more detailled description of the modules and its dependencies visit: [Modules](https://github.com/jsprit/jsprit/wiki/Modules). The implemented algorithms are inspired by various researchers. Learn who inspired jsprit and understand the [Basic Concepts of Algorithms](https://github.com/jsprit/jsprit/wiki/Basic-Concepts-of-Algorithms).<br/>
+To get a more detailled description of the modules and its dependencies visit: 
+
+## [Modules](https://github.com/jsprit/jsprit/wiki/Modules)
+
+. The implemented algorithms are inspired by various researchers. Learn who inspired jsprit and understand the [Basic Concepts of Algorithms](https://github.com/jsprit/jsprit/wiki/Basic-Concepts-of-Algorithms).<br/>
 You might well be interested in network-based vehicle routing problems. [Learn how](https://github.com/jsprit/jsprit/wiki/MATSim) you can unlock a powerful multi-agent transport simulator called [MATSim](http://www.matsim.org/). It gives you a whole new range of instruments to solve and analyse realistic routing problems.
 
