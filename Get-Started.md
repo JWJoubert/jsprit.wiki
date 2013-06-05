@@ -1,6 +1,19 @@
-jsprit is hosted in this repository:
+jsprit is a multi-module project and consist of:
+- jsprit-core
+- jsprit-analysis
+- jsprit-instances
+- jsprit-examples
+
+It is hosted in this repository:
 
 [git://github.com/jsprit/mvn-rep.git](git://github.com/jsprit/mvn-rep.git)
+
+To use one of these modules, add the following lines to your pom. The repository to tell maven where to 
+find the dependency:
+
+
+and the artifact-dependency itself:
+
 
 
 
