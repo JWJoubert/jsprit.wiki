@@ -6,9 +6,9 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - VRP with heterogeneous fleet
 - Time-dependent VRP
 
-## [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
+## [Get Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 
-setting up jsprit and the like ...
+Getting jsprit and the like ...
 
 ## [Simple Example](https://github.com/jsprit/jsprit/wiki/Example) 
 
