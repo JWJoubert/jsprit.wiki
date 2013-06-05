@@ -26,7 +26,7 @@ Build the code for your own (to develop it).
 
 
 ## About
-The jsprit-project is initiated, created and maintained by Stefan Schröder. It is motivated by two issues. Firstly, there is an almost endless list of papers and algorithms to tackle vehicle routing problems, **BUT** there is (as far as I know) almost no open-source implentation of one of these thousands alogrithms. Secondly, it is motivated by my phd-project at [KIT](http://www.kit.edu/english/index.php) where I use vehicle routing algorithms as tool to solve behavioural models of freight agents to assess (freight) transport policy measures. 
+The jsprit-project is initiated, created and maintained by Stefan Schröder. It is motivated by two issues. Firstly, there is an almost endless list of papers and algorithms to tackle vehicle routing problems, **BUT** there is (as far as I know) almost no open-source implentation of one of these thousands alogrithms. Secondly, it is motivated by my phd-project at [KIT](http://www.kit.edu/english/index.php) where I apply vehicle routing algorithms to solve behavioural models of freight agents to assess (freight) transport policy measures. 
 
 It is inspired by my research group at [KIT-ECON](http://netze.econ.kit.edu/), and by an awesome open-source project called [MATSim](www.matsim.org) and its developers.
 
