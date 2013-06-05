@@ -10,6 +10,9 @@ It is hosted in this repository:
 
 To use one of these modules, add the following lines to your pom. At first, the repository to tell maven where to find the module-artifact:
 
+<pre><code>
+&lt;repository&gt;
+</code></pre>
 
 and the artifact-dependency itself:
 
