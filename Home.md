@@ -19,3 +19,7 @@ Illustrates you to the basic concept of jsprit. You learn how to setup a problem
 ## [Building jsprit](https://github.com/jsprit/jsprit/wiki/Building-jsprit-with-maven) 
 
 Build the code for your own (to develop it).
+
+## Creator
+Created and maintained by Stefan Schröder.
+Email: 4sschroeder@gmail.com
