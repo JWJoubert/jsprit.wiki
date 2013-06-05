@@ -8,7 +8,7 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 
 ## [Get Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 
-Getting jsprit and the like ...
+Setting up jsprit and the like.
 
 ## [Simple Example](https://github.com/jsprit/jsprit/wiki/Example) 
 
