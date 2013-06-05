@@ -1,4 +1,4 @@
-jsprit is a multi-module project and consist of:
+jsprit is a multi-module project and consists of:
 - jsprit-core
 - jsprit-analysis
 - jsprit-instances
