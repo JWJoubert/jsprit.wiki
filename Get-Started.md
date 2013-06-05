@@ -28,7 +28,7 @@ and the artifact-dependency itself:
 <pre><code>&lt;dependency&gt;
    &lt;groupId&gt;jsprit&lt;/groupId&gt;
    &lt;artifactId&gt;${module-name}&lt;/artifactId&gt;
-   &lt;version&gt;${module-name}&lt;/version&gt;
+   &lt;version&gt;${version}&lt;/version&gt;
 &lt;/dependency&gt;
 </code></pre>
 
