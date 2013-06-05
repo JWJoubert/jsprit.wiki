@@ -8,23 +8,22 @@ It is hosted in this repository:
 
 [https://github.com/jsprit/mvn-rep](https://github.com/jsprit/mvn-rep.git)
 
-To use one of these modules, add the following lines to your pom. At first, the repository to tell maven where to find the module-artifact:
+To use one of these modules, add the following lines to your pom. At first, the repository to tell maven where to find the module-artifact. If you want to use snapshots, add
 
-Snapshots:
 <pre><code>&lt;repository&gt;
    &lt;id&gt;jsprit-snapshots&lt;/id&gt;
    &lt;url&gt;https://github.com/jsprit/mvn-rep/raw/master/snapshots&lt;/url&gt;
 &lt;/repository&gt;
 </code></pre>
 
-Releases:
+and for releases, add
 <pre><code>&lt;repository&gt;
    &lt;id&gt;jsprit-releases&lt;/id&gt;
    &lt;url&gt;https://github.com/jsprit/mvn-rep/raw/master/releases&lt;/url&gt;
 &lt;/repository&gt;
 </code></pre>
 
-and the artifact-dependency itself:
+Now add tell maven how to identify the module-artifact in this repository by adding the artifact-dependency itself:
 <pre><code>&lt;dependency&gt;
    &lt;groupId&gt;jsprit&lt;/groupId&gt;
    &lt;artifactId&gt;${module-name}&lt;/artifactId&gt;
