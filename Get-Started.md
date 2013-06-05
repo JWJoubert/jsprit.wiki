@@ -40,6 +40,7 @@ For example, if you want to use the release v0.0.1 of jsprit-core, add:
 &lt;/dependency&gt;
 </code></pre>
 
+Now, jsprit has been setup, show me a [simple example]().
 
 
 
