@@ -24,6 +24,9 @@ If you want to contribute (which would be great) or customize jsprit, build it f
 
 Build the code for your own (to develop it).
 
+## [Releases](https://github.com/jsprit/jsprit/wiki/Releases)
+
+Gives you an overview of the releases.
 
 ## About
 The jsprit-project is initiated, created and maintained by Stefan Schröder. It is motivated by two issues. 
