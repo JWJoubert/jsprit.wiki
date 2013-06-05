@@ -22,4 +22,5 @@ Build the code for your own (to develop it).
 
 ## Creator
 Created and maintained by Stefan Schröder.
+
 Email: 4sschroeder@gmail.com
