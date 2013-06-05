@@ -8,7 +8,7 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 
 Modifying the algorithms and visualising the discovered solutions is as easy and handy as reading classical VRP instances to benchmark your algorithm.
 
-## [Get Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
+## [Get Started](https://github.com/jsprit/jsprit/wiki/Get-Started)
 
 Setting up jsprit and the like.
 
