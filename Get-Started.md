@@ -10,8 +10,10 @@ It is hosted in this repository:
 
 To use one of these modules, add the following lines to your pom. At first, the repository to tell maven where to find the module-artifact:
 
-<pre><code>
-&lt;repository&gt;
+<pre><code>&lt;repository&gt;
+   <id>jsprit-snapshots</id>
+   <url>https://github.com/jsprit/mvn-repo/raw/master/snapshots</url>
+&lt;/repository&gt;
 </code></pre>
 
 and the artifact-dependency itself:
