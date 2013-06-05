@@ -25,6 +25,21 @@ Releases:
 </code></pre>
 
 and the artifact-dependency itself:
+<pre><code>&lt;dependency&gt;
+   &lt;groupId&gt;jsprit&lt;/groupId&gt;
+   &lt;artifactId&gt;${module-name}&lt;/artifactId&gt;
+   &lt;version&gt;${module-name}&lt;/version&gt;
+&lt;/dependency&gt;
+</code></pre>
+
+For example, if you want to use the release v0.0.1 of jsprit-core, add:
+<pre><code>&lt;dependency&gt;
+   &lt;groupId&gt;jsprit&lt;/groupId&gt;
+   &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
+   &lt;version&gt;0.0.1&lt;/version&gt;
+&lt;/dependency&gt;
+</code></pre>
+
 
 
 
