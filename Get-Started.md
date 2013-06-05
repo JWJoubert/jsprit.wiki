@@ -13,7 +13,7 @@ To use one of these modules, add the following lines to your pom. At first, the 
 Snapshots:
 <pre><code>&lt;repository&gt;
    &lt;id&gt;jsprit-snapshots&lt;/id&gt;
-   &lt;url&gt;https://github.com/jsprit/mvn-rep/raw/master/snapshots&lt;/url&gt;
+   &lt;url&gt;git://github.com/jsprit/mvn-rep/raw/master/snapshots&lt;/url&gt;
 &lt;/repository&gt;
 </code></pre>
 
