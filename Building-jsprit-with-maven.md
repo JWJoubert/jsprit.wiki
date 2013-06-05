@@ -2,7 +2,7 @@ Go to the directory where you want to have your local jsprit-repository and clon
 
 <kbd>git clone https://github.com/jsprit/jsprit.git</kbd>
 
-Go to the folder jsprit-project
+Go to the folder jsprit-project (containing the parent pom for jsprit-modules)
 
 <kbd>cd jsprit-project</kbd>
 
