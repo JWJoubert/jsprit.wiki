@@ -18,7 +18,7 @@ Illustrates you to the basic concept of jsprit. You learn how to setup a problem
 
 ## Contributions
 
-If you want to contribute (which is always welcome) or customize jsprit, build it for your own.
+If you want to contribute (which would be great) or customize jsprit, build it for your own.
 
 ## [Building jsprit](https://github.com/jsprit/jsprit/wiki/Building-jsprit-with-maven) 
 
