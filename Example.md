@@ -27,8 +27,12 @@ Service service4 = Service.Builder.newInstance("4", 1).setCoord(Coordinate.newIn
 </code></pre>
 
 Put vehicles and services together to setup the problem.
-<pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
-vrpBuilder.addVehicle(vehicle);		vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
+<pre><code>/*
+ * again define a builder to build the VehicleRoutingProblem
+ */
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+vrpBuilder.addVehicle(vehicle);
+vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
 VehicleRoutingProblem problem = vrpBuilder.build();
 </pre></code>
 
