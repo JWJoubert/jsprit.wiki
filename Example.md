@@ -56,3 +56,7 @@ Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions(
  */
 VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 </code></pre>
+Write out problem and solution (for analysis or later use in another algorithm)
+<pre><code>new VrpXMLWriter(problem, solutions).write("output/problem-with-solution.xml");
+</code></pre>
+
