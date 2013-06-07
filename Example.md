@@ -55,4 +55,4 @@ Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions(
  * use helper to get the best 
  */
 VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
-
+</code></pre>
