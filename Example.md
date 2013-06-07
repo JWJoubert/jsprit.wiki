@@ -1,3 +1,3 @@
-Let us assume the following problem:
+Assume the following problem:
 
 
