@@ -39,7 +39,7 @@ For example, if you want to use the release v0.0.2 of jsprit-core, add:
 &lt;/dependency&gt;
 </code></pre>
 
-Go ahead and show me a [simple example](https://github.com/jsprit/jsprit/wiki/Example) of how to setup a vehicle routing problem, create an algorithm, solve the problem and visualise the solution.
+Go ahead and show me a [simple example](https://github.com/jsprit/jsprit/wiki/Example) of how to setup and solve a vehicle routing problem.
 
 
 
