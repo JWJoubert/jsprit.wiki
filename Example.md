@@ -80,4 +80,5 @@ routes
 
 or even plot the results with
 <code>SolutionPlotter.plotSolutionAsPNG(problem, bestSolution, "output/solution.png", "solution");</code>
+
 which results in [solution.png]()
