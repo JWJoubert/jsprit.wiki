@@ -13,8 +13,17 @@ VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance("vehicle"
 vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
+</code></pre>
 
-
+Define the deliveries now by coding
+<pre><code>/*
+ * build services at the required locations, each with a capacity-demand of 1.
+ * Note, that the builder allows chaining with makes building fun
+ */
+Service service1 = Service.Builder.newInstance("1", 1).setCoord(Coordinate.newInstance(5, 7)).build();
+Service service2 = Service.Builder.newInstance("2", 1).setCoord(Coordinate.newInstance(5, 13)).build();
+Service service3 = Service.Builder.newInstance("3", 1).setCoord(Coordinate.newInstance(15, 7)).build();
+Service service4 = Service.Builder.newInstance("4", 1).setCoord(Coordinate.newInstance(15, 13)).build();
 </code></pre>
 
 
