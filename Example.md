@@ -40,6 +40,6 @@ vrpBuilder.addService(service1).addService(service2).addService(service3).addSer
  */
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
-
+To solve it an algorithms needs to be defined. Here, an out-of-the-box algorithm is used which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
 
 
