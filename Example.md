@@ -59,4 +59,7 @@ VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 Write out problem and solution (for analysis or later use in another algorithm)
 <pre><code>new VrpXMLWriter(problem, solutions).write("output/problem-with-solution.xml");
 </code></pre>
-wich gives you this: [problem-with-solution.xml](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem-with-solution.xml).
+which looks like this: [problem-with-solution.xml](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem-with-solution.xml).
+Or print the results to the console concisely:
+<pre><output>sfjsj
+</output></pre>
