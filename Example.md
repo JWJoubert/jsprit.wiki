@@ -62,8 +62,11 @@ Write out problem and solution (for analysis or later use in another algorithm)
 <pre><code>new VrpXMLWriter(problem, solutions).write("output/problem-with-solution.xml");
 </code></pre>
 which looks like this: [problem-with-solution.xml](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem-with-solution.xml).
+
 Or print the results to the console concisely:
+
 <code>SolutionPrinter.print(bestSolution);</code>
+
 which results in
 <pre><output>[costs=35.3238075793812]
 [#vehicles=2]
