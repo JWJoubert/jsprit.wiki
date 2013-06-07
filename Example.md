@@ -6,7 +6,15 @@ To setup the scene, assume the following problem. We can employ one vehicle(-typ
 VehicleType.Builder vehicleTypeBuilder = VehicleImpl.VehicleType.Builder.newInstance("vehicleType",2);
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
-//get a vehicle
+/*
+ *get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
+ */
+VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance("vehicle");
+vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
+vehicleBuilder.setType(vehicleType); 
+Vehicle vehicle = vehicleBuilder.build();
+
+
 </code></pre>
 
 
