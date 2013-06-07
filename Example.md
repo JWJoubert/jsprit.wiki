@@ -71,7 +71,7 @@ which results in
 <pre><output>[costs=35.3238075793812]
 [#vehicles=2]
 </output></pre>
-or use the verbose-level instead
+or use the verbose-level instead given you a more detailed view on the solution
 
 <code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
 
