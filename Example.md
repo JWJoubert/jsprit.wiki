@@ -15,7 +15,7 @@ vehicleBuilder.setType(vehicleType);
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
 
-Define the deliveries now by coding
+Define the deliveries now by coding:
 <pre><code>/*
  * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
  * Note, that the builder allows chaining with makes building fun
@@ -26,7 +26,12 @@ Service service3 = Service.Builder.newInstance("3", 1).setCoord(Coordinate.newIn
 Service service4 = Service.Builder.newInstance("4", 1).setCoord(Coordinate.newInstance(15, 13)).build();
 </code></pre>
 
-
+Put vehicles and services together to setup the problem.
+<pre><code>
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+vrpBuilder.addVehicle(vehicle);		vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
+VehicleRoutingProblem problem = vrpBuilder.build();
+</pre></code>
 
 
 
