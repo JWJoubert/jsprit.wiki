@@ -7,7 +7,7 @@ VehicleType.Builder vehicleTypeBuilder = VehicleImpl.VehicleType.Builder.newInst
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
 /*
- *get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
+ * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
  */
 VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance("vehicle");
 vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
@@ -34,7 +34,7 @@ VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInst
 vrpBuilder.addVehicle(vehicle);
 vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
 VehicleRoutingProblem problem = vrpBuilder.build();
-</pre></code>
+</code></pre>
 
 
 
