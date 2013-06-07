@@ -2,6 +2,10 @@ Go to the directory where you want to have your local jsprit-repository and chec
 
 <kbd>git clone https://github.com/jsprit/jsprit.git</kbd>
 
+go to folder jsprit
+
+<kbd>cd jsprit</kbd>
+
 and compile
 
 <kbd>mvn compile</kbd>
