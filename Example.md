@@ -84,4 +84,4 @@ or even plot the results with
 
 <code>SolutionPlotter.plotSolutionAsPNG(problem, bestSolution, "output/solution.png", "solution");</code>
 
-and you get this [solution.png](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solution.png).
+and you get [solution.png](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solution.png).
