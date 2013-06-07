@@ -33,6 +33,11 @@ Put vehicles and services together to setup the problem.
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 vrpBuilder.addVehicle(vehicle);
 vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
+/*
+ * uild the problem
+ * by default, the problem is specified such that FleetSize is INFINITE, i.e. an infinite number of 
+ * the defined vehicles can be used to solve the problem
+ */
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
