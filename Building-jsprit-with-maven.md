@@ -2,7 +2,7 @@ Go to the directory where you want to have your local jsprit-repository and chec
 
 <kbd>git clone https://github.com/jsprit/jsprit.git</kbd>
 
-go to folder jsprit
+change into the base directory jsprit
 
 <kbd>cd jsprit</kbd>
 
