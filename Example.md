@@ -1,4 +1,4 @@
 Assume the following problem:
-![my-image](https://github.com/jsprit/misc-rep/blob/master/wiki-images/problem.png)
+![my-image](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem.png)
 
 
