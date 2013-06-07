@@ -67,7 +67,7 @@ which results in
 [#vehicles=2]
 </output></pre>
 or use the verbose-level such as:
-<code><code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
+<code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
 resulting in:
 <pre><output>[costs=35.3238075793812]
 [#vehicles=2]
@@ -78,3 +78,6 @@ routes
 [transport=17.6619037896906][activity=0.0][vehicle=0.0][driver=0.0][other=0.0]
 </output></pre>
 
+or even plot the results with
+<code>SolutionPlotter.plotSolutionAsPNG(problem, bestSolution, "output/solution.png", "solution");</code>
+which results in [solution.png]()
