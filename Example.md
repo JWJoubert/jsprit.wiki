@@ -17,7 +17,7 @@ Vehicle vehicle = vehicleBuilder.build();
 
 Define the deliveries now by coding
 <pre><code>/*
- * build services at the required locations, each with a capacity-demand of 1.
+ * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
  * Note, that the builder allows chaining with makes building fun
  */
 Service service1 = Service.Builder.newInstance("1", 1).setCoord(Coordinate.newInstance(5, 7)).build();
