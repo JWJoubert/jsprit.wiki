@@ -63,7 +63,7 @@ Write out problem and solution (for analysis or later use in another algorithm)
 </code></pre>
 which looks like this: [problem-with-solution.xml](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem-with-solution.xml).
 
-Or print the results to the console concisely:
+Or print the results to the console concisely with
 
 <code>SolutionPrinter.print(bestSolution);</code>
 
@@ -71,8 +71,10 @@ which results in
 <pre><output>[costs=35.3238075793812]
 [#vehicles=2]
 </output></pre>
-or use the verbose-level such as:
+or use the verbose-level instead
+
 <code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
+
 resulting in:
 <pre><output>[costs=35.3238075793812]
 [#vehicles=2]
