@@ -40,6 +40,19 @@ vrpBuilder.addService(service1).addService(service2).addService(service3).addSer
  */
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
-To solve it an algorithms needs to be defined. Here, an out-of-the-box algorithm is used which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
+To solve it define an algorithms. Here, an out-of-the-box algorithm is used which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
+<pre><code>/*
+* get the algorithm out-of-the-box. 
+*/
+VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(problem);		
 
+/*
+* and search a solution which returns a collection of solution (here only one solution is in the collection)
+*/
+Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions();
+	
+/*
+ * use helper to get the best 
+ */
+VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 
