@@ -61,5 +61,20 @@ Write out problem and solution (for analysis or later use in another algorithm)
 </code></pre>
 which looks like this: [problem-with-solution.xml](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem-with-solution.xml).
 Or print the results to the console concisely:
-<pre><output>sfjsj
+<code>SolutionPrinter.print(bestSolution);</code>
+which results in
+<pre><output>[costs=35.3238075793812]
+[#vehicles=2]
 </output></pre>
+or use the verbose-level such as:
+<code><code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
+resulting in:
+<pre><output>[costs=35.3238075793812]
+[#vehicles=2]
+routes
+[route=1][departureTime=0.0[total=17.6619037896906]
+[transport=17.6619037896906][activity=0.0][vehicle=0.0][driver=0.0][other=0.0]
+[route=2][departureTime=0.0[total=17.6619037896906]
+[transport=17.6619037896906][activity=0.0][vehicle=0.0][driver=0.0][other=0.0]
+</output></pre>
+
