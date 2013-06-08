@@ -68,9 +68,9 @@ Or print the results to the console concisely with
 <code>SolutionPrinter.print(bestSolution);</code>
 
 which results in
-<pre><output>[costs=35.3238075793812]
+<pre><samp>[costs=35.3238075793812]
 [#vehicles=2]
-</output></pre>
+</samp></pre>
 or use the verbose-level instead given you a more detailed view on the solution
 
 <code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
