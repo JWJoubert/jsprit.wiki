@@ -29,7 +29,7 @@ Build the code (to develop it).
 Gives an overview of the releases.
 
 ## About
-The jsprit-project is initiated, created and maintained by Stefan Schröder. It is motivated by two issues. 
+The jsprit-project is created and maintained by Stefan Schröder. It is motivated by two issues. 
 
 First, there is an almost endless list of papers and algorithms to tackle vehicle routing problems, **BUT** there is (as far as I know) almost no open-source implentation of one of these thousands alogrithms. 
 
