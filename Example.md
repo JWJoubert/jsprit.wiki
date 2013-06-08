@@ -74,7 +74,7 @@ which results in
 <pre><samp>[costs=35.3238075793812]
 [#vehicles=2]
 </samp></pre>
-or use the verbose-level instead given you a more detailed view on the solution
+or use the verbose-level instead giving you a more detailed view on the solution
 
 <code>SolutionPrinter.print(bestSolution,Print.VERBOSE);</code>
 
