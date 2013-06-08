@@ -1,5 +1,4 @@
 Let us assume the following problem. We can employ one vehicle(-type) located at (10,10) with a capacity of 2 to delivery four customers at [(5,7),(5,13),(15,7),(15,13)], each with a demand of 1. Coding this problem is simple. 
-<pre><em style="background-color:lightyellow">Note, this and that</em></pre>
 
 First, build a vehicle with its vehicle-type:
 
@@ -40,9 +39,12 @@ vrpBuilder.addService(service1).addService(service2).addService(service3).addSer
  * build the problem
  * by default, the problem is specified such that FleetSize is INFINITE, i.e. an infinite number of 
  * the defined vehicles can be used to solve the problem
+ * by default, transport costs are computed as Euclidean distances
  */
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
+
+
 To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
 <pre><code>/*
 * get the algorithm out-of-the-box. 
