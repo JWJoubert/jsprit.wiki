@@ -1,10 +1,12 @@
 Before we start with the example, make sure you added the following lines to your pom.
 
-<pre><code>&lt;dependency&gt;
-   &lt;groupId&gt;jsprit&lt;/groupId&gt;
-   &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
-   &lt;version&gt;0.0.3&lt;/version&gt;
-&lt;/dependency&gt;
+<pre><code>&lt;dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
+  &lt;dependency&gt;
+    &lt;groupId&gt;jsprit&lt;/groupId&gt;
+    &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
+    &lt;version&gt;0.0.3&lt;/version&gt;
+  &lt;/dependency&gt;
+&lt;/dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
 
 &lt;repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
   &lt;repository&gt;
