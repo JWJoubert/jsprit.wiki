@@ -3,7 +3,7 @@ This example shows:
 - how to plot the problem,
 - how to read and run a predefined algorithm,
 - how to plot the solution,
-- how to print solutions stats
+- how to print solution stats
 
 Make sure you added the following lines to your pom.
 
