@@ -12,7 +12,7 @@ Modifying the algorithms and visualising the discovered solutions is as easy and
 
 Setting up jsprit and the like.
 
-## [Simple Example](https://github.com/jsprit/jsprit/wiki/Example) 
+## [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
 
 Illustrates the basic concept of jsprit. Learn how to setup a problem, define and run an algorithm and analyse the discovered solution. 
 
