@@ -23,13 +23,16 @@ The problem can now be handed over to different algorithms. Let's define two dif
 the schrimpf-algorithm, one with threshold acceptance and a greedy one. To analyse them, let us observe the solution-search-progress as well as their computation time.
 <pre><code>/*
  * Get schrimpf with threshold accepting
+ * Note that Priority.LOW is a way to priorize AlgorithmListeners
  */
 VehicleRoutingAlgorithm vra_withThreshold = new SchrimpfFactory().createAlgorithm(vrp);
 vra_withThreshold.getAlgorithmListeners().addListener(new AlgorithmSearchProgressChartListener("output/schrimpfThreshold_progress.png"), Priority.LOW);
+vra_withThreshold.getAlgorithmListeners().addListener(new StopWatch(), Priority.HIGH);
 /*
  * Get greedy schrimpf
  */
 VehicleRoutingAlgorithm vra_greedy = new GreedySchrimpfFactory().createAlgorithm(vrp);
-		
+vra_greedy.getAlgorithmListeners().addListener(new AlgorithmSearchProgressChartListener("output/schrimpfGreedy_progress.png"), Priority.LOW);
+vra_greedy.getAlgorithmListeners().addListener(new StopWatch(), Priority.HIGH);
 </code></pre>
 
