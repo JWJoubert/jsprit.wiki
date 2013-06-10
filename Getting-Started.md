@@ -31,11 +31,11 @@ Now tell maven how to identify the module-artifact in this repository by adding 
 &lt;/dependency&gt;
 </code></pre>
 
-For example, if you want to use the release v0.0.2 of jsprit-core, add:
+For example, if you want to use the release v0.0.3 of jsprit-core, add:
 <pre><code>&lt;dependency&gt;
    &lt;groupId&gt;jsprit&lt;/groupId&gt;
    &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
-   &lt;version&gt;0.0.2&lt;/version&gt;
+   &lt;version&gt;0.0.3&lt;/version&gt;
 &lt;/dependency&gt;
 </code></pre>
 
