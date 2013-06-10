@@ -1,11 +1,16 @@
 Before we start with the example, make sure you added the following lines to your pom.
 
-<pre><code>&lt;repository&gt;
+<pre><code>&lt;dependency&gt;
+   &lt;groupId&gt;jsprit&lt;/groupId&gt;
+   &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
+   &lt;version&gt;0.0.3&lt;/version&gt;
+&lt;/dependency&gt;
+
+&lt;repository&gt;
    &lt;id&gt;jsprit-releases&lt;/id&gt;
    &lt;url&gt;https://github.com/jsprit/mvn-rep/raw/master/releases&lt;/url&gt;
 &lt;/repository&gt;
 </code></pre>
-
 
 Let us assume the following problem. We can employ one vehicle(-type) located at (10,10) with a capacity of 2 to delivery four customers at [(5,7),(5,13),(15,7),(15,13)], each with a demand of 1. Coding this problem is simple. 
 
