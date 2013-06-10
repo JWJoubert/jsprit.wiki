@@ -16,6 +16,10 @@ Setting up jsprit and the like.
 
 Illustrates the basic concept of jsprit. Learn how to setup a problem, define and run an algorithm and analyse the discovered solution. 
 
+## [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
+
+Shows various features of jsprit.
+
 ## Contributions
 
 If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
