@@ -50,7 +50,7 @@ VehicleRoutingProblem vrp = vrpBuilder.build();
 Plot the problem to analyse how it looks like:
 <pre><code>SolutionPlotter.plotVrpAsPNG(vrp, "output/solomon_C101.png", "C101");</pre></code>
 
-It looks like [this](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solomon_C101.png).
+It looks like [this](https://github.com/jsprit/misc-rep/raw/master/wiki-images/solomon_C101.png).
 
 
 To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
