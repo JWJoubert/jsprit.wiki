@@ -47,3 +47,19 @@ new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
+To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
+<pre><code>/*
+* get the algorithm out-of-the-box. 
+*/
+VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(problem);		
+
+/*
+* and search a solution which returns a collection of solution (here only one solution is in the collection)
+*/
+Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions();
+	
+/*
+ * use helper to get the best 
+ */
+VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
+</code></pre>
