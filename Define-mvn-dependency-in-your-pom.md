@@ -1,3 +1,5 @@
+To use all modules (without jsprit-examples), make sure you added the following lines to your pom.
+
 <pre><code>&lt;dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
   &lt;dependency&gt;
     &lt;groupId&gt;jsprit&lt;/groupId&gt;
