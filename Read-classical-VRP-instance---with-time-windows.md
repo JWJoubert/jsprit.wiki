@@ -5,7 +5,6 @@ This example shows the following:
 - how to stop the algorithm's computation time,
 - how to plot and analyse the search progress, 
 - how to plot the solution.
-- how to compare the results with another algorithm
 
 Make sure, you added the following lines to your pom.
 
