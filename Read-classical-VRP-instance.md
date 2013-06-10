@@ -1,4 +1,5 @@
 This example shows you how to read and solve a Solomon problem instance.
+
 Make sure, you added the following lines to your pom.
 
 <pre><code>&lt;dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
@@ -26,3 +27,6 @@ Make sure, you added the following lines to your pom.
   &lt;/repository&gt;
 &lt;/repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
 </code></pre>
+
+Download the problem instance (for instance [here]()). Here, it assumed that you put the instance file into a folder called 'input'.
+Read the problem
