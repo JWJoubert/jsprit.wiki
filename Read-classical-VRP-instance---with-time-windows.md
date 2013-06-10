@@ -28,5 +28,22 @@ Make sure, you added the following lines to your pom.
 &lt;/repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
 </code></pre>
 
-Download the problem instance (for instance [here](http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-with-time-windows-instances/)). Here, it assumed that you put the instance file into a folder called 'input'.
-Read the problem
+Download the solomon problem instance (for instance [here](http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-with-time-windows-instances/)). It assumed you put the instance file into a folder called 'input'.
+
+Read and build the problem:
+<pre><code>/*
+ * define problem-builder first
+ */
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+
+/*
+ * Read solomon instance with SolomonReader
+ */
+new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
+
+/*
+ * Build the problem. By default, transport costs are calculated as Euclidean distances.
+ */
+VehicleRoutingProblem vrp = vrpBuilder.build();
+</code></pre>
+
