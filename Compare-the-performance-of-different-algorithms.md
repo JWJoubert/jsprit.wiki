@@ -1,2 +1,2 @@
-Make sure, you added the following lines to your pom.
+Make sure, you added your pom is prepared (see [Add dependencies to your pom]()
 
