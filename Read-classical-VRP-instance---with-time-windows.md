@@ -1,4 +1,4 @@
-This example shows the following:
+This example shows:
 - how to read a classical VRP instance (here the Solomon instance C101), 
 - how to plot the problem,
 - how to read and run a predefined algorithm,
