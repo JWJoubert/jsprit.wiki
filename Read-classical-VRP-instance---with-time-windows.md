@@ -52,8 +52,8 @@ Plot the problem to analyse how it looks like:
 
 It looks like [this](https://github.com/jsprit/misc-rep/raw/master/wiki-images/solomon_C101.png).
 
+To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136). In this configuration, it is best suited to solve the VRP with time windows.
 
-To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
 <pre><code>/*
 * get the algorithm out-of-the-box. 
 */
