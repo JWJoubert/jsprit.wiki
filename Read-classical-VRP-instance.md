@@ -28,5 +28,5 @@ Make sure, you added the following lines to your pom.
 &lt;/repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
 </code></pre>
 
-Download the problem instance (for instance [here]()). Here, it assumed that you put the instance file into a folder called 'input'.
+Download the problem instance (for instance [here](http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-with-time-windows-instances/)). Here, it assumed that you put the instance file into a folder called 'input'.
 Read the problem
