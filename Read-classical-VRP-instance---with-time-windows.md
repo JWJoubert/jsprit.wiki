@@ -2,9 +2,10 @@ This example shows the following:
 - how to read a classical VRP instance (here the Solomon instance C101), 
 - how to plot the problem,
 - how to read and run a predefined algorithm,
-- how to stop the algorithms computation time,
-- how to illustrate the search progress, 
+- how to stop the algorithm's computation time,
+- how to plot and analyse the search progress, 
 - how to plot the solution.
+- how to compare the results with another algorithm
 
 Make sure, you added the following lines to your pom.
 
