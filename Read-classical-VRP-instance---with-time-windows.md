@@ -47,6 +47,12 @@ new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
+Plot the problem to analyse how it looks like:
+<pre><code>SolutionPlotter.plotVrpAsPNG(vrp, "output/solomon_C101.png", "C101");</pre></code>
+
+It looks like this.
+
+
 To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
 <pre><code>/*
 * get the algorithm out-of-the-box. 
