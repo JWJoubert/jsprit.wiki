@@ -4,33 +4,7 @@ This example shows:
 - how to read and run a predefined algorithm,
 - how to plot the solution.
 
-Make sure, you added the following lines to your pom.
-
-<pre><code>&lt;dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
-  &lt;dependency&gt;
-    &lt;groupId&gt;jsprit&lt;/groupId&gt;
-    &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
-    &lt;version&gt;0.0.3&lt;/version&gt;
-  &lt;/dependency&gt;
-  &lt;dependency&gt;
-    &lt;groupId&gt;jsprit&lt;/groupId&gt;
-    &lt;artifactId&gt;jsprit-analysis&lt;/artifactId&gt;
-    &lt;version&gt;0.0.3&lt;/version&gt;
-  &lt;/dependency&gt;
-  &lt;dependency&gt;
-    &lt;groupId&gt;jsprit&lt;/groupId&gt;
-    &lt;artifactId&gt;jsprit-instances&lt;/artifactId&gt;
-    &lt;version&gt;0.0.3&lt;/version&gt;
-  &lt;/dependency&gt;
-&lt;/dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
-
-&lt;repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
-  &lt;repository&gt;
-    &lt;id&gt;jsprit-releases&lt;/id&gt;
-    &lt;url&gt;https://github.com/jsprit/mvn-rep/raw/master/releases&lt;/url&gt;
-  &lt;/repository&gt;
-&lt;/repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
-</code></pre>
+Make sure, your pom is prepared (see [Add dependencies to your pom](https://github.com/jsprit/jsprit/wiki/Define-mvn-dependency-in-your-pom)).
 
 Download the solomon problem instance (for instance [here](http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-with-time-windows-instances/)). It assumed you put the instance file into a folder called 'input'.
 
