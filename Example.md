@@ -1,4 +1,4 @@
-Before we start with example, make sure you added the following lines to your pom.
+For this example make sure you added the following lines to your pom.
 
 <pre><code>&lt;dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
   &lt;dependency&gt;
