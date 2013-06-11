@@ -25,7 +25,7 @@ new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
-Plot the problem to analyse how it looks like:
+Plot the problem to see how it looks like:
 <pre><code>SolutionPlotter.plotVrpAsPNG(vrp, "output/solomon_C101.png", "C101");</code></pre>
 
 It looks like [this](https://github.com/jsprit/misc-rep/raw/master/wiki-images/solomon_C101.png).
