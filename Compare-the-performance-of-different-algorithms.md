@@ -107,5 +107,11 @@ should print out
 2013-06-11 09:11:44,399  INFO VehicleRoutingAlgorithm:148 done
 2013-06-11 09:11:44,399  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
 </samp></pre>
+The stopwatch indicates how long the algortihm took to search the solution. As you can see, it creates two charts with the solution progress.
+
+Opening schrimpfThreshold_progress.png shows you
+
+[this]().
+
 
 To be finished ...
