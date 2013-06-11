@@ -38,6 +38,10 @@ vra_greedy.getAlgorithmListeners().addListener(new StopWatch(), Priority.HIGH);
 Now, search solution and analyse results. Note that both algorithms can be easily run concurrently, since
 both run independently on an immutable problem.
 <pre><code>Collection<VehicleRoutingProblemSolution> solutions_threshold = vra_withThreshold.searchSolutions();
+</code></pre>
+This should print the following lines.
+
+
 
 Collection<VehicleRoutingProblemSolution> solutions_greedy = vra_greedy.searchSolutions();
 </code></pre>
