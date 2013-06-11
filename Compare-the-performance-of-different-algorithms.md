@@ -122,7 +122,7 @@ Opening schrimpfGreedy_progress shows you
 It illustrates that only better solutions are accepted.
 
 Latter figure shows also that a reasonable solution can be found after a few iterations followed by many redundant iterations. Set this
-<pre><code>vra_greedy.setPrematureBreak(50);</code></pre>
+<pre><code>vra_greedy.setPrematureBreak(40);</code></pre>
 to finnish the algorithm after 50 iterations with no new accpetance (here: no improvement) and to it speed up.
 Running it again
 <pre><code>vra_greedy.searchSolutions()</pre></code>
