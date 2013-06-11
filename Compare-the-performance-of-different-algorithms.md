@@ -78,11 +78,35 @@ This should print the following lines.
 2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:147 total time: 4.284s
 2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:148 done
 2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
-
 </samp></pre>
 
-
+Running the greedy version with
+<pre><code>
 Collection<VehicleRoutingProblemSolution> solutions_greedy = vra_greedy.searchSolutions();
 </code></pre>
+should print out
+<pre><samp>2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:122 ------------------------------------------------
+2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:123 algorithm starts
+2013-06-11 09:11:42,730  INFO CreateInitialSolution:69 create initial solution.
+2013-06-11 09:11:42,736  INFO CreateInitialSolution:78 creation done
+2013-06-11 09:11:42,736  INFO VehicleRoutingAlgorithm:130 iterations start
+2013-06-11 09:11:42,737  INFO Counter:54 iterations 1
+2013-06-11 09:11:42,739  INFO Counter:54 iterations 2
+2013-06-11 09:11:42,741  INFO Counter:54 iterations 4
+2013-06-11 09:11:42,746  INFO Counter:54 iterations 8
+2013-06-11 09:11:42,778  INFO Counter:54 iterations 16
+2013-06-11 09:11:42,806  INFO Counter:54 iterations 32
+2013-06-11 09:11:42,841  INFO Counter:54 iterations 64
+2013-06-11 09:11:42,889  INFO Counter:54 iterations 128
+2013-06-11 09:11:42,980  INFO Counter:54 iterations 256
+2013-06-11 09:11:43,165  INFO Counter:54 iterations 512
+2013-06-11 09:11:43,513  INFO Counter:54 iterations 1024
+2013-06-11 09:11:44,205  INFO VehicleRoutingAlgorithm:145 iterations end at 2000 iterations
+2013-06-11 09:11:44,206  INFO StopWatch:55 computation time [in sec]: 1.476
+2013-06-11 09:11:44,206  INFO AlgorithmSearchProgressChartListener:79 create chart output/schrimpfGreedy_progress.png
+2013-06-11 09:11:44,399  INFO VehicleRoutingAlgorithm:147 total time: 1.669s
+2013-06-11 09:11:44,399  INFO VehicleRoutingAlgorithm:148 done
+2013-06-11 09:11:44,399  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
+</samp></pre>
 
 To be finished ...
