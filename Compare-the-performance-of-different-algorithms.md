@@ -81,8 +81,7 @@ This should print the following lines.
 </samp></pre>
 
 Running the greedy version with
-<pre><code>
-Collection<VehicleRoutingProblemSolution> solutions_greedy = vra_greedy.searchSolutions();
+<pre><code>Collection<VehicleRoutingProblemSolution> solutions_greedy = vra_greedy.searchSolutions();
 </code></pre>
 should print out
 <pre><samp>2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:122 ------------------------------------------------
