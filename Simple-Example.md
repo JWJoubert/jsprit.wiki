@@ -1,9 +1,9 @@
-This example shows:
-- how to build a problem (this includes defining vehicles, vehicle-types and services) 
-- how to plot the problem,
-- how to read and run a predefined algorithm,
-- how to plot the solution,
-- how to print solution stats
+This example covers
+- building a problem (this includes creating vehicles, vehicle-types and services) using the VehicleRoutingProblemBuilder 
+- plotting the problem,
+- reading and running a predefined algorithm,
+- plotting the solution,
+- printing solution stats.
 
 Make sure you added the following lines to your pom.
 
