@@ -123,7 +123,32 @@ It illustrates that only better solutions are accepted.
 
 Latter figure shows also that a reasonable solution can be found after a few iterations followed by many redundant iterations. Set this
 <pre><code>vra_greedy.setPrematureBreak(50);</code></pre>
-to finnish the algorithm after 50 iterations with no new accpetance (here: no improvement) and speed up the algorithm this way.
+to finnish the algorithm after 50 iterations with no new accpetance (here: no improvement) and to it speed up.
+Running it again
+<pre><code>vra_greedy.searchSolutions()</pre></code>
+should print out:
+<pre><samp>2013-06-11 09:41:38,250  INFO VehicleRoutingAlgorithm:122 ------------------------------------------------
+2013-06-11 09:41:38,250  INFO VehicleRoutingAlgorithm:123 algorithm starts
+2013-06-11 09:41:38,250  INFO CreateInitialSolution:69 create initial solution.
+2013-06-11 09:41:38,253  INFO CreateInitialSolution:78 creation done
+2013-06-11 09:41:38,254  INFO VehicleRoutingAlgorithm:130 iterations start
+2013-06-11 09:41:38,254  INFO Counter:54 iterations 1
+2013-06-11 09:41:38,256  INFO Counter:54 iterations 2
+2013-06-11 09:41:38,284  INFO Counter:54 iterations 4
+2013-06-11 09:41:38,288  INFO Counter:54 iterations 8
+2013-06-11 09:41:38,296  INFO Counter:54 iterations 16
+2013-06-11 09:41:38,309  INFO Counter:54 iterations 32
+2013-06-11 09:41:38,332  INFO Counter:54 iterations 64
+2013-06-11 09:41:38,380  INFO Counter:54 iterations 128
+2013-06-11 09:41:38,406  INFO VehicleRoutingAlgorithm:140 premature break at iteration 164
+2013-06-11 09:41:38,406  INFO VehicleRoutingAlgorithm:145 iterations end at 2000 iterations
+2013-06-11 09:41:38,406  INFO StopWatch:55 computation time [in sec]: 0.156
+2013-06-11 09:41:38,407  INFO AlgorithmSearchProgressChartListener:79 create chart output/schrimpfGreedy_progress.png
+2013-06-11 09:41:38,496  INFO VehicleRoutingAlgorithm:147 total time: 0.246s
+2013-06-11 09:41:38,496  INFO VehicleRoutingAlgorithm:148 done
+2013-06-11 09:41:38,496  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
+</samp></pre>
+
 
 
 To be finished ...
