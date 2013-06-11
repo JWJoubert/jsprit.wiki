@@ -4,6 +4,7 @@ This example covers
 - building services (or customer locations),  
 - plotting the problem,
 - reading and running a predefined algorithm,
+- writing out problem and solution using a VrpXMLWriter,
 - plotting the solution,
 - printing solution stats.
 
