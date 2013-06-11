@@ -119,4 +119,11 @@ Opening schrimpfGreedy_progress shows you
 
 ![schrimpfGreedy](https://github.com/jsprit/misc-rep/raw/master/wiki-images/schrimpfGreedy_progress.png).
 
+It illustrates that only better solutions are accepted.
+
+Latter figure shows also that a reasonable solution can be found after a few iterations followed by many redundant iterations. Set this
+<pre><code>vra_greedy.setPrematureBreak(50);</code></pre>
+to finnish the algorithm after 50 iterations with no new accpetance (here: no improvement) and speed up the algorithm this way.
+
+
 To be finished ...
