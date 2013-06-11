@@ -16,7 +16,7 @@ VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInst
 
 /*
  * Read solomon instance with SolomonReader
- * Note that the reader assigns fixed costs of 100 to each vehicle used. Total costs should indicate then
+ * Note that the reader assigns fixed costs of 100 to each vehicle used (even the original problem does not exhibit any fixed cost components). Total costs should indicate then
  * nuOfVehicles * 100 + variable costs
  */
 new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
