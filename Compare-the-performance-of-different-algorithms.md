@@ -127,28 +127,29 @@ to finnish the algorithm after 50 iterations with no new accpetance (here: no im
 Running it again
 <pre><code>vra_greedy.searchSolutions()</pre></code>
 should print out:
-<pre><samp>2013-06-11 09:41:38,250  INFO VehicleRoutingAlgorithm:122 ------------------------------------------------
-2013-06-11 09:41:38,250  INFO VehicleRoutingAlgorithm:123 algorithm starts
-2013-06-11 09:41:38,250  INFO CreateInitialSolution:69 create initial solution.
-2013-06-11 09:41:38,253  INFO CreateInitialSolution:78 creation done
-2013-06-11 09:41:38,254  INFO VehicleRoutingAlgorithm:130 iterations start
-2013-06-11 09:41:38,254  INFO Counter:54 iterations 1
-2013-06-11 09:41:38,256  INFO Counter:54 iterations 2
-2013-06-11 09:41:38,284  INFO Counter:54 iterations 4
-2013-06-11 09:41:38,288  INFO Counter:54 iterations 8
-2013-06-11 09:41:38,296  INFO Counter:54 iterations 16
-2013-06-11 09:41:38,309  INFO Counter:54 iterations 32
-2013-06-11 09:41:38,332  INFO Counter:54 iterations 64
-2013-06-11 09:41:38,380  INFO Counter:54 iterations 128
-2013-06-11 09:41:38,406  INFO VehicleRoutingAlgorithm:140 premature break at iteration 164
-2013-06-11 09:41:38,406  INFO VehicleRoutingAlgorithm:145 iterations end at 2000 iterations
-2013-06-11 09:41:38,406  INFO StopWatch:55 computation time [in sec]: 0.156
-2013-06-11 09:41:38,407  INFO AlgorithmSearchProgressChartListener:79 create chart output/schrimpfGreedy_progress.png
-2013-06-11 09:41:38,496  INFO VehicleRoutingAlgorithm:147 total time: 0.246s
-2013-06-11 09:41:38,496  INFO VehicleRoutingAlgorithm:148 done
-2013-06-11 09:41:38,496  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
+<pre><samp>2013-06-11 09:50:02,414  INFO VehicleRoutingAlgorithm:122 ------------------------------------------------
+2013-06-11 09:50:02,414  INFO VehicleRoutingAlgorithm:123 algorithm starts
+2013-06-11 09:50:02,415  INFO CreateInitialSolution:69 create initial solution.
+2013-06-11 09:50:02,417  INFO CreateInitialSolution:78 creation done
+2013-06-11 09:50:02,417  INFO VehicleRoutingAlgorithm:131 iterations start
+2013-06-11 09:50:02,417  INFO Counter:54 iterations 1
+2013-06-11 09:50:02,418  INFO Counter:54 iterations 2
+2013-06-11 09:50:02,449  INFO Counter:54 iterations 4
+2013-06-11 09:50:02,453  INFO Counter:54 iterations 8
+2013-06-11 09:50:02,461  INFO Counter:54 iterations 16
+2013-06-11 09:50:02,475  INFO Counter:54 iterations 32
+2013-06-11 09:50:02,497  INFO Counter:54 iterations 64
+2013-06-11 09:50:02,541  INFO Counter:54 iterations 128
+2013-06-11 09:50:02,571  INFO VehicleRoutingAlgorithm:141 premature break at iteration 174
+2013-06-11 09:50:02,571  INFO VehicleRoutingAlgorithm:147 iterations end at 174 iterations
+2013-06-11 09:50:02,572  INFO StopWatch:55 computation time [in sec]: 0.157
+2013-06-11 09:50:02,572  INFO AlgorithmSearchProgressChartListener:81 create chart output/schrimpfGreedy_progress.png
+2013-06-11 09:50:02,645  INFO VehicleRoutingAlgorithm:149 total time: 0.229s
+2013-06-11 09:50:02,645  INFO VehicleRoutingAlgorithm:150 done
+2013-06-11 09:50:02,645  INFO VehicleRoutingAlgorithm:151 ------------------------------------------------
 </samp></pre>
 
+Finally, the algorithm finnished after 174 iterations in 0.157 seconds. The progress-chart now looks like this:
 
 
 To be finished ...
