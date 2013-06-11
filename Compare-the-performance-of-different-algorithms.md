@@ -19,7 +19,7 @@ new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
-The problem can now be handed over to different algorithms. Let's define two different versions of 
+The problem can now be handed over to different algorithms (once the the problem is built, it is immutable). Let us define two different versions of 
 the schrimpf-algorithm, one with threshold acceptance and a greedy one. To analyse them, let us observe the solution-search-progress as well as their computation time.
 <pre><code>/*
  * Get schrimpf with threshold accepting
