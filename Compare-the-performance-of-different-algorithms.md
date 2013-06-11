@@ -151,5 +151,7 @@ should print out:
 
 Finally, the algorithm finnished after 174 iterations in 0.157 seconds. The progress-chart now looks like this:
 
+![withBreak](https://github.com/jsprit/misc-rep/raw/master/wiki-images/schrimpfGreedy_progress_withBreak.png)
+
 
 To be finished ...
