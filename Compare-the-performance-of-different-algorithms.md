@@ -113,5 +113,10 @@ Opening schrimpfThreshold_progress.png shows you
 
 ![schrimpfThreshold](https://github.com/jsprit/misc-rep/raw/master/wiki-images/schrimpfThreshold_progress.png).
 
+As you can see, threshold accepting also accepts worse solution at the beginning. However, it converges to a greedy algorithm in the end.
+
+Opening schrimpfGreedy_progress shows you
+
+![schrimpfGreedy](https://github.com/jsprit/misc-rep/raw/master/wiki-images/schrimpfGreedy_progress.png).
 
 To be finished ...
