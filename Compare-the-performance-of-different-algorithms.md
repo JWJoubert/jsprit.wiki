@@ -111,7 +111,7 @@ The stopwatch indicates how long the algortihm took to search the solution. As y
 
 Opening schrimpfThreshold_progress.png shows you
 
-![schrimpfThreshold]().
+![schrimpfThreshold](https://github.com/jsprit/misc-rep/blob/master/wiki-images/schrimpfThreshold_progress.png).
 
 
 To be finished ...
