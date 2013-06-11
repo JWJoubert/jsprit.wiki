@@ -1,8 +1,8 @@
-This example shows:
-- how to read a classical VRP instance (here the Solomon instance C101), 
-- how to plot the problem,
-- how to read and run a predefined algorithm,
-- how to plot the solution.
+This example covers
+- reading a classical VRP instance (here the Solomon instance C101), 
+- plotting the problem,
+- reading and running a predefined algorithm,
+- plotting the solution.
 
 Make sure, your pom is prepared (see [Add dependencies to your pom](https://github.com/jsprit/jsprit/wiki/Define-mvn-dependency-in-your-pom)).
 
