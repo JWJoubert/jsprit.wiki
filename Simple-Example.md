@@ -1,5 +1,7 @@
 This example covers
-- building a problem (this includes creating vehicles, vehicle-types and services) using the VehicleRoutingProblemBuilder 
+- building a problem,
+- building vehicleTypes and vehicles,
+- building services (or customer locations),  
 - plotting the problem,
 - reading and running a predefined algorithm,
 - plotting the solution,
