@@ -19,7 +19,7 @@ new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
-Once the problem is built, it is immutable (the problem with its services, vehicles, vehicle-types etc. cannot be changed anymore). The problem can now be handed over to different algorithms. Let us define two different versions of the schrimpf-algorithm, one with threshold acceptance and a greedy one. To analyse them, let us observe the solution-search-progress as well as their computation time.
+Once the problem is built, it is immutable (the problem with its services, vehicles, vehicle-types etc. cannot be changed anymore). It can now be handed over to an arbitrary number of algorithms. Let us define two different versions of the schrimpf-algorithm, one with threshold acceptance and a greedy one. To analyse them, let us observe the solution-search-progress as well as their computation time.
 <pre><code>/*
  * Get schrimpf with threshold accepting
  * Note that Priority.LOW is a way to priorize AlgorithmListeners
