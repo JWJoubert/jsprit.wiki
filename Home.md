@@ -1,4 +1,4 @@
-jsprit is a java-based, open-source toolkit for solving a set of well-known [vehicle routing problems](http://neo.lcc.uma.es/vrp/vehicle-routing-problem/) (VRP). 
+jsprit is a java based, open source toolkit for solving a set of well-known [vehicle routing problems](http://neo.lcc.uma.es/vrp/vehicle-routing-problem/) (VRP). 
 It is lightweight and easy-to-use, and based on heuristics currently solving the following problems:
 - [Capacitated VRP](http://neo.lcc.uma.es/vrp/vrp-flavors/capacitated-vrp/)
 - [Multiple Depot VRP](http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/)
@@ -14,7 +14,7 @@ Setting up jsprit and the like.
 
 ## [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
 
-Illustrates the basic concept of jsprit. Learn how to setup a problem, define and run an algorithm and analyse the discovered solution. 
+Illustrates the basic concept of jsprit. Learn how to set up a problem, define and run an algorithm and analyse the discovered solution. 
 
 ## [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
 
