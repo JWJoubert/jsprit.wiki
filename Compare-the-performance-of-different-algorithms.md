@@ -40,7 +40,46 @@ both run independently on an immutable problem.
 <pre><code>Collection<VehicleRoutingProblemSolution> solutions_threshold = vra_withThreshold.searchSolutions();
 </code></pre>
 This should print the following lines.
+<pre><samp>2013-06-11 09:11:38,574  INFO VehicleRoutingAlgorithm:122 ------------------------------------------------
+2013-06-11 09:11:38,574  INFO VehicleRoutingAlgorithm:123 algorithm starts
+2013-06-11 09:11:38,574  INFO CreateInitialSolution:69 create initial solution.
+2013-06-11 09:11:38,599  INFO CreateInitialSolution:78 creation done
+2013-06-11 09:11:38,599  INFO VehicleRoutingAlgorithm:130 iterations start
+2013-06-11 09:11:38,600  INFO Counter:54 iterations 1
+2013-06-11 09:11:38,632  INFO Counter:54 iterations 2
+2013-06-11 09:11:38,669  INFO Counter:54 iterations 4
+2013-06-11 09:11:38,722  INFO Counter:54 iterations 8
+2013-06-11 09:11:38,811  INFO Counter:54 iterations 16
+2013-06-11 09:11:38,962  INFO Counter:54 iterations 32
+2013-06-11 09:11:39,038  INFO Counter:54 iterations 64
+2013-06-11 09:11:39,095  INFO VehicleRoutingAlgorithm:145 iterations end at 100 iterations
+2013-06-11 09:11:39,095  INFO VehicleRoutingAlgorithm:147 total time: 0.521s
+2013-06-11 09:11:39,095  INFO VehicleRoutingAlgorithm:148 done
+2013-06-11 09:11:39,096  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
+2013-06-11 09:11:39,202  INFO SchrimpfAcceptance:140 warmup done
+2013-06-11 09:11:39,203  INFO SchrimpfAcceptance:141 total time: 0.667s
+2013-06-11 09:11:39,203  INFO SchrimpfAcceptance:142 initial threshold: 111.64635290194333
+2013-06-11 09:11:39,203  INFO SchrimpfAcceptance:143 ---------------------------------------------------------------------
+2013-06-11 09:11:39,203  INFO VehicleRoutingAlgorithm:130 iterations start
+2013-06-11 09:11:39,203  INFO Counter:54 iterations 1
+2013-06-11 09:11:39,204  INFO Counter:54 iterations 2
+2013-06-11 09:11:39,206  INFO Counter:54 iterations 4
+2013-06-11 09:11:39,211  INFO Counter:54 iterations 8
+2013-06-11 09:11:39,219  INFO Counter:54 iterations 16
+2013-06-11 09:11:39,237  INFO Counter:54 iterations 32
+2013-06-11 09:11:39,268  INFO Counter:54 iterations 64
+2013-06-11 09:11:39,333  INFO Counter:54 iterations 128
+2013-06-11 09:11:39,451  INFO Counter:54 iterations 256
+2013-06-11 09:11:39,638  INFO Counter:54 iterations 512
+2013-06-11 09:11:39,995  INFO Counter:54 iterations 1024
+2013-06-11 09:11:40,676  INFO VehicleRoutingAlgorithm:145 iterations end at 2000 iterations
+2013-06-11 09:11:40,677  INFO StopWatch:55 computation time [in sec]: 2.231
+2013-06-11 09:11:40,677  INFO AlgorithmSearchProgressChartListener:79 create chart output/schrimpfThreshold_progress.png
+2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:147 total time: 4.284s
+2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:148 done
+2013-06-11 09:11:42,730  INFO VehicleRoutingAlgorithm:149 ------------------------------------------------
 
+</samp></pre>
 
 
 Collection<VehicleRoutingProblemSolution> solutions_greedy = vra_greedy.searchSolutions();
