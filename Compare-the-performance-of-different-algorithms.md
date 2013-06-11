@@ -19,8 +19,7 @@ new SolomonReader(vrpBuilder).read("input/C101_solomon.txt");
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
-The problem can now be handed over to different algorithms (once the the problem is built, it is immutable). Let us define two different versions of 
-the schrimpf-algorithm, one with threshold acceptance and a greedy one. To analyse them, let us observe the solution-search-progress as well as their computation time.
+Once the problem is built, it is immutable. The problem can now be handed over to different algorithms. Let us define two different versions of the schrimpf-algorithm, one with threshold acceptance and a greedy one. To analyse them, let us observe the solution-search-progress as well as their computation time.
 <pre><code>/*
  * Get schrimpf with threshold accepting
  * Note that Priority.LOW is a way to priorize AlgorithmListeners
@@ -37,7 +36,7 @@ vra_greedy.getAlgorithmListeners().addListener(new StopWatch(), Priority.HIGH);
 </code></pre>
 
 Now, search solution and analyse results. Note that both algorithms can be easily run concurrently, since
-both run independently and do not modify the problem in any way.
+both run independently on an immutable problem.
 <pre><code>Collection<VehicleRoutingProblemSolution> solutions_threshold = vra_withThreshold.searchSolutions();
 
 Collection<VehicleRoutingProblemSolution> solutions_greedy = vra_greedy.searchSolutions();
