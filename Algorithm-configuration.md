@@ -2,6 +2,6 @@ The algorithm config description is based on the algo behind the SchrimpfFactory
 
 ![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algoBuildingBlocks.png)
 
-![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/searchStrategy.png)
+![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/strategyBuildingBlocks.png)
 
-![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algoBuildingBlocks.png)
+![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/searchStrategy.png)
