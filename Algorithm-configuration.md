@@ -12,7 +12,7 @@ How does the individual modules look like?
 
 ![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/searchStrategy.png)
 
-Now that you know the algorithm config, discover the effects of a config-change - and thus different algorithm - for your own. Try out and change 
+Now that you know the algorithm config, discover the effects of a config-change - and thus different algorithm - for your own. Try out and change for example
 - the share of services to be removed,
 - the probability of search strategies or
 - even copy a searchStrategy and add it to the overall strategy such that you have three modules.
