@@ -1,1 +1,1 @@
-sjf
+The algorithm config description is based on the algo behind the SchrimpfFactory. You can the algo-config.xml [here]().
