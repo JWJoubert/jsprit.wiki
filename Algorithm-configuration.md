@@ -1,5 +1,7 @@
 The algorithm config description is based on the algorithm behind the SchrimpfFactory. You can find the algo-config.xml [here](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config.
+
 The algorithm config building blocks:
+
 ![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algoBuildingBlocks.png)
 
 What is the structure of the overall search strategy?
