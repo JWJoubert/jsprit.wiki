@@ -12,6 +12,7 @@ The bullet points show you what the respective example covers.
 - analysing their search-progress and computation time,
 - speeding them up.
 
-### [Algorithm configuration](https://github.com/jsprit/jsprit/wiki/Algorithm-configuration)
+#### [Algorithm configuration](https://github.com/jsprit/jsprit/wiki/Algorithm-configuration)
 - the description of building blocks of algorithm config 
 - modifying existing algorithms
+- reading and creating the modified algorithm
