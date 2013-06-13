@@ -19,5 +19,5 @@ Now that you know the algorithm config, discover the effects of a config-change 
 If you try out the latter, note that you have to change the probabilities then. 
 
 If you have finnished modifying the algorithm-config, read and create the algorithm as follows:
-<pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourAlgorithmConfig.xml");
+<pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/yourAlgorithmConfig.xml");
 </code></pre>
