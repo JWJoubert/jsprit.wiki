@@ -1,17 +1,16 @@
+The bullet points show you what the respective example covers.
+
 #### [Read and solve classical VRP instances (with time windows)](https://github.com/jsprit/jsprit/wiki/Read-classical-VRP-instance---with-time-windows)
-It covers
 - reading a classical VRP instance (here the Solomon instance C101), 
 - plotting the problem,
 - reading and running a predefined algorithm,
 - plotting the solution.
 
 #### [Compare the performance of different algorithms](https://github.com/jsprit/jsprit/wiki/Compare-the-performance-of-different-algorithms)
-It covers
 - reading a classical VRP instance (here the Solomon instance C101), 
 - creating two different predefined algorithms,
 - analysing their search-progress and computation time,
 - speeding them up.
 
 ### [Algorithm configuration](https://github.com/jsprit/jsprit/wiki/Algorithm-configuration)
-It covers
 - building blocks of algorithm config to build your own or customize existing algorithms
