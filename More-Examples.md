@@ -13,4 +13,5 @@ The bullet points show you what the respective example covers.
 - speeding them up.
 
 ### [Algorithm configuration](https://github.com/jsprit/jsprit/wiki/Algorithm-configuration)
-- building blocks of algorithm config to build your own or customize existing algorithms
+- the description of building blocks of algorithm config 
+- modifying existing algorithms
