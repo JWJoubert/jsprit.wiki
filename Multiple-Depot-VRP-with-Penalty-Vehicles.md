@@ -76,5 +76,5 @@ Exception in thread "main" java.lang.IllegalStateException: given the vehicles, 
 	- if you deal with finite vehicles, and the available vehicles are already fully employed, no vehicle can be found anymore to transport the job [add penalty-vehicles]
 </samp></pre>
 
-
+To avoid this, just give your algorithm some space to search for a valid solution by allowing invalid solutions temporarily. Go back to the problem definition where you defined the vehicles and add penalty-vehicles to problem. Add penalty costs to these vehicles. 
 
