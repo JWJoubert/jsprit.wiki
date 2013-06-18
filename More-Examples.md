@@ -16,3 +16,8 @@ The bullet points show you what the respective example covers.
 - the description of building blocks of algorithm config 
 - modifying existing algorithms
 - reading and creating the modified algorithm
+
+#### [Multiple Depot VRP]
+- using CordeauReader to read Cordeau instances
+- dealing with finite fleet size
+- adding penalty vehicles (to allow invalid solutions)
