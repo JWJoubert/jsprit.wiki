@@ -89,7 +89,9 @@ int nuOfVehicles = 14;
 int capacity = 500;
 Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
 Coordinate second = Coordinate.newInstance(33, -33);
-
+/*
+ * Number of penalty-vehicles
+ */
 int nuOfPenaltyVehicles = 4;		
 int depotCounter = 1;
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
@@ -108,7 +110,6 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
  * here: at each depot 4 penalty vehicles are introduced each with a fixed cost value of 50 and variable costs
  * that are 3 time higher than the vehicles in your fleet
  */
-
 &nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfPenaltyVehicles;i++){
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_penaltyType",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_penaltyVehicle";
