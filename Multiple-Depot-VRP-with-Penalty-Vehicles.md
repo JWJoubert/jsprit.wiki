@@ -48,4 +48,11 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 </code></pre>
 
 if you then define and run an algorith like this:
+<pre><code>
 
+/*
+ * solve the problem
+ */
+VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"input/algorithmConfig.xml");
+Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
+</code></pre>
