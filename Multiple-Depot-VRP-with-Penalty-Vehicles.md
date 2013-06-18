@@ -65,7 +65,7 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vr
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
 
-You will end up with the IllegalStateException below basically indicating that your fleet is to tight and no valid solution can be found.
+You will end up with an IllegalStateException (see below) basically indicating that your fleet is to tight and no valid solution can be found.
 <pre><samp>2013-06-18 12:26:36,664  INFO VehicleRoutingAlgorithm:123 algorithm starts
 2013-06-18 12:26:36,665  INFO CreateInitialSolution:69 create initial solution.
 Exception in thread "main" java.lang.IllegalStateException: given the vehicles, could not insert job
