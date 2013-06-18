@@ -18,6 +18,10 @@ The bullet points show you what the respective example covers.
 - reading and creating the modified algorithm
 
 #### [Multiple Depot VRP]
+
+##### [Simple Multiple Depot VRP]
 - using CordeauReader to read Cordeau instances
 - dealing with finite fleet size
 - adding penalty vehicles (to allow invalid solutions)
+
+##### [Advanced Multiple Depot VRP]
