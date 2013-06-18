@@ -12,7 +12,7 @@ Cordeau's P08. All services of P01 are stored in an xml-file called vrp_cordeau_
 Read the services first:
 <pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 /*
- * Read cordeau-instance p01, BUT only its services without any vehicles 
+ * Read cordeau-instance p08, BUT only its services without any vehicles 
  */
-new VrpXMLReader(vrpBuilder).read("input/vrp_cordeau_01.xml");
+new VrpXMLReader(vrpBuilder).read("input/vrp_cordeau_08.xml");
 </code></pre>
