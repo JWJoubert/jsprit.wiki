@@ -1,4 +1,4 @@
-Make sure your pom is prepared (see [Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom)).
+[Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom).
 
 The following examples are based on the problem instances defined by 
 
