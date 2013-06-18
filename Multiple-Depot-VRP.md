@@ -49,7 +49,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
 }
 </code></pre>
 
-Set infinit fleet-size and build the problem.
+Set infinite fleet-size and build the problem.
 <pre><code>/*
  * define problem with finite fleet
  */
