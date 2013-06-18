@@ -66,4 +66,21 @@ Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
 
 You will end up with the IllegalStateException below basically indicating that your fleet is to tight and no valid solution can be found.
+<pre><samp>2013-06-18 12:26:36,664  INFO VehicleRoutingAlgorithm:123 algorithm starts
+2013-06-18 12:26:36,665  INFO CreateInitialSolution:69 create initial solution.
+Exception in thread "main" java.lang.IllegalStateException: given the vehicles, could not insert job
+	[id=231][locationId=231][coord=[x=-72.0][y=-87.0]][size=14][serviceTime=0.0][timeWindow=[start=0.0][end=1.7976931348623157E308]]
+	this might have the following reasons:
+	- no vehicle has the capacity to transport the job [check whether there is at least one vehicle that is capable to transport the job]
+	- the time-window cannot be met, even in a commuter tour the time-window is missed [check whether it is possible to reach the time-window on the shortest path or make hard time-windows soft]
+	- if you deal with finite vehicles, and the available vehicles are already fully employed, no vehicle can be found anymore to transport the job [add penalty-vehicles]
+	at algorithms.BestInsertion.run(BestInsertion.java:139)
+	at algorithms.CreateInitialSolution.createInitialSolution(CreateInitialSolution.java:76)
+	at algorithms.VehicleRoutingAlgorithms$1.informAlgorithmStarts(VehicleRoutingAlgorithms.java:518)
+	at basics.algo.VehicleRoutingAlgorithmListeners.algorithmStarts(VehicleRoutingAlgorithmListeners.java:168)
+	at basics.VehicleRoutingAlgorithm.algorithmStarts(VehicleRoutingAlgorithm.java:197)
+	at basics.VehicleRoutingAlgorithm.searchSolutions(VehicleRoutingAlgorithm.java:129)
+	at examples.MultipleDepotExampleWithPenaltyVehicles.main(MultipleDepotExampleWithPenaltyVehicles.java:82)
+
+
 
