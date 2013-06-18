@@ -16,3 +16,33 @@ Read the services first:
  */
 new VrpXMLReader(vrpBuilder).read("input/vrp_cordeau_08.xml");
 </code></pre>
+
+Define depots and vehicles:
+
+<pre><code>/*
+ * add vehicles with its depots
+ * 2 depots with the following coordinates:
+ * (-33,33), (33,-33)
+ * 
+ * each with 14 vehicles each with a capacity of 500 and a maximum duration of 310
+ */
+int nuOfVehicles = 14;
+int capacity = 500;
+Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
+Coordinate second = Coordinate.newInstance(33, -33);
+		
+int depotCounter = 1;
+for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
+&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_type",capacity).setCostPerDistance(1.0).build();
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_vehicle";
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance(vehicleId);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(vehicleType)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vehicle vehicle = vehicleBuilder.build();
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(vehicle);
+	}
+	depotCounter++;
+}
+</code></pre>
