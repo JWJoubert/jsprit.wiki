@@ -130,6 +130,6 @@ The problem will be looking like this:
 
 Running <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/input/algorithmConfig.xml" target="_blank">this algorithm</a> yields to the following solution:
 
-![solution_p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p08_solution.png).
+![solution_p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p08_solution.png)
 
 You can find the entire code <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/MultipleDepotExampleWithPenaltyVehicles.java" target="_blank">here</a>.
