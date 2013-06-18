@@ -74,13 +74,7 @@ Exception in thread "main" java.lang.IllegalStateException: given the vehicles, 
 	- no vehicle has the capacity to transport the job [check whether there is at least one vehicle that is capable to transport the job]
 	- the time-window cannot be met, even in a commuter tour the time-window is missed [check whether it is possible to reach the time-window on the shortest path or make hard time-windows soft]
 	- if you deal with finite vehicles, and the available vehicles are already fully employed, no vehicle can be found anymore to transport the job [add penalty-vehicles]
-	at algorithms.BestInsertion.run(BestInsertion.java:139)
-	at algorithms.CreateInitialSolution.createInitialSolution(CreateInitialSolution.java:76)
-	at algorithms.VehicleRoutingAlgorithms$1.informAlgorithmStarts(VehicleRoutingAlgorithms.java:518)
-	at basics.algo.VehicleRoutingAlgorithmListeners.algorithmStarts(VehicleRoutingAlgorithmListeners.java:168)
-	at basics.VehicleRoutingAlgorithm.algorithmStarts(VehicleRoutingAlgorithm.java:197)
-	at basics.VehicleRoutingAlgorithm.searchSolutions(VehicleRoutingAlgorithm.java:129)
-	at examples.MultipleDepotExampleWithPenaltyVehicles.main(MultipleDepotExampleWithPenaltyVehicles.java:82)
+</samp></pre>
 
 
 
