@@ -49,6 +49,17 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
 }
 </code></pre>
 
+Set infinit fleet-size and build the problem.
+<pre><code>/*
+ * define problem with finite fleet
+ */
+vrpBuilder.setFleetSize(FleetSize.FINITE);
+		
+/*
+ * build the problem
+ */
+VehicleRoutingProblem vrp = vrpBuilder.build();
+</code></pre>
 
 
 
