@@ -6,5 +6,46 @@ Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for
 
 Please visit for example <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/" target="_blank">this site</a> to get more information on Multiple Depot VRP.
 
+The first example shows you how define depots, vehicles and a problem with finite fleet-size. It is based on
+Cordeau's P01. All services of P01 are stored in an xml-file called vrp_cordeau_01.xml (see here).
+
+Read the services first:
+<pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+/*
+ * Read cordeau-instance p01, BUT only its services without any vehicles 
+ */
+new VrpXMLReader(vrpBuilder).read("input/vrp_cordeau_01.xml");
+</code></pre>
+
+Services are now memorized in the vrpBuilder.
+
+Define and add depots, vehicles and their types now.
+<pre><code>/*
+ * add vehicles with its depots
+ * 4 depots with the following coordinates:
+ * (20,20), (30,40), (50,30), (60,50)
+ * 
+ * each with 4 vehicles each with a capacity of 80
+ */
+int nuOfVehicles = 4;
+int capacity = 80;
+Coordinate firstDepotCoord = Coordinate.newInstance(20, 20);
+Coordinate second = Coordinate.newInstance(30, 40);
+Coordinate third = Coordinate.newInstance(50, 30);
+Coordinate fourth = Coordinate.newInstance(60, 50);
+		
+int depotCounter = 1;
+for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
+	for(int i=0;i<nuOfVehicles;i++){
+		VehicleType vehicleType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_type", capacity).setCostPerDistance(1.0).build();
+		Vehicle vehicle = VehicleImpl.VehicleBuilder.newInstance(depotCounter + "_" + (i+1) + "_vehicle").setLocationCoord(depotCoord).setType(vehicleType).build();
+		vrpBuilder.addVehicle(vehicle);
+	}
+	depotCounter++;
+}
+</code></pre>
+
+
+
 
 
