@@ -1,4 +1,4 @@
-Make sure your pom is prepared (see [Add dependencies to your pom](https://github.com/jsprit/jsprit/wiki/Define-mvn-dependency-in-your-pom)).
+Make sure your pom is prepared (see [Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom)).
 
 The following examples are based on the problem instances defined by 
 
