@@ -82,4 +82,4 @@ the following solution:
 
 ![p01](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p01_solution.png).
 
-You can find the code [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/MultipleDepotExample.java).
+You can find the code <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/MultipleDepotExample.java" target="_blank">here</a>.
