@@ -74,3 +74,5 @@ Define and run an algorithm to solve the problem.
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"input/algorithmConfig.xml");
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
+
+[Here] you can find the algorithm ("input/algorithmConfig.xml") used above.
