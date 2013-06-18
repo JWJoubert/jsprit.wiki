@@ -4,7 +4,7 @@ The following examples are based on the problem instances defined by
 
 Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for periodic and multi-depot vehicle routing problems. Networks, 30: 105–119. 
 
-Please visit [this site](http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/)), to get more information on Multiple Depot VRP.
+Please visit for example [this site](http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/), to get more information on Multiple Depot VRP.
 
 
 
