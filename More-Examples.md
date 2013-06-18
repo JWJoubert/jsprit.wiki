@@ -17,9 +17,9 @@ The bullet points show you what the respective example covers.
 - modifying existing algorithms
 - reading and creating the modified algorithm
 
-#### [Multiple Depot VRP]
+#### Multiple Depot VRP
 
-##### [Simple Multiple Depot VRP]
+##### [Simple Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP)
 - using CordeauReader to read Cordeau instances
 - dealing with finite fleet size
 - adding penalty vehicles (to allow invalid solutions)
