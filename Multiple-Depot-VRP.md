@@ -62,6 +62,6 @@ VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
 Plot it, to see how it looks like.
-<code><pre>SolutionPlotter.plotVrpAsPNG(vrp, "output/problem01.png", "p01");</code></pre>
+<pre><code>SolutionPlotter.plotVrpAsPNG(vrp, "output/problem01.png", "p01");</code></pre>
 
 
