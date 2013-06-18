@@ -20,8 +20,9 @@ The bullet points show you what the respective example covers.
 #### Multiple Depot VRP
 
 ##### [Simple Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP)
-- using CordeauReader to read Cordeau instances
+- setting up a VRP with Multiple Depots
+- defining depots, vehicles and their types
 - dealing with finite fleet size
-- adding penalty vehicles (to allow invalid solutions)
 
-##### [Advanced Multiple Depot VRP]
+##### [Advanced Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP-with-Penalty-Vehicles)
+- adding penalty vehicles to allow invalid solution temporarily
