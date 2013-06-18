@@ -7,7 +7,7 @@ Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for
 Please visit for example <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/" target="_blank">this site</a> to get more information on Multiple Depot VRP.
 
 This example shows you how define depots, vehicles and a problem with finite fleet-size, and how to add penalty-vehicles to deal with a tight fleet size. It is based on
-Cordeau's P08. All services of P01 are stored in an xml-file called vrp_cordeau_08.xml (see here).
+Cordeau's P08. All services of P08 are stored in an xml-file called vrp_cordeau_08.xml (you can find it here).
 
 Read the services first:
 <pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
