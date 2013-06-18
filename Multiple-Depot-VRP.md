@@ -38,7 +38,11 @@ int depotCounter = 1;
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
 	for(int i=0;i&lt;nuOfVehicles;i++){
 		VehicleType vehicleType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_type", capacity).setCostPerDistance(1.0).build();
-		Vehicle vehicle = VehicleImpl.VehicleBuilder.newInstance(depotCounter + "_" + (i+1) + "_vehicle").setLocationCoord(depotCoord).setType(vehicleType).build();
+                String vehicleId = depotCounter + "_" + (i+1) + "_vehicle";
+		Vehicle.Builder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance(vehicleId);
+                vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
+                vehicleBuilder.setType(vehicleType)
+                Vehicle vehicle = vehicleBuilder.build();
 		vrpBuilder.addVehicle(vehicle);
 	}
 	depotCounter++;
