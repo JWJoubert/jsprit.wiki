@@ -91,8 +91,8 @@ Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
 Coordinate second = Coordinate.newInstance(33, -33);
 		
 /*
- * Define number of penalty-vehicles
- * here: 4 penalty vehicles are introduced each with a fixed cost value of 50 and variable costs
+ * Define number of penalty-vehicles and their locations
+ * here: at each depot 4 penalty vehicles are introduced each with a fixed cost value of 50 and variable costs
  * that are 3 time higher than the vehicles in your fleet
  */
 int depotCounter = 1;
@@ -107,6 +107,16 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vehicle vehicle = vehicleBuilder.build();
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(vehicle);
 	}
+&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfPenaltyVehicles;i++){
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_penaltyType",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_penaltyVehicle";
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance(vehicleId);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(penaltyType)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vehicle penaltyVehicle = vehicleBuilder.build();
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(penaltyVehicle);
+}
 	depotCounter++;
 }
 </code></pre>
