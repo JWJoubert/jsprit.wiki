@@ -75,4 +75,4 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vr
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
 
-[Here] you can find the algorithm ("input/algorithmConfig.xml") used above.
+[Here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/input/algorithmConfig.xml) you can find the algorithm ("input/algorithmConfig.xml") used above.
