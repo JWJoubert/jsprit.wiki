@@ -49,7 +49,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
 }
 </code></pre>
 
-<strong><em>Note that there is no explicit depot definition. Depots are defined by vehicles' locations.</em></strong>
+<em>Note that there is no explicit depot definition. Depots are defined by vehicles' locations.</em>
 
 Set infinite fleet-size and build the problem.
 <pre><code>/*
