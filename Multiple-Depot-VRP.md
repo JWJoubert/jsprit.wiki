@@ -1,1 +1,1 @@
-sdf
+Make sure your pom is prepared ([prepare pom]())
