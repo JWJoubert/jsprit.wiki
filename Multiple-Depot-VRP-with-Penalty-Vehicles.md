@@ -46,3 +46,6 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 	depotCounter++;
 }
 </code></pre>
+
+if you then define and run an algorith like this:
+
