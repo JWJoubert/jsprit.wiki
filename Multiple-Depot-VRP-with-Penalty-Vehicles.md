@@ -64,3 +64,6 @@ VehicleRoutingProblem vrp = vrpBuilder.build();
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"input/algorithmConfig.xml");
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
+
+You will end up with the IllegalStateException below basically indicating that your fleet is to tight and no valid solution can be found.
+
