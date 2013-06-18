@@ -126,7 +126,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 
 The problem will be looking like this:
 
-![p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem08.png).
+![p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem08.png)
 
 Running this algorithm yields to the following solution:
 
