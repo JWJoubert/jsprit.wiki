@@ -47,9 +47,17 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 }
 </code></pre>
 
-if you then define and run an algorith like this:
+if you then build the problem, and define and run an algorith like this:
 <pre><code>
-
+/*
+ * define problem with finite fleet
+ */
+vrpBuilder.setFleetSize(FleetSize.FINITE);
+		
+/*
+ * build the problem
+ */
+VehicleRoutingProblem vrp = vrpBuilder.build();
 /*
  * solve the problem
  */
