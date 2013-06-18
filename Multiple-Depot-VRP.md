@@ -36,7 +36,7 @@ Coordinate fourth = Coordinate.newInstance(60, 50);
 		
 int depotCounter = 1;
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
-	for(int i=0;i&lt;nuOfVehicles;i++){
+&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
 		VehicleType vehicleType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_type", capacity).setCostPerDistance(1.0).build();
                 String vehicleId = depotCounter + "_" + (i+1) + "_vehicle";
 		Vehicle.Builder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance(vehicleId);
