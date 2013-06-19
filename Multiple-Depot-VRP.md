@@ -1,13 +1,18 @@
 [Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom).
 
-The following examples are based on the problem instances defined by 
+The following example is based on the problem instances defined by 
 
 Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for periodic and multi-depot vehicle routing problems. Networks, 30: 105–119. 
 
 Please visit for example <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/" target="_blank">this site</a> to get more information on Multiple Depot VRP.
 
-The first example shows you how define depots, vehicles and a problem with finite fleet-size. It is based on
-Cordeau's P01. All services of P01 are stored in an xml-file called vrp_cordeau_01.xml (you can find it [here](https://github.com/jsprit/jsprit/tree/master/jsprit-examples/input)).
+This example covers:
+- defining and creating different 'depots', vehicles and their types
+- defining a problem with finite fleet-size
+- reading and creating an algorithm
+- plotting the solution
+
+It is based on Cordeau's P01. All services of P01 are stored in an xml-file called vrp_cordeau_01.xml (you can find it [here](https://github.com/jsprit/jsprit/tree/master/jsprit-examples/input)).
 
 Read the services first:
 <pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
@@ -49,7 +54,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second,third,fourth)){
 }
 </code></pre>
 
-<em>Note that there is no explicit depot definition. Depots are defined by vehicles' locations.</em>
+<em>Note that there is no explicit depot definition. Depots are defined by the location of vehicles.</em>
 
 Set infinite fleet-size and build the problem.
 <pre><code>/*
@@ -82,4 +87,4 @@ the following solution:
 
 ![p01](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p01_solution.png)
 
-You can find the code <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/MultipleDepotExample.java" target="_blank">here</a>.
+You can find the entire code <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/MultipleDepotExample.java" target="_blank">here</a>.
