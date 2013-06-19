@@ -1,4 +1,4 @@
-Go to the directory where you want to have your local jsprit-repository and checkout jsprit-code
+Go to the directory where you want to have your local jsprit-repository and checkout the code
 
 <kbd>git clone https://github.com/jsprit/jsprit.git</kbd>
 
