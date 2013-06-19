@@ -52,7 +52,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 }
 </code></pre>
 
-if you then build the problem, and define and run an algorith like this:
+If you then build the problem, and define and run an algorithm like this:
 <pre><code>
 /*
  * define problem with finite fleet
@@ -70,7 +70,7 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vr
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
 
-You will end up with an IllegalStateException (see below) basically indicating that your fleet is to tight and no valid solution can be found.
+you will end up with an IllegalStateException (see below) basically indicating that your fleet is too tight and no valid solution can be found.
 <pre><samp>2013-06-18 12:26:36,664  INFO VehicleRoutingAlgorithm:123 algorithm starts
 2013-06-18 12:26:36,665  INFO CreateInitialSolution:69 create initial solution.
 Exception in thread "main" java.lang.IllegalStateException: given the vehicles, could not insert job
