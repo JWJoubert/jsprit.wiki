@@ -1,3 +1,5 @@
+[Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom).
+
 This example covers:
 - defining and creating different 'depots', vehicles and their types
 - defining a problem with finite fleet-size
@@ -10,11 +12,8 @@ Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for
 
 Please visit for example <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/" target="_blank">this site</a> to get more information on Multiple Depot VRP.
 
-All services of P01 are stored in an xml-file called vrp_cordeau_01.xml (you can find it [here](https://github.com/jsprit/jsprit/tree/master/jsprit-examples/input)).
+All services of P01 are stored in an xml-file called vrp_cordeau_01.xml (you can find it [here](https://github.com/jsprit/jsprit/tree/master/jsprit-examples/input)). To read them into your problemBuilder, code the following lines:
 
-[Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom).
-
-Read the services first:
 <pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 /*
  * Read cordeau-instance p01, BUT only its services without any vehicles 
@@ -22,9 +21,8 @@ Read the services first:
 new VrpXMLReader(vrpBuilder).read("input/vrp_cordeau_01.xml");
 </code></pre>
 
-Services are now memorized in the vrpBuilder.
+Define and add depots, vehicles and their types as follows:
 
-Define and add depots, vehicles and their types now.
 <pre><code>/*
  * add vehicles with its depots
  * 4 depots with the following coordinates:
