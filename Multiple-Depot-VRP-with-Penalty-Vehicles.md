@@ -116,7 +116,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp; * here: at each depot penalty vehicles are introduced each with a fixed cost value of 50 and variable costs 
 &nbsp;&nbsp;&nbsp;&nbsp; * that are 3 time higher than the vehicles in your regular fleet
 &nbsp;&nbsp;&nbsp;&nbsp; * make sure your penaltyType has the same id as the types in your regular fleet (to mark the  
-&nbsp;&nbsp;&nbsp;&nbsp; * penaltyVehicleType as penalty-type four the vehicle-type you actually want to be penalized after 
+&nbsp;&nbsp;&nbsp;&nbsp; * penaltyVehicleType as penalty-type for the vehicle-type you actually want to be penalized after 
 &nbsp;&nbsp;&nbsp;&nbsp; * the number of regular vehicles are exceeded).
 &nbsp;&nbsp;&nbsp;&nbsp; * Note that only one penalty vehicle is defined which can be employed as often as it is required.
 &nbsp;&nbsp;&nbsp;&nbsp; */
