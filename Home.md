@@ -28,6 +28,10 @@ If you want to contribute (which would be great) or customize jsprit, checkout a
 
 Build the code (to develop it).
 
+## [Changelog](https://github.com/jsprit/jsprit/wiki/Changelog)
+
+Shows you changes in the api to fix your code easily.
+
 ## [Releases](https://github.com/jsprit/jsprit/wiki/Releases)
 
 Gives an overview of the releases.
