@@ -111,8 +111,10 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
  * Define penalty-vehicles and their locations
  * here: at each depot a penalty vehicles are introduced each with a fixed cost value of 50 and variable costs
  * that are 3 time higher than the vehicles in your regular fleet
+ * make sure your penaltyType has the same id as the types in your regular fleet (to mark the  
+ * penaltyVehicleType as penalty-type four the vehicle-type you actually want to be penalized after 
+ * the number of regular vehicles are exceeded.
  */
-//define penalty-type with the same id, but other higher fixed and variable costs
 &nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyBaseType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
 /*
 * to mark the penalty-type as penalty-type, wrap it with PenaltyVehicleType
