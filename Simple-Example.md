@@ -17,13 +17,13 @@ First, build a vehicle with its vehicle-type:
 <pre><code>/*
  * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 2
  */
-VehicleType.Builder vehicleTypeBuilder = VehicleImpl.VehicleType.Builder.newInstance("vehicleType",2);
+VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",2);
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
 /*
  * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
  */
-VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance("vehicle");
+VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
 vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
