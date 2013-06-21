@@ -129,6 +129,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 
 &nbsp;&nbsp;&nbsp;&nbsp;//set the penaltyVehicleType
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(penaltyVehicleType)
+
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
 &nbsp;&nbsp;&nbsp;&nbsp;Vehicle penaltyVehicle = vehicleBuilder.build();
 &nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(penaltyVehicle);
