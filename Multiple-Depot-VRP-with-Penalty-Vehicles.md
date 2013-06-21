@@ -113,7 +113,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
  * that are 3 time higher than the vehicles in your regular fleet
  * make sure your penaltyType has the same id as the types in your regular fleet (to mark the  
  * penaltyVehicleType as penalty-type four the vehicle-type you actually want to be penalized after 
- * the number of regular vehicles are exceeded.
+ * the number of regular vehicles are exceeded).
  */
 &nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyBaseType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
 /*
@@ -125,6 +125,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_penaltyVehicle";
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.Builder vehicleBuilder = VehicleImpl.Builder.newInstance(vehicleId);
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
+
 //set the penaltyVehicleType
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(penaltyVehicleType)
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
