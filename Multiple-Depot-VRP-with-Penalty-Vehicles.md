@@ -108,19 +108,22 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(vehicle);
 	}
 /*
- * Define number of penalty-vehicles and their locations
- * here: at each depot 4 penalty vehicles are introduced each with a fixed cost value of 50 and variable costs
- * that are 3 time higher than the vehicles in your fleet
+ * Define penalty-vehicles and their locations
+ * here: at each depot a penalty vehicles are introduced each with a fixed cost value of 50 and variable costs
+ * that are 3 time higher than the vehicles in your regular fleet
  */
-
-&nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
-
-&nbsp;&nbsp;&nbsp;&nbsp;PenaltyVehicleType penaltyVehicleType = new PenaltyVehicleType(penaltyType);
+//define penalty-type with the same id, but other higher fixed and variable costs
+&nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyBaseType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
+/*
+* to mark the penalty-type as penalty-type, wrap it with PenaltyVehicleType
+* to tell the fleetManager that this is not a regular but a penalty vehicle
+*/
+&nbsp;&nbsp;&nbsp;&nbsp;PenaltyVehicleType penaltyVehicleType = new PenaltyVehicleType(penaltyBaseType);
 
 &nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_penaltyVehicle";
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.Builder vehicleBuilder = VehicleImpl.Builder.newInstance(vehicleId);
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
-
+//set the penaltyVehicleType
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(penaltyVehicleType)
 &nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
 &nbsp;&nbsp;&nbsp;&nbsp;Vehicle penaltyVehicle = vehicleBuilder.build();
