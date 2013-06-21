@@ -7,7 +7,7 @@ This example covers:
 
 It is based on the problem instance P08 defined by 
 
-Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for periodic and multi-depot vehicle routing problems. Networks, 30: 105–119. 
+<em>Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for periodic and multi-depot vehicle routing problems. Networks, 30: 105–119.</em> 
 
 Please visit for example <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/" target="_blank">this site</a> to get more information on Multiple Depot VRP.
 
@@ -33,10 +33,11 @@ Define depots and vehicles:
  */
 int nuOfVehicles = 14;
 int capacity = 500;
+double maxDuration = 310;
 Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
-Coordinate second = Coordinate.newInstance(33, -33);
-		
+Coordinate second = Coordinate.newInstance(33, -33);		
 int depotCounter = 1;
+
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setCostPerDistance(1.0).build();
@@ -92,10 +93,11 @@ To avoid this, just give your algorithm some space to search for a valid solutio
  */
 int nuOfVehicles = 14;
 int capacity = 500;
+double maxDuration = 310;
 Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
 Coordinate second = Coordinate.newInstance(33, -33);
-
 int depotCounter = 1;
+
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setCostPerDistance(1.0).build();
