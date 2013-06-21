@@ -39,9 +39,9 @@ Coordinate second = Coordinate.newInstance(33, -33);
 int depotCounter = 1;
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_type",capacity).setCostPerDistance(1.0).build();
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setCostPerDistance(1.0).build();
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_vehicle";
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance(vehicleId);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance(vehicleId);
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(vehicleType)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
@@ -81,7 +81,7 @@ Exception in thread "main" java.lang.IllegalStateException: given the vehicles, 
 	- if you deal with finite vehicles, and the available vehicles are already fully employed, no vehicle can be found anymore to transport the job [add penalty-vehicles]
 </samp></pre>
 
-To avoid this, just give your algorithm some space to search for a valid solution by allowing invalid solutions temporarily. Go back to the problem definition where you defined the vehicles and add penalty-vehicles to problem. The vehicles are named penalty-vehicles here, since their employment is penalized with higher fixed and variable costs. You determine the penalty.
+To avoid this, just give your algorithm some space to search for a valid solution by allowing invalid solutions temporarily. Go back to the problem definition where you defined the vehicles and add penalty-vehicles to your problem. The vehicles are named penalty-vehicles here, since their employment is penalized with higher costs, e.g. higher fixed and variable costs. You determine the magnitude of the penalty.
 
 <pre><code>/*
  * add vehicles with its depots
@@ -94,16 +94,13 @@ int nuOfVehicles = 14;
 int capacity = 500;
 Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
 Coordinate second = Coordinate.newInstance(33, -33);
-/*
- * Number of penalty-vehicles
- */
-int nuOfPenaltyVehicles = 4;		
+
 int depotCounter = 1;
 for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 &nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleType.Builder.newInstance(depotCounter + "_" + (i+1) + "_type",capacity).setCostPerDistance(1.0).build();
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setCostPerDistance(1.0).build();
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_vehicle";
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.VehicleBuilder.newInstance(vehicleId);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance(vehicleId);
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(vehicleType)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
