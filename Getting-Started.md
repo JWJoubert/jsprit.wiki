@@ -39,7 +39,7 @@ For example, if you want to use the release v0.0.3 of jsprit-core, add:
 &lt;/dependency&gt;
 </code></pre>
 
-<strong>Note that as long as versions 0.0.x for releases and snapshots are used, the api can changed frequently. Thus, it is recommended to use the latest 0.0.x snapshot at this stage, since all further examples are adapted to the latest snapshot.</strong>
+<strong>Note that as long as versions 0.0.x for releases and snapshots are used, the api can change frequently. Thus, it is recommended to use the latest 0.0.x snapshot at this stage, since all further examples are adapted to the latest snapshot.</strong>
 
 Add the latest snapshot to your pom.
 
