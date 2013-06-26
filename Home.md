@@ -2,7 +2,7 @@ jsprit is a java based, open source toolkit for solving a set of well-known <a h
 It is lightweight and easy-to-use, and based on heuristics currently solving the following problems:
 - <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/capacitated-vrp/" target="_blank">Capacitated VRP</a><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/1372278707_table_chart.png" title="Benchmark">
 - <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/multiple-depot-vrp/" target="_blank">Multiple Depot VRP</a> <a href="https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/1372278707_table_chart.png" title="Benchmark"> 
-- <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/vrp-with-time-windows/" target="_blank">VRP with time windows</a>
+- <a href="http://neo.lcc.uma.es/vrp/vrp-flavors/vrp-with-time-windows/" target="_blank">VRP with time windows</a><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/1372278707_table_chart.png" title="Benchmark">
 - VRP with heterogeneous fleet
 - Time-dependent VRP
 
