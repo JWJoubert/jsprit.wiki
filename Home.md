@@ -8,8 +8,6 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 
 Modifying the algorithms and visualising the discovered solutions is as easy and handy as reading classical VRP instances to benchmark the algorithms.
 
-<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"> - Code Example   <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/1372278707_table_chart.png"> - Benchmark
-
 ## [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 
 Setting up jsprit and the like.
