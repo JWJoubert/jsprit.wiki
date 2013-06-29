@@ -10,7 +10,9 @@
 <td>% bestKnown</td>
 </tr>
 <tr>
-<td>row 2, cell 1</td>
-<td>row 2, cell 2</td>
+<td>P01</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
 </tr>
 </table> 
