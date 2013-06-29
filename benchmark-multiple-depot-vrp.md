@@ -2,6 +2,8 @@
 <tr>
 <td>algorithm</td>
 <td><a href="">algorithmConfig.xml</a></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>instance</td>
