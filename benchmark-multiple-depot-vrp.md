@@ -1,4 +1,4 @@
-<table border="1">
+<table>
 <tr>
 <td>algorithm</td>
 <td><a href="">algorithmConfig.xml</a></td>
