@@ -2,7 +2,7 @@ This benchmark is based on the instances defined by:
 
 <em>Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for periodic and multi-depot vehicle routing problems. Networks, 30: 105–119.</em>
 
-P01-P20
+P01-P20:
 <table>
 <tr>
 <th>rank</th>
@@ -28,8 +28,35 @@ P01-P20
 <td align="right">?</td>
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
-
 </table> 
+
+PR01-PR10:
+<table>
+<tr>
+<th>rank</th>
+<th>config-file</th>
+<th>config-finder</td>
+<th>avg. compTime [sec]</th>
+<th>avg. result</th>
+<th>detailed results</th>
+</tr>
+<tr>
+<td>1</td>
+<td><a href="">algorithmConfig.xml</a></td>
+<td>schroeder</td>
+<td align="right">?</td>
+<td align="right">?</td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="">greedyConfig.xml</a></td>
+<td>schroeder</td>
+<td align="right">?</td>
+<td align="right">?</td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+</table>
 
 <table>
 <tr>
