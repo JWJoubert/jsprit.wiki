@@ -1,14 +1,5 @@
 <table>
 <tr>
-<td>algorithm</td>
-<td><a href="">algorithmConfig.xml</a></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
-<table>
-<tr>
 <th>instance</th>
 <th>compTime [sec]</th>
 <th>result</th>
