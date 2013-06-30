@@ -11,6 +11,7 @@ P01-P20:
 <th>computer</th>
 <th>avg. compTime [sec]</th>
 <th>avg. result</th>
+<th>avg.&Delta; bestKnown [in %]
 <th>detailed results</th>
 </tr>
 <tr>
@@ -20,6 +21,7 @@ P01-P20:
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">?</td>
 <td align="right">?</td>
+<td align="right">?</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
@@ -27,6 +29,7 @@ P01-P20:
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
+<td align="right">?</td>
 <td align="right">?</td>
 <td align="right">?</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
