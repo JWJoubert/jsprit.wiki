@@ -38,7 +38,8 @@ PR01-PR10:
 <tr>
 <th>rank</th>
 <th>config-file</th>
-<th>config-finder</td>
+<th>config-finder</th>
+<th>computer</th>
 <th>avg. compTime [sec]</th>
 <th>avg. result</th>
 <th>detailed results</th>
@@ -47,20 +48,21 @@ PR01-PR10:
 <td>1</td>
 <td><a href="">algorithmConfig.xml</a></td>
 <td>schroeder</td>
+<td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">?</td>
 <td align="right">?</td>
-<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/details-benchmark-mdvrp-p01-p20-1"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
 <td>2</td>
 <td><a href="">greedyConfig.xml</a></td>
 <td>schroeder</td>
+<td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">?</td>
 <td align="right">?</td>
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
-</table>
-
+</table> 
 
 Loading and using one of the above algorithms is simple. 
 
