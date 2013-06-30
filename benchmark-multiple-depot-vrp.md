@@ -18,7 +18,7 @@ P01-P20:
 <td>schroeder</td>
 <td align="right">?</td>
 <td align="right">?</td>
-<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/details-benchmark-mdvrp-p01-p20-1"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
 <td>2</td>
