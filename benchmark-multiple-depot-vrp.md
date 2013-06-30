@@ -13,7 +13,7 @@
 <td>schroeder</td>
 <td>?</td>
 <td>?</td>
-<td><img scr="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="details"></td>
+<td><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="details"></td>
 </tr>
 </table> 
 
