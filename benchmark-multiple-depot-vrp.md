@@ -7,7 +7,8 @@ P01-P20:
 <tr>
 <th>rank</th>
 <th>config-file</th>
-<th>config-finder</td>
+<th>config-finder</th>
+<th>computer</th>
 <th>avg. compTime [sec]</th>
 <th>avg. result</th>
 <th>detailed results</th>
