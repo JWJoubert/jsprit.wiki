@@ -24,7 +24,7 @@ P01-P20:
 </tr>
 <tr>
 <td>2</td>
-<td><a href="">greedyConfig.xml</a></td>
+<td><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-big.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">?</td>
