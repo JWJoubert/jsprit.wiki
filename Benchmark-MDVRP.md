@@ -75,4 +75,5 @@ Loading and using one of the above algorithms is as simple as taking the followi
 1. Download config-file (e.g. right click mouse, save target) and
 2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/downloadedConfigFile.xml")</code>
 
+If you do not know yet how to set up a problem and run an algorithm, please visit <a href="">Simple Example</a>.
 Did you find a better configuration? Report it and you will find yourself in the tables above.
