@@ -57,3 +57,8 @@ PR01-PR10:
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table>
+
+Using one of the above algorithm is simple. 
+
+1. Download xml-file (e.g. right click mouse, save target)
+2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm("yourPath/downloadedConfigFile.xml")</code>
