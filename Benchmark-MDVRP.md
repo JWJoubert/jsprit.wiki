@@ -52,10 +52,10 @@ PR01-PR10:
 <td>1</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
-<td>2.26 GHz Intel Core 2 Duo</td>	 	
-<td align="right">79.66</td>
-<td align="right">2251.99</td>
-<td align="right">1.54</td>
+<td>2.26 GHz Intel Core 2 Duo</td> 	
+<td align="right">99.97</td>
+<td align="right">1935.59</td>
+<td align="right">1.53</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,pr%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
