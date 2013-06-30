@@ -3,7 +3,7 @@
 <th>instance</th>
 <th>compTime [sec]</th>
 <th>result</th>
-<th>delta bestKnown [in %]</th>
+<th>&Delta; bestKnown [in %]</th>
 </tr>
 <tr>
 <td>p01</td>
