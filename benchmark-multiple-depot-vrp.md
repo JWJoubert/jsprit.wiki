@@ -57,24 +57,3 @@ PR01-PR10:
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table>
-
-<table>
-<tr>
-<td>algorithm</td>
-<td><a href="">algorithmConfig.xml</a></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>instance</td>
-<td>compTime[sec]</td>
-<td>result</td>
-<td>% bestKnown</td>
-</tr>
-<tr>
-<td>P01</td>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-</tr>
-</table> 
