@@ -66,7 +66,7 @@ PR01-PR10:
 
 Loading and using one of the above algorithms is as simple as taking the following two steps: 
 
-1. Download xml-file (e.g. right click mouse, save target) and
+1. Download config-file (e.g. right click mouse, save target) and
 2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/downloadedConfigFile.xml")</code>
 
 Did you find a better configuration? Report it and you will find yourself in the tables above.
