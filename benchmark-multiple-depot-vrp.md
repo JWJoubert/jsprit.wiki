@@ -1,5 +1,24 @@
 <table>
 <tr>
+<th>rank</th>
+<th>config-file</th>
+<th>config-finder</td>
+<th>avg. compTime [sec]</th>
+<th>avg. result</th>
+<th>details</th>
+</tr>
+<tr>
+<td>1</td>
+<td><a href="">algorithmConfig.xml</a></td>
+<td>schroeder</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+</table> 
+
+<table>
+<tr>
 <td>algorithm</td>
 <td><a href="">algorithmConfig.xml</a></td>
 <td></td>
