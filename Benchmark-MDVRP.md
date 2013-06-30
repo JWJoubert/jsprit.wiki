@@ -11,7 +11,7 @@ P01-P20:
 <th>computer</th>
 <th>&Oslash; compTime [sec]</th>
 <th>&Oslash; result</th>
-<th>&Oslash; &Delta; best [in %]
+<th>&Oslash; &Delta; best-known [in %]
 <th>detailed results</th>
 </tr>
 <tr>
@@ -45,7 +45,7 @@ PR01-PR10:
 <th>computer</th>
 <th>&Oslash; compTime [sec]</th>
 <th>&Oslash; result</th>
-<th>&Oslash; &Delta; best [in %]
+<th>&Oslash; &Delta; best-known [in %]
 <th>detailed results</th>
 </tr>
 <tr>
