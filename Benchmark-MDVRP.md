@@ -9,9 +9,9 @@ P01-P20:
 <th>config-file</th>
 <th>config-finder</th>
 <th>computer</th>
-<th>avg. compTime [sec]</th>
-<th>avg. result</th>
-<th>avg.&Delta; bestKnown [in %]
+<th>avg.compTime [sec]</th>
+<th>avg.result</th>
+<th>avg. &Delta; bestKnown [in %]
 <th>detailed results</th>
 </tr>
 <tr>
@@ -43,8 +43,8 @@ PR01-PR10:
 <th>config-file</th>
 <th>config-finder</th>
 <th>computer</th>
-<th>avg. compTime [sec]</th>
-<th>avg. result</th>
+<th>avg.compTime [sec]</th>
+<th>avg.result</th>
 <th>detailed results</th>
 </tr>
 <tr>
