@@ -5,7 +5,7 @@
 <th>config-finder</td>
 <th>avg. compTime [sec]</th>
 <th>avg. result</th>
-<th>details</th>
+<th>detailed results</th>
 </tr>
 <tr>
 <td>1</td>
@@ -13,7 +13,7 @@
 <td>schroeder</td>
 <td>?</td>
 <td>?</td>
-<td><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="details"></a></td>
+<td><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table> 
 
