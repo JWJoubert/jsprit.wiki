@@ -11,7 +11,7 @@ P01-P20:
 <th>computer</th>
 <th>&Oslash; compTime [sec]</th>
 <th>&Oslash; result</th>
-<th>&Oslash; &Delta; bestKnown [in %]
+<th>&Oslash; &Delta; best [in %]
 <th>detailed results</th>
 </tr>
 <tr>
