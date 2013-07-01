@@ -43,7 +43,7 @@ For example, if you want to use the release v0.0.3 of jsprit-core, add:
 
 [Add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom).
 
-Go ahead and show me a [simple example](https://github.com/jsprit/jsprit/wiki/Example) of how to setup and solve a vehicle routing problem.
+Go ahead and show me a [simple example](https://github.com/jsprit/jsprit/wiki/Simple-Example) of how to setup and solve a vehicle routing problem.
 
 
 
