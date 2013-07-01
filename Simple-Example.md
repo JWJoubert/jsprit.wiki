@@ -1,6 +1,6 @@
 This example covers
 - building a problem,
-- building vehicleTypes and vehicles,
+- building vehicleTypes and vehicles with capacity restriction,
 - building services (or customer locations),  
 - plotting the problem,
 - reading and running a predefined algorithm,
