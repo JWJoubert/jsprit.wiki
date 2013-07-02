@@ -16,7 +16,7 @@ vrpnc1-14:
 </tr>
 <tr>
 <td>1</td>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/cvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>2.26 GHz Intel Core 2 Duo</td>	 	
 <td align="right">14.56</td>
@@ -26,7 +26,7 @@ vrpnc1-14:
 </tr>
 <tr>
 <td>2</td>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/cvrp_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">1.82</td>
