@@ -32,7 +32,7 @@ vrpnc1-14:
 <td align="right">1.82</td>
 <td align="right">1077.86</td>
 <td align="right">9.45</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bprblm=cvrp%5D%5Binst=christofides%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table> 
 
