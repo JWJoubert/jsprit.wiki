@@ -29,9 +29,9 @@ vrpnc1-14:
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
-<td align="right">19.32</td>
-<td align="right">2329.56</td>
-<td align="right">5.1</td>
+<td align="right">1.82</td>
+<td align="right">1077.86</td>
+<td align="right">9.45</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table> 
