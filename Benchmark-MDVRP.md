@@ -6,8 +6,8 @@ P01-P20:
 <table>
 <tr>
 <th>rank</th>
-<th>config-file</th>
-<th>config-finder</th>
+<th>config file</th>
+<th>config finder</th>
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
