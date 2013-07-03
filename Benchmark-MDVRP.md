@@ -5,7 +5,6 @@ This benchmark is based on the instances defined by:
 P01-P20:
 <table>
 <tr>
-<th>rank</th>
 <th>config file</th>
 <th>config finder</th>
 <th>remark</th>
@@ -16,7 +15,6 @@ P01-P20:
 <th>details</th>
 </tr>
 <tr>
-<td>1</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>extensive search</td>
@@ -27,7 +25,6 @@ P01-P20:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
-<td>2</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>greedy search</td>
@@ -42,7 +39,6 @@ P01-P20:
 PR01-PR10:
 <table>
 <tr>
-<th>rank</th>
 <th>config file</th>
 <th>config finder</th>
 <th>remark</th>
@@ -53,7 +49,6 @@ PR01-PR10:
 <th>details</th>
 </tr>
 <tr>
-<td>1</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>extensive search</td>
@@ -64,7 +59,6 @@ PR01-PR10:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,pr%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
-<td>2</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
 <td>greedy search</td>
