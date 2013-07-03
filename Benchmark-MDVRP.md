@@ -34,6 +34,16 @@ P01-P20:
 <td align="right">6.09</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
+<tr>
+<td align="center"></td>
+<td>schroeder</td>
+<td>2 seconds search</td>
+<td>2.26 GHz Intel Core 2 Duo</td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
 </table> 
 
 PR01-PR10:
