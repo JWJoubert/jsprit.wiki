@@ -24,10 +24,10 @@ This benchmark is based on the instances defined by:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
-<td>extensive search</td>
+<td align="center"></td>
+<td></td>
 <td>PR01-10</td>
-<td>2.26 GHz Intel Core 2 Duo</td> 	
+<td></td> 	
 <td align="right">119.48</td>
 <td align="right">1941.37</td>
 <td align="right">2.24</td>
