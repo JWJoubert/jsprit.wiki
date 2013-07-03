@@ -6,7 +6,6 @@ P01-P20:
 <table>
 <tr>
 <th>config file</th>
-<th>config finder</th>
 <th>remark</th>
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
@@ -16,7 +15,6 @@ P01-P20:
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
-<td>schroeder</td>
 <td>extensive search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>	 	
 <td align="right">47.22</td>
@@ -26,7 +24,6 @@ P01-P20:
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
-<td>schroeder</td>
 <td>greedy search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">17.85</td>
@@ -36,7 +33,6 @@ P01-P20:
 </tr>
 <tr>
 <td align="center"></td>
-<td>schroeder</td>
 <td>2 seconds search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right"></td>
@@ -50,7 +46,6 @@ PR01-PR10:
 <table>
 <tr>
 <th>config file</th>
-<th>config finder</th>
 <th>remark</th>
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
@@ -60,7 +55,6 @@ PR01-PR10:
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
-<td>schroeder</td>
 <td>extensive search</td>
 <td>2.26 GHz Intel Core 2 Duo</td> 	
 <td align="right">119.48</td>
@@ -70,7 +64,6 @@ PR01-PR10:
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
-<td>schroeder</td>
 <td>greedy search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">35.89</td>
@@ -80,7 +73,6 @@ PR01-PR10:
 </tr>
 <tr>
 <td align="center"></td>
-<td>schroeder</td>
 <td>2 seconds search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right"></td>
