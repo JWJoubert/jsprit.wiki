@@ -5,6 +5,7 @@ This benchmark is based on the instances defined by:
 P01-P20:
 <table>
 <tr>
+<th>inst</th>
 <th>config file</th>
 <th>remark</th>
 <th>computer</th>
@@ -14,6 +15,7 @@ P01-P20:
 <th>details</th>
 </tr>
 <tr>
+<td>P01-12</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>	 	
@@ -23,6 +25,7 @@ P01-P20:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
+<td>P01-12</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
@@ -32,6 +35,7 @@ P01-P20:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
+<td>P01-12</td>
 <td align="center"></td>
 <td>2 seconds search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
