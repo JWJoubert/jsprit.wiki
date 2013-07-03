@@ -32,8 +32,8 @@ P01-P20:
 <td>schroeder</td>
 <td>greedy search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
-<td align="right">19.32</td>
-<td align="right">2329.56</td>
+<td align="right">17.85</td>
+<td align="right">1951.98</td>
 <td align="right">6.09</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
