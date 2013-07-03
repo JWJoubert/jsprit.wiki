@@ -78,6 +78,17 @@ PR01-PR10:
 <td align="right">7.72</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,pr%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
+<tr>
+<td align="center"></td>
+<td>schroeder</td>
+<td>2 seconds search</td>
+<td>2.26 GHz Intel Core 2 Duo</td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+
 </table> 
 
 Loading and using one of the above algorithms is as simple as taking the following two steps: 
