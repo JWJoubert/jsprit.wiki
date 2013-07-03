@@ -5,9 +5,9 @@ This benchmark is based on the instances defined by:
 P01-P20:
 <table>
 <tr>
-<th>inst</th>
 <th>config file</th>
 <th>remark</th>
+<th>inst</th>
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
@@ -15,9 +15,9 @@ P01-P20:
 <th>details</th>
 </tr>
 <tr>
-<td>P01-12</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
+<td>P01-12</td>
 <td>2.26 GHz Intel Core 2 Duo</td>	 	
 <td align="right">47.22</td>
 <td align="right">1894.76</td>
@@ -25,9 +25,9 @@ P01-P20:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
-<td>P01-12</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
+<td>P01-12</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">17.85</td>
 <td align="right">1951.98</td>
@@ -35,9 +35,9 @@ P01-P20:
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,p%5D%5Balgo=2%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
-<td>P01-12</td>
 <td align="center"></td>
 <td>2 seconds search</td>
+<td>P01-12</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right"></td>
 <td align="right"></td>
