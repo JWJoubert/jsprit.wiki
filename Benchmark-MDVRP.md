@@ -45,7 +45,7 @@ PR01-PR10:
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
-<th>&Oslash; &Delta; best-known [in %]
+<th>&Oslash; &Delta; best* [in %]
 <th>details</th>
 </tr>
 <tr>
