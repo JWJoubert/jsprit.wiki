@@ -33,9 +33,6 @@ This benchmark is based on the instances defined by:
 <td align="right">2.24</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,pr%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
-
-
-
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
@@ -49,6 +46,7 @@ This benchmark is based on the instances defined by:
 <tr>
 <td align="center"></td>
 <td></td>
+<td>PR01-10</td>
 <td></td>
 <td align="right">35.89</td>
 <td align="right">2045.39</td>
