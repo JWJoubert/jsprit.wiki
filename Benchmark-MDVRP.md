@@ -37,7 +37,7 @@ This benchmark is based on the instances defined by:
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>P01-12</td>
-<td>2.26 GHz Intel Core 2 Duo</td>
+<td></td>
 <td align="right">17.85</td>
 <td align="right">1951.98</td>
 <td align="right">6.09</td>
@@ -57,7 +57,7 @@ This benchmark is based on the instances defined by:
 <td align="center"></td>
 <td>2 seconds search</td>
 <td>P01-12</td>
-<td>2.26 GHz Intel Core 2 Duo</td>
+<td></td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
