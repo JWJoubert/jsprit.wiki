@@ -54,7 +54,7 @@ PR01-PR10:
 <td>schroeder</td>
 <td>2.26 GHz Intel Core 2 Duo</td> 	
 <td align="right">119.48</td>
-<td align="right">1935.59</td>
+<td align="right">1941.37</td>
 <td align="right">1.53</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,pr%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
