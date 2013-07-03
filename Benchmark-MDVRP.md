@@ -9,7 +9,7 @@ P01-P20:
 <th>config-file</th>
 <th>config-finder</th>
 <th>computer</th>
-<th>&Oslash; compTime [sec]</th>
+<th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
 <th>&Oslash; &Delta; best-known [in %]
 <th>detailed results</th>
