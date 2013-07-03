@@ -187,6 +187,6 @@
 <td>null</td>
 </tr>
 </table>
-avg. percentage deviation to best-known result 7.72
+avg. percentage deviation to best-known result: 7.72
 
-avg. percentage deviation to best-known vehicles null
+avg. percentage deviation to best-known vehicles; null
