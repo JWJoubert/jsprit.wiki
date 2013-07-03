@@ -8,6 +8,7 @@ P01-P20:
 <th>rank</th>
 <th>config file</th>
 <th>config finder</th>
+<th>remark</th>
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
@@ -18,6 +19,7 @@ P01-P20:
 <td>1</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
+<td>extensive search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>	 	
 <td align="right">47.22</td>
 <td align="right">1894.76</td>
@@ -28,6 +30,7 @@ P01-P20:
 <td>2</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
+<td>greedy search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">19.32</td>
 <td align="right">2329.56</td>
@@ -40,8 +43,9 @@ PR01-PR10:
 <table>
 <tr>
 <th>rank</th>
-<th>config-file</th>
-<th>config-finder</th>
+<th>config file</th>
+<th>config finder</th>
+<th>remark</th>
 <th>computer</th>
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
@@ -52,6 +56,7 @@ PR01-PR10:
 <td>1</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_1.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
+<td>extensive search</td>
 <td>2.26 GHz Intel Core 2 Duo</td> 	
 <td align="right">119.48</td>
 <td align="right">1941.37</td>
@@ -62,6 +67,7 @@ PR01-PR10:
 <td>2</td>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>schroeder</td>
+<td>greedy search</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right">35.89</td>
 <td align="right">2045.39</td>
