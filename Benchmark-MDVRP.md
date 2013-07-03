@@ -48,31 +48,8 @@ This benchmark is based on the instances defined by:
 </tr>
 <tr>
 <td align="center"></td>
-<td>2 seconds search</td>
-<td>P01-12</td>
-<td>2.26 GHz Intel Core 2 Duo</td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
-</tr>
-</table> 
-
-PR01-PR10:
-<table>
-<tr>
-<th>config file</th>
-<th>remark</th>
-<th>computer</th>
-<th>&Oslash; time [sec]</th>
-<th>&Oslash; result</th>
-<th>&Oslash; &Delta; best* [in %]
-<th>details</th>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/mdvrp_algorithmConfig_2.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
-<td>greedy search</td>
-<td>2.26 GHz Intel Core 2 Duo</td>
+<td></td>
+<td></td>
 <td align="right">35.89</td>
 <td align="right">2045.39</td>
 <td align="right">7.72</td>
@@ -81,14 +58,13 @@ PR01-PR10:
 <tr>
 <td align="center"></td>
 <td>2 seconds search</td>
+<td>P01-12</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
-
-</table> 
 
 Loading and using one of the above algorithms is as simple as taking the following two steps: 
 
