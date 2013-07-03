@@ -12,7 +12,7 @@ P01-P20:
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
 <th>&Oslash; &Delta; best* [in %]
-<th>detailed results</th>
+<th>details</th>
 </tr>
 <tr>
 <td>1</td>
