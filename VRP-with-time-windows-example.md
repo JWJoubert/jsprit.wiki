@@ -60,3 +60,37 @@ Service service5 = ...
 Service service6 = ...
 </code></pre>
 
+Put vehicle and services together to setup the problem.
+<pre><code>/*
+ * again define a builder to build the VehicleRoutingProblem
+ */
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+vrpBuilder.addVehicle(vehicle);
+vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
+vrpBuilder.addService(service5).addService(service6);
+/*
+ * build the problem
+ * by default, the problem is specified such that FleetSize is INFINITE, i.e. an infinite number of 
+ * the defined vehicles can be used to solve the problem
+ * by default, transport costs are computed as Euclidean distances
+ */
+VehicleRoutingProblem problem = vrpBuilder.build();
+</code></pre>
+
+
+To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
+<pre><code>/*
+* get the algorithm out-of-the-box. 
+*/
+VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(problem);		
+
+/*
+* and search a solution which returns a collection of solution (here only one solution is in the collection)
+*/
+Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions();
+	
+/*
+ * use helper to get the best 
+ */
+VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
+</code></pre>
