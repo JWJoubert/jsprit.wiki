@@ -78,7 +78,7 @@ VehicleRoutingProblem problem = vrpBuilder.build();
 
 
 To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implemenation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
-You might be interested in other algorithms, <a href="" target="_blank">here</a> you can find set of ready-to-use and benchmarked algorithms.
+You might be interested in other algorithms, <a href="" target="_blank">here</a> you can find a set of ready-to-use and benchmarked algorithms.
 
 <pre><code>/*
 * get the algorithm out-of-the-box. 
