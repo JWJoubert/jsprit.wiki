@@ -95,3 +95,5 @@ Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions(
  */
 VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 </code></pre>
+
+Please visit <a href="https://github.com/jsprit/jsprit/wiki/Simple-Example">Simple Example</a> to get to know how you can analyse the solution.
