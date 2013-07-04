@@ -30,3 +30,5 @@ vehicleBuilder.setLatestArrival(1236);
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
+
+Build services 1-6 now, by coding:
