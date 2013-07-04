@@ -37,9 +37,15 @@ Build services 1-6 now, by coding:
  * build services with id 1...6 at the required locations
  * Note, that the builder allows chaining which makes building quite handy
  */
+//define a service-builder and initialise it with serviceId=1 and demand=10
 Service.Builder sBuilder1 = Service.Builder.newInstance("1", 10);
-sBuilder1.setCoord(Coordinate.newInstance(45, 68)).setServiceTime(90);
+//set coordinate
+sBuilder1.setCoord(Coordinate.newInstance(45, 68))
+//set service-time
+sBuilder1.setServiceTime(90);
+//set time-window
 sBuilder1.setTimeWindow(TimeWindow.newInstance(912,967));
+//and build service
 Service service1 = sBuilder1.build();
 
 Service.Builder sBuilder2 = Service.Builder.newInstance("2", 30);
