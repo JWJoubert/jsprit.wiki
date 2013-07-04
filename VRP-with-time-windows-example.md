@@ -37,11 +37,20 @@ Build services 1-6 now, by coding:
  * build services with id 1...6 at the required locations
  * Note, that the builder allows chaining which makes building quite handy
  */
-Service service1 = Service.Builder.newInstance("1", 1).setCoord(Coordinate.newInstance(5, 7)).build();
-Service service2 = Service.Builder.newInstance("2", 1).setCoord(Coordinate.newInstance(5, 13)).build();
-Service service3 = Service.Builder.newInstance("3", 1).setCoord(Coordinate.newInstance(15, 7)).build();
-Service service4 = Service.Builder.newInstance("4", 1).setCoord(Coordinate.newInstance(15, 13)).build();
-Service service5 = Service.Builder.newInstance("5", 1).setCoord(Coordinate.newInstance(15, 7)).build();
-Service service6 = Service.Builder.newInstance("6", 1).setCoord(Coordinate.newInstance(15, 13)).build();
+Service.Builder sBuilder1 = Service.Builder.newInstance("1", 10);
+sBuilder1.setCoord(Coordinate.newInstance(45, 68)).setServiceTime(90);
+sBuilder1.setTimeWindow(TimeWindow.newInstance(912,967));
+Service service1 = sBuilder1.build();
+
+Service.Builder sBuilder2 = Service.Builder.newInstance("2", 30);
+sBuilder2.setCoord(Coordinate.newInstance(45, 70));
+sBuilder2.setServiceTime(90);
+sBuilder2.setTimeWindow(TimeWindow.newInstance(825,870));
+Service service2 = sBuilder2.build();
+
+Service service3 = ...
+Service service4 = ...
+Service service5 = ...
+Service service6 = ...
 </code></pre>
 
