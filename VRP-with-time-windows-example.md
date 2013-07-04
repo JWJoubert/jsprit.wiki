@@ -14,13 +14,15 @@ Let us assume the following problem setup (being an excerpt of Solomon's C101 pr
 First, build a vehicle with a capacity of 200. Its maximum operating time is 1236 and it is located at (40,50):
 
 <pre><code>/*
- * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 2
+ * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 200
  */
 VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",200);
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
 /*
- * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
+ * get a vehicle-builder and build a vehicle located at (40,50) with type "vehicleType" and a latest arrival
+ * time of 1236 (which corresponds to a operation time of 1236 since the earliestStart of the vehicle is set
+ * to 0 by default).
  */
 VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
 vehicleBuilder.setLocationCoord(Coordinate.newInstance(40, 50));
