@@ -68,9 +68,9 @@ This benchmark is based on the instances defined by:
 <td>2 seconds search</td>
 <td>PR01-10</td>
 <td></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
+<td align="right">2.06</td>
+<td align="right">2209.44</td>
+<td align="right">20.08</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=mdvrp%5D%5Binst=cordeau,pr%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
