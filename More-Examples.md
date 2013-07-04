@@ -28,3 +28,7 @@ The bullet points show you what the respective example covers.
 - adding penalty vehicles to allow invalid solution temporarily
 
 #### [VRP with time windows](https://github.com/jsprit/jsprit/wiki/VRP-with-time-windows-example)
+- defining and creating vehicles and their types
+- defining services with time-windows and service times
+- defining a problem with infinite fleet-size
+- reading, creating and running an algorithm
