@@ -5,3 +5,4 @@ This example covers:
 - reading and creating an algorithm
 - plotting the solution
 
+Before you start, [add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom). 
