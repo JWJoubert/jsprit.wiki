@@ -10,3 +10,20 @@ Before you start, [add the latest snapshot to your pom](https://github.com/jspri
 Let us assume the following problem setup (being an excerpt of Solomon's C101 problem instance).
 
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/vrptw_setup.png">
+
+First, build a vehicle with a capacity of 200 being located at (40,50):
+
+<pre><code>/*
+ * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 2
+ */
+VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",2);
+VehicleType vehicleType = vehicleTypeBuilder.build();
+
+/*
+ * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
+ */
+VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
+vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
+vehicleBuilder.setType(vehicleType); 
+Vehicle vehicle = vehicleBuilder.build();
+</code></pre>
