@@ -63,6 +63,17 @@ This benchmark is based on the instances defined by:
 <td align="right"></td>
 <td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
+<tr>
+<td align="center"></td>
+<td>2 seconds search</td>
+<td>PR01-10</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+
 </table>
 
 Loading and using one of the above algorithms is as simple as taking the following two steps: 
