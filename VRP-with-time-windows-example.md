@@ -30,7 +30,7 @@ vehicleBuilder.setType(vehicleType);
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
 
-Build services 1-6 now, by coding:
+Build services 1-6 now by coding:
 
 <pre><code>/*
  * build services with id 1...6 at the required locations
