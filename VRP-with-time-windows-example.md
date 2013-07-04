@@ -11,7 +11,7 @@ Let us assume the following problem setup (being an excerpt of Solomon's C101 pr
 
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/vrptw_setup.png">
 
-First, build a vehicle with a capacity of 200 being located at (40,50):
+First, build a vehicle with a capacity of 200. Its maximum operating time is 1duration being located at (40,50):
 
 <pre><code>/*
  * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 2
