@@ -65,7 +65,7 @@ This benchmark is based on the instances defined by:
 </tr>
 <tr>
 <td align="center"></td>
-<td>2 seconds search</td>
+<td></td>
 <td>PR01-10</td>
 <td></td>
 <td align="right">2.06</td>
