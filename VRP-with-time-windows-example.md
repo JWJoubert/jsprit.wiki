@@ -16,14 +16,15 @@ First, build a vehicle with a capacity of 200. Its maximum operating time is 123
 <pre><code>/*
  * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 2
  */
-VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",2);
+VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",200);
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
 /*
  * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
  */
 VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
-vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
+vehicleBuilder.setLocationCoord(Coordinate.newInstance(40, 50));
+vehicleBuilder.setLatestArrival(1236);
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
