@@ -1,1 +1,1 @@
-Algorithms for the vehicle routing and scheduling problems with time window constraints
+<em>Solomon M. Marius (1987): Algorithms for the vehicle routing and scheduling problems with time window constraints, Operations Research, 1987, vol. 35, pp 254-265.</em>
