@@ -36,14 +36,14 @@ All best-known solutions are collected from http://neo.lcc.uma.es/vrp/known-best
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bprblm=cvrp%5D%5Binst=christofides%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/cvrp_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/cvrp_algorithmConfig_0.5sec.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>0.5 seconds search</td>
 <td></td>
 <td></td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bprblm=cvrp%5D%5Binst=christofides%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bprblm=cvrp%5D%5Binst=christofides%5D%5Balgo=0.5sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table> 
 
