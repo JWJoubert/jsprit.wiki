@@ -40,9 +40,9 @@ All best-known solutions are collected from http://neo.lcc.uma.es/vrp/known-best
 <td>0.5 seconds search</td>
 <td></td>
 <td></td>
-<td align="right">15.66</td>
+<td align="right">0.52</td>
 <td align="right">1128.84</td>
-<td align="right">5.2</td>
+<td align="right">15.66</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bprblm=cvrp%5D%5Binst=christofides%5D%5Balgo=0.5sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table> 
