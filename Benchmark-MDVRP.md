@@ -2,6 +2,8 @@ This benchmark is based on the instances defined by:
 
 <em>Cordeau, J.-F., Gendreau, M. and Laporte, G. (1997), A tabu search heuristic for periodic and multi-depot vehicle routing problems. Networks, 30: 105–119.</em>
 
+Instances and best-known solutions are collected from http://neo.lcc.uma.es/vrp/vrp-instances/multiple-depot-vrp-instances/.
+
 <table>
 <tr>
 <th>config file</th>
