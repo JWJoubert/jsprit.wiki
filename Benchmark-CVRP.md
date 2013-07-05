@@ -20,7 +20,7 @@ All best-known solutions are collected from http://neo.lcc.uma.es/vrp/known-best
 <td>extensive search</td>
 <td>vrpnc1-14</td>
 <td>2.26 GHz Intel Core 2 Duo</td>	 	
-<td align="right">14.56</td>
+<td align="right">24.16</td>
 <td align="right">1016.95</td>
 <td align="right">4.2</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=cvrp%5D%5Binst=chritofides%5D%5Balgo=1%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
