@@ -5,10 +5,9 @@ This benchmark is based on the instances defined by:
 vrpnc1-14:
 <table>
 <tr>
-<th>rank</th>
 <th>config-file</th>
-<th>config-finder</th>
 <th>computer</th>
+<th>inst</th>
 <th>&Oslash; compTime [sec]</th>
 <th>&Oslash; result</th>
 <th>&Oslash; &Delta; best-known [in %]
