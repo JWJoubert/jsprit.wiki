@@ -2,6 +2,8 @@ This benchmark is based on the instances defined by:
 
 <em>N.Christofides, A.Mingozzi, P.Toth and C.Sandi (eds) “Combinatorial optimization”, John Wiley, Chichester 1979.</em> (citation and instances taken from http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-instances/ (2.07.2013)).
 
+All best-known solutions are collected from http://neo.lcc.uma.es/vrp/known-best-results/.
+
 <table>
 <tr>
 <th>config-file</th>
