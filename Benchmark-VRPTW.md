@@ -3,3 +3,86 @@ This benchmark is based on the instances defined by:
 <em>Solomon M. Marius (1987): Algorithms for the vehicle routing and scheduling problems with time window constraints, Operations Research, 1987, vol. 35, pp 254-265.</em>
 
 Instances and best-known solutions are collected from http://www.sintef.no/Projectweb/TOP/VRPTW/Solomon-benchmark/100-customers/.
+
+<table>
+<tr>
+<th>config file</th>
+<th>remark</th>
+<th>inst</th>
+<th>computer</th>
+<th>&Oslash; time [sec]</th>
+<th>&Oslash; result</th>
+<th>&Oslash; &Delta; best* [in %]
+<th>details</th>
+</tr>
+<tr>
+<td align="center"><a href="" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td>2 seconds search</td>
+<td>C1</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
+<td>C2</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
+<td>R1</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
+<td>R2</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
+<td>RC1</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
+<td>RC2</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="center"><a href=""><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+
+</table>
+
+Loading and using one of the above algorithms is as simple as taking the following two steps: 
+
+1. Download config-file (e.g. right click mouse, save target) and
+2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/downloadedConfigFile.xml")</code>
+
+If you do not know yet how to set up a problem and run an algorithm, please visit <a href="https://github.com/jsprit/jsprit/wiki/Simple-Example">Simple Example</a>.
+
+Did you find a better configuration? Report it and you will find yourself in the tables above.
