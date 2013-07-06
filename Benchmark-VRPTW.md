@@ -18,7 +18,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <th>details</th>
 </tr>
 <tr>
-<td align="center"><a href="" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/vrptw_algorithmConfig_2sec.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>2 seconds search</td>
 <td>C1</td>
 <td>2.26 GHz Intel Core 2 Duo</td>
