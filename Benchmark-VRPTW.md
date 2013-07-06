@@ -43,7 +43,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>R1</td>
 <td></td>
-<td align="right"></td>
+<td align="right">2.03</td>
 <td align="right">1314.34</td>
 <td align="right">8.59</td>
 <td align="right">1.50</td>
