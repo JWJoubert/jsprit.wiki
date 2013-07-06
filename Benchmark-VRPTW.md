@@ -13,6 +13,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <th>&Oslash; time [sec]</th>
 <th>&Oslash; result</th>
 <th>&Oslash; &Delta; best* [in %]
+<th>&Oslash; &Delta; veh* [abs.]
 <th>details</th>
 </tr>
 <tr>
@@ -20,6 +21,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td>2 seconds search</td>
 <td>C1</td>
 <td></td>
+<td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
@@ -33,6 +35,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
+<td align="right"></td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,C2%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
@@ -40,6 +43,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>R1</td>
 <td></td>
+<td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
@@ -53,6 +57,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
+<td align="right"></td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,R2%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
@@ -63,6 +68,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
+<td align="right"></td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,RC1%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
@@ -70,6 +76,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>RC2</td>
 <td></td>
+<td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
