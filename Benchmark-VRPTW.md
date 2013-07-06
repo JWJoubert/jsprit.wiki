@@ -59,7 +59,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td>R2</td>
 <td></td>
 <td align="right"></td>
-<td align="right"></td>
+<td align="right">944.23</td>
 <td align="right"></td>
 <td align="right"></td>
 <td align="right"></td>
