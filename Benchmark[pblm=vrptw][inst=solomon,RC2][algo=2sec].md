@@ -24,15 +24,15 @@
 <tr>
 <td>RC201</td>
 <td>5</td>
-<td>2.08</td>
-<td>1312.82</td>
-<td>1377.85</td>
-<td>1427.75</td>
-<td>42.13</td>
+<td>2.04</td>
+<td>1345.02</td>
+<td>1365.47</td>
+<td>1380.74</td>
+<td>13.03</td>
 <td>5.0</td>
-<td>5.6</td>
+<td>5.8</td>
 <td>6.0</td>
-<td>0.55</td>
+<td>0.45</td>
 <td>1406.94
 </td><td>4.0
 </td></tr>
@@ -40,10 +40,10 @@
 <td>RC202</td>
 <td>5</td>
 <td>2.05</td>
-<td>1159.45</td>
-<td>1204.2</td>
-<td>1237.98</td>
-<td>33.7</td>
+<td>1124.94</td>
+<td>1176.74</td>
+<td>1224.38</td>
+<td>48.56</td>
 <td>5.0</td>
 <td>5.0</td>
 <td>5.0</td>
@@ -54,43 +54,43 @@
 <tr>
 <td>RC203</td>
 <td>5</td>
-<td>2.05</td>
-<td>994.05</td>
-<td>1013.26</td>
-<td>1053.32</td>
-<td>24.21</td>
+<td>2.06</td>
+<td>957.69</td>
+<td>984.69</td>
+<td>1031.52</td>
+<td>28.07</td>
 <td>4.0</td>
-<td>4.2</td>
+<td>4.4</td>
 <td>5.0</td>
-<td>0.45</td>
+<td>0.55</td>
 <td>1049.62
 </td><td>3.0
 </td></tr>
 <tr>
 <td>RC204</td>
 <td>5</td>
-<td>2.01</td>
-<td>802.91</td>
-<td>829.8</td>
-<td>858.28</td>
-<td>22.0</td>
+<td>2.05</td>
+<td>818.66</td>
+<td>836.32</td>
+<td>858.42</td>
+<td>17.24</td>
 <td>3.0</td>
-<td>3.2</td>
+<td>3.4</td>
 <td>4.0</td>
-<td>0.45</td>
+<td>0.55</td>
 <td>798.46
 </td><td>3.0
 </td></tr>
 <tr>
 <td>RC205</td>
 <td>5</td>
-<td>2.01</td>
-<td>1222.79</td>
-<td>1277.93</td>
-<td>1326.17</td>
-<td>37.81</td>
+<td>2.04</td>
+<td>1183.02</td>
+<td>1231.7</td>
+<td>1277.53</td>
+<td>40.74</td>
 <td>5.0</td>
-<td>5.4</td>
+<td>5.6</td>
 <td>6.0</td>
 <td>0.55</td>
 <td>1297.65
@@ -99,11 +99,11 @@
 <tr>
 <td>RC206</td>
 <td>5</td>
-<td>2.02</td>
-<td>1103.96</td>
-<td>1124.52</td>
-<td>1155.22</td>
-<td>19.56</td>
+<td>2.0</td>
+<td>1081.94</td>
+<td>1132.62</td>
+<td>1199.48</td>
+<td>51.97</td>
 <td>4.0</td>
 <td>4.4</td>
 <td>5.0</td>
@@ -115,14 +115,14 @@
 <td>RC207</td>
 <td>5</td>
 <td>2.0</td>
-<td>1007.25</td>
-<td>1047.49</td>
-<td>1085.46</td>
-<td>32.48</td>
+<td>1007.86</td>
+<td>1045.25</td>
+<td>1072.47</td>
+<td>34.14</td>
 <td>4.0</td>
-<td>4.6</td>
+<td>4.8</td>
 <td>5.0</td>
-<td>0.55</td>
+<td>0.45</td>
 <td>1061.14
 </td><td>3.0
 </td></tr>
@@ -130,10 +130,10 @@
 <td>RC208</td>
 <td>5</td>
 <td>2.0</td>
-<td>796.41</td>
-<td>831.39</td>
-<td>867.2</td>
-<td>32.66</td>
+<td>836.02</td>
+<td>868.04</td>
+<td>931.18</td>
+<td>40.75</td>
 <td>3.0</td>
 <td>3.8</td>
 <td>4.0</td>
@@ -145,21 +145,21 @@
 <td>&Oslash;</td>
 <td>5</td>
 <td>2.03</td>
-<td>1049.96</td>
-<td>1088.31</td>
-<td>1126.42</td>
-<td>30.57</td>
+<td>1044.39</td>
+<td>1080.1</td>
+<td>1121.96</td>
+<td>34.31</td>
 <td>4.13</td>
-<td>4.52</td>
+<td>4.65</td>
 <td>5.0</td>
 <td>0.44</td>
 <td>1119.24</td>
 <td>3.25</td>
 </tr>
 </table>
-avg. percentage deviation to best-known result: -2.76
+avg. percentage deviation to best-known result: -3.5
 
-avg. absolute deviation to best-known vehicles: 1.27
+avg. absolute deviation to best-known vehicles: 1.4
 <table>
 <tr>
 <td></td>
@@ -167,9 +167,9 @@ avg. absolute deviation to best-known vehicles: 1.27
 <td></td>
 <td></td>
 <td align="right">2.03</td>
-<td align="right">1088.31</td>
-<td align="right">4.52</td>
-<td align="right">-2.76</td>
-<td align="right">1.27</td>
+<td align="right">1080.1</td>
+<td align="right">4.65</td>
+<td align="right">-3.5</td>
+<td align="right">1.4</td>
 </tr>
 </table>
