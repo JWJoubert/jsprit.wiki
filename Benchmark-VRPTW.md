@@ -23,10 +23,10 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td>extensive search</td>
 <td>C1</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">2.03</td>
-<td align="right">859.17</td>
+<td align="right">7.23</td>
+<td align="right">840.36</td>
 <td align="right">10.0</td>
-<td align="right">3.72</td>
+<td align="right">1.45</td>
 <td align="right">0.0</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,C1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
