@@ -71,11 +71,11 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>RC1</td>
 <td></td>
-<td align="right">2.04</td>
-<td align="right">1503.02</td>
-<td align="right">13.48</td>
-<td align="right">8.59</td>
-<td align="right">1.97</td>
+<td align="right">11.59</td>
+<td align="right">1454.87</td>
+<td align="right">13.15</td>
+<td align="right">5.11</td>
+<td align="right">1.65</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,RC1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
