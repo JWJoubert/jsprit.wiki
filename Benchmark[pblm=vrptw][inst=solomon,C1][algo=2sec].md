@@ -24,7 +24,7 @@
 <tr>
 <td>C101</td>
 <td>5</td>
-<td>2.07</td>
+<td>2.04</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -39,11 +39,11 @@
 <tr>
 <td>C102</td>
 <td>5</td>
-<td>2.07</td>
+<td>2.04</td>
 <td>828.94</td>
-<td>828.94</td>
-<td>828.94</td>
-<td>0.0</td>
+<td>856.28</td>
+<td>940.31</td>
+<td>48.24</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -54,11 +54,11 @@
 <tr>
 <td>C103</td>
 <td>5</td>
-<td>2.04</td>
-<td>831.77</td>
-<td>900.89</td>
-<td>983.98</td>
-<td>58.5</td>
+<td>2.03</td>
+<td>859.37</td>
+<td>922.48</td>
+<td>978.8</td>
+<td>42.96</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -69,11 +69,11 @@
 <tr>
 <td>C104</td>
 <td>5</td>
-<td>2.01</td>
-<td>854.7</td>
-<td>955.2</td>
-<td>1025.01</td>
-<td>66.68</td>
+<td>2.05</td>
+<td>875.41</td>
+<td>916.97</td>
+<td>984.04</td>
+<td>52.25</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -84,11 +84,11 @@
 <tr>
 <td>C105</td>
 <td>5</td>
-<td>2.01</td>
+<td>2.05</td>
 <td>828.94</td>
-<td>842.87</td>
-<td>865.17</td>
-<td>19.11</td>
+<td>849.8</td>
+<td>866.38</td>
+<td>19.12</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -116,9 +116,9 @@
 <td>5</td>
 <td>2.01</td>
 <td>828.94</td>
-<td>847.68</td>
-<td>922.63</td>
-<td>41.9</td>
+<td>828.94</td>
+<td>828.94</td>
+<td>0.0</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -131,9 +131,9 @@
 <td>5</td>
 <td>2.01</td>
 <td>828.94</td>
-<td>889.32</td>
-<td>1033.66</td>
-<td>91.0</td>
+<td>845.46</td>
+<td>876.48</td>
+<td>22.77</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -145,10 +145,10 @@
 <td>C109</td>
 <td>5</td>
 <td>2.01</td>
-<td>854.53</td>
-<td>863.99</td>
-<td>897.25</td>
-<td>18.63</td>
+<td>828.94</td>
+<td>854.76</td>
+<td>899.59</td>
+<td>29.01</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -160,10 +160,10 @@
 <td>&Oslash;</td>
 <td>5</td>
 <td>2.03</td>
-<td>834.96</td>
-<td>865.2</td>
-<td>912.72</td>
-<td>32.87</td>
+<td>837.48</td>
+<td>859.17</td>
+<td>892.49</td>
+<td>23.82</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -172,6 +172,19 @@
 <td>10.0</td>
 </tr>
 </table>
-avg. percentage deviation to best-known result: 4.44
+avg. percentage deviation to best-known result: 3.72
 
 avg. absolute deviation to best-known vehicles: 0.0
+<table>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td align="right">2.03</td>
+<td align="right">859.17</td>
+<td align="right">10.0</td>
+<td align="right">3.72</td>
+<td align="right">0.0</td>
+</tr>
+</table>
