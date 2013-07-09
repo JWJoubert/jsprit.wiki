@@ -21,7 +21,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/vrptw_algorithmConfig_2sec.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>2 seconds search</td>
 <td>C1</td>
-<td>2.26 GHz Intel Core 2 Duo</td>
+<td>3.2 GHz Intel Core i3</td>
 <td align="right">2.03</td>
 <td align="right">865.2</td>
 <td align="right">10.0</td>
