@@ -24,7 +24,7 @@
 <tr>
 <td>C101</td>
 <td>5</td>
-<td>7.37</td>
+<td>7.39</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -39,7 +39,7 @@
 <tr>
 <td>C102</td>
 <td>5</td>
-<td>7.17</td>
+<td>7.83</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -54,11 +54,11 @@
 <tr>
 <td>C103</td>
 <td>5</td>
-<td>9.48</td>
+<td>6.98</td>
 <td>828.06</td>
-<td>848.7</td>
-<td>877.02</td>
-<td>20.86</td>
+<td>846.4</td>
+<td>863.7</td>
+<td>17.49</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -69,11 +69,11 @@
 <tr>
 <td>C104</td>
 <td>5</td>
-<td>9.77</td>
-<td>849.93</td>
-<td>894.68</td>
-<td>997.81</td>
-<td>59.16</td>
+<td>7.79</td>
+<td>847.05</td>
+<td>883.31</td>
+<td>970.21</td>
+<td>49.3</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -84,7 +84,7 @@
 <tr>
 <td>C105</td>
 <td>5</td>
-<td>7.34</td>
+<td>7.16</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -99,7 +99,7 @@
 <tr>
 <td>C106</td>
 <td>5</td>
-<td>5.96</td>
+<td>5.72</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -114,7 +114,7 @@
 <tr>
 <td>C107</td>
 <td>5</td>
-<td>6.23</td>
+<td>5.57</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -129,7 +129,7 @@
 <tr>
 <td>C108</td>
 <td>5</td>
-<td>6.56</td>
+<td>5.45</td>
 <td>828.94</td>
 <td>828.94</td>
 <td>828.94</td>
@@ -144,11 +144,11 @@
 <tr>
 <td>C109</td>
 <td>5</td>
-<td>5.19</td>
+<td>5.33</td>
 <td>828.94</td>
-<td>846.23</td>
-<td>862.87</td>
-<td>16.09</td>
+<td>855.51</td>
+<td>888.72</td>
+<td>21.48</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -159,11 +159,11 @@
 <tr>
 <td>&Oslash;</td>
 <td>5</td>
-<td>7.23</td>
-<td>831.17</td>
-<td>840.36</td>
-<td>856.82</td>
-<td>10.68</td>
+<td>6.58</td>
+<td>830.85</td>
+<td>839.87</td>
+<td>855.14</td>
+<td>9.81</td>
 <td>10.0</td>
 <td>10.0</td>
 <td>10.0</td>
@@ -172,7 +172,7 @@
 <td>10.0</td>
 </tr>
 </table>
-avg. percentage deviation to best-known result: 1.45
+avg. percentage deviation to best-known result: 1.39
 
 avg. absolute deviation to best-known vehicles: 0.0
 <table>
@@ -181,10 +181,10 @@ avg. absolute deviation to best-known vehicles: 0.0
 <td></td>
 <td></td>
 <td></td>
-<td align="right">7.23</td>
-<td align="right">840.36</td>
+<td align="right">6.58</td>
+<td align="right">839.87</td>
 <td align="right">10.0</td>
-<td align="right">1.45</td>
+<td align="right">1.39</td>
 <td align="right">0.0</td>
 </tr>
 </table>
