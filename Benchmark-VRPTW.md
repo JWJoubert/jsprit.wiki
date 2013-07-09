@@ -23,9 +23,9 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td>C1</td>
 <td>3.2 GHz Intel Core i3</td>
 <td align="right">2.03</td>
-<td align="right">865.2</td>
+<td align="right">859.17</td>
 <td align="right">10.0</td>
-<td align="right">4.44</td>
+<td align="right">3.72</td>
 <td align="right">0.0</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,C1%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
