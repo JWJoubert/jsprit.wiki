@@ -83,10 +83,10 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td>RC2</td>
 <td></td>
 <td align="right">2.03</td>
-<td align="right">1088.31</td>
-<td align="right">4.52</td>
-<td align="right">-2.76</td>
-<td align="right">1.27</td>
+<td align="right">1080.1</td>
+<td align="right">4.65</td>
+<td align="right">-3.5</td>
+<td align="right">1.4</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,RC2%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
