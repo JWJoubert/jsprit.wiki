@@ -58,11 +58,11 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>R2</td>
 <td></td>
-<td align="right">2.03</td>
-<td align="right">944.23</td>
-<td align="right">3.85</td>
-<td align="right">-0.72</td>
-<td align="right">1.13</td>
+<td align="right">2.02</td>
+<td align="right">935.98</td>
+<td align="right">3.82</td>
+<td align="right">-1.58</td>
+<td align="right">1.09</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,R2%5D%5Balgo=2sec%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
