@@ -47,11 +47,11 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>R1</td>
 <td></td>
-<td align="right">14.7</td>
-<td align="right">1246.15</td>
-<td align="right">12.95</td>
-<td align="right">2.96</td>
-<td align="right">1.03</td>
+<td align="right">10.94</td>
+<td align="right">1260.67</td>
+<td align="right">12.98</td>
+<td align="right">4.16</td>
+<td align="right">1.07</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,R1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
