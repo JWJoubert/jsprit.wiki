@@ -20,7 +20,7 @@ Illustrates the basic concept of jsprit. Learn how to set up a problem, define a
 
 Shows various features of jsprit.
 
-## Benchmarks
+## [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)
 
 Here you can find a set of algorithm configurations benchmarked against classical benchmarking instances and its performances. These algorithms are ready to use, i.e. you can load and use them within seconds.
 
