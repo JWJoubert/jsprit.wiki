@@ -93,7 +93,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/vrptw_algorithmConfig_2sec.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/vrptw_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>C1</td>
 <td>3.2 GHz Intel Core i3</td>
