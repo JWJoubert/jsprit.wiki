@@ -24,11 +24,11 @@
 <tr>
 <td>C201</td>
 <td>5</td>
-<td>8.23</td>
+<td>9.88</td>
 <td>591.56</td>
-<td>591.56</td>
-<td>591.56</td>
-<td>0.0</td>
+<td>615.64</td>
+<td>711.98</td>
+<td>53.85</td>
 <td>3.0</td>
 <td>3.0</td>
 <td>3.0</td>
@@ -39,7 +39,7 @@
 <tr>
 <td>C202</td>
 <td>5</td>
-<td>8.12</td>
+<td>9.83</td>
 <td>591.56</td>
 <td>591.56</td>
 <td>591.56</td>
@@ -54,7 +54,7 @@
 <tr>
 <td>C203</td>
 <td>5</td>
-<td>8.16</td>
+<td>9.81</td>
 <td>591.17</td>
 <td>591.17</td>
 <td>591.17</td>
@@ -69,7 +69,7 @@
 <tr>
 <td>C204</td>
 <td>5</td>
-<td>8.14</td>
+<td>9.88</td>
 <td>590.6</td>
 <td>590.6</td>
 <td>590.6</td>
@@ -84,11 +84,11 @@
 <tr>
 <td>C205</td>
 <td>5</td>
-<td>8.0</td>
+<td>9.65</td>
 <td>588.88</td>
-<td>600.72</td>
-<td>648.1</td>
-<td>26.49</td>
+<td>588.88</td>
+<td>588.88</td>
+<td>0.0</td>
 <td>3.0</td>
 <td>3.0</td>
 <td>3.0</td>
@@ -99,7 +99,7 @@
 <tr>
 <td>C206</td>
 <td>5</td>
-<td>5.0</td>
+<td>5.96</td>
 <td>588.49</td>
 <td>588.49</td>
 <td>588.49</td>
@@ -114,7 +114,7 @@
 <tr>
 <td>C207</td>
 <td>5</td>
-<td>5.1</td>
+<td>5.91</td>
 <td>588.29</td>
 <td>588.29</td>
 <td>588.29</td>
@@ -129,11 +129,11 @@
 <tr>
 <td>C208</td>
 <td>5</td>
-<td>4.82</td>
+<td>5.91</td>
 <td>588.32</td>
-<td>588.32</td>
-<td>588.32</td>
-<td>0.0</td>
+<td>607.42</td>
+<td>683.79</td>
+<td>42.69</td>
 <td>3.0</td>
 <td>3.0</td>
 <td>3.0</td>
@@ -144,11 +144,11 @@
 <tr>
 <td>&Oslash;</td>
 <td>5</td>
-<td>6.95</td>
+<td>8.35</td>
 <td>589.86</td>
-<td>591.34</td>
-<td>597.26</td>
-<td>3.31</td>
+<td>595.26</td>
+<td>616.85</td>
+<td>12.07</td>
 <td>3.0</td>
 <td>3.0</td>
 <td>3.0</td>
@@ -157,7 +157,7 @@
 <td>3.0</td>
 </tr>
 </table>
-avg. percentage deviation to best-known result: 0.25
+avg. percentage deviation to best-known result: 0.92
 
 avg. absolute deviation to best-known vehicles: 0.0
 <table>
@@ -166,10 +166,10 @@ avg. absolute deviation to best-known vehicles: 0.0
 <td></td>
 <td></td>
 <td></td>
-<td align="right">6.95</td>
-<td align="right">591.34</td>
+<td align="right">8.35</td>
+<td align="right">595.26</td>
 <td align="right">3.0</td>
-<td align="right">0.25</td>
+<td align="right">0.92</td>
 <td align="right">0.0</td>
 </tr>
 </table>
