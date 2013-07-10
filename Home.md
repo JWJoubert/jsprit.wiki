@@ -22,7 +22,7 @@ Shows various features of jsprit.
 
 ## Benchmarks
 
-Here you can find a set of algorithm configurations benchmarked at classical benchmarking instances. The benchmarked algorithms are ready to use. You can load and use them within seconds.
+Here you can find a set of algorithm configurations benchmarked against classical benchmarking instances and its performances. These algorithms are ready to use, i.e. you can load and use them within seconds.
 
 ## Contributions
 
