@@ -121,11 +121,11 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>R1</td>
 <td></td>
-<td align="right">2.03</td>
-<td align="right">1310.25</td>
-<td align="right">13.28</td>
-<td align="right">8.26</td>
-<td align="right">1.37</td>
+<td align="right">4.14</td>
+<td align="right">1290.91</td>
+<td align="right">13.12</td>
+<td align="right">6.66</td>
+<td align="right">1.2</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,R1%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
