@@ -4,7 +4,15 @@ This example covers:
 - defining a problem with infinite fleet-size
 - reading, creating and running an algorithm
 
-Before you start, [add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom). 
+Before you start, [add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom). Additionally, create an output folder in your project directory. Either do it manually or add the following lines to your code:
+<pre><code>File dir = new File("output");
+// if the directory does not exist, create it
+if (!dir.exists()){
+	System.out.println("creating directory ./output");
+	boolean result = dir.mkdir();  
+	if(result) System.out.println("./output created");  
+}
+</code></pre>
 
 Let us assume the following problem setup (being an excerpt of Solomon's C101 problem instance).
 
