@@ -1,4 +1,4 @@
-Make sure, your pom is prepared (see [Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom)). Additionally, create an output folder in your project directory. Either do it manually or add the following lines to your code:
+Make sure, your pom is prepared (see [Add latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom)). Additionally, create an output folder in your project directory. Either do it manually or add the following lines to your code (even this obfuscates the code-example a bit):
 <pre><code>File dir = new File("output");
 // if the directory does not exist, create it
 if (!dir.exists()){
