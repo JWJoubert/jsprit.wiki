@@ -73,6 +73,18 @@ Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions(
  */
 VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 </code></pre>
+
+Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, add the following lines:
+<pre><code>File dir = new File("output");
+// if the directory does not exist, create it
+if (!dir.exists()){
+	System.out.println("creating directory ./output");
+	boolean result = dir.mkdir();  
+	if(result) System.out.println("./output created");  
+}
+</code></pre>
+
+
 Write out problem and solution (for analysis or later use in another algorithm)
 <pre><code>new VrpXMLWriter(problem, solutions).write("output/problem-with-solution.xml");
 </code></pre>
