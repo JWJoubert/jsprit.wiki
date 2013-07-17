@@ -74,7 +74,7 @@ Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions(
 VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 </code></pre>
 
-Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, either create it manually or add the following lines:
+Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, either create it manually or add the following lines to your code:
 <pre><code>File dir = new File("output");
 // if the directory does not exist, create it
 if (!dir.exists()){
