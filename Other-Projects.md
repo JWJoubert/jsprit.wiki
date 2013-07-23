@@ -1,2 +1,2 @@
 #### [Chris Groer's VRPH library](https://sites.google.com/site/vrphlibrary/)
-sdf
+An open source library for solving the capacitated vehicle routing problem written in C++.
