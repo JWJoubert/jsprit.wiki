@@ -1,4 +1,7 @@
 #### [Chris Groer's VRPH library](https://sites.google.com/site/vrphlibrary/)
 An open source library for solving the capacitated vehicle routing problem written in C++.
 
+#### [OptaPlanner](https://http://www.optaplanner.org/)
+OptaPlanner is a lightweight, embeddable planning engine written in Java™. 
+
 If you know another promising open source implementation, report it.
