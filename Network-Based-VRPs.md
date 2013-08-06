@@ -1,12 +1,12 @@
 ### Prerequisites:
 
-#### 1) Download files
+#### 1) Download
 - download latest Matsim.jar and its according libs
 - download latest Freight-SNAPSHOT.zip
 
-#### 2) Unzip them
+#### 2) Unzip
 Put these four files in a folder (e.g. 'myFolder') and unzip the zip-files.
 
-#### 3) Add them to your classpath
-If you use Eclipse (here: Juno), right-click your project, go to Properties, go to Java Build Path and Add External jars. 
+#### 3) Classpath
+Add them to your classpath. If you use Eclipse (here: Juno), right-click your project, go to Properties, go to Java Build Path and Add External jars. 
 
