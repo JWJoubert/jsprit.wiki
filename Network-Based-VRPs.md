@@ -3,7 +3,6 @@
 #### 1) Download files
 - download latest Matsim.jar and its according libs
 - download latest Freight-SNAPSHOT.zip
-- download latest OTFVIS-SNAPSHOT.zip
 
 #### 2) Unzip them
 Put these four files in a folder (e.g. 'myFolder') and unzip the zip-files.
