@@ -10,3 +10,4 @@ Put these four files in a folder (e.g. 'myFolder') and unzip the zip-files.
 
 #### 3) Add them to your classpath
 If you use Eclipse (here: Juno), right-click your project's properties, go to Java Build Path and Add External jars. 
+
