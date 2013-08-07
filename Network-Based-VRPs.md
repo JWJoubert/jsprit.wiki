@@ -101,7 +101,7 @@ gridCarrier.setSelectedPlan(plan);
 Now you can write out the carrierPlan to an xml-file (for later use and/or analysis)
 <pre><code>new CarrierPlanXmlWriterV2(carriers).write("yourFolder/plannedCarrier.xml");
 </code></pre>
-The result should look like this.
+The result should look like <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/carrierPlanned.xml" target="blank_">carrierPlanned.xml</a>.
 
 To make a live visualisation of this plan, code:
 <pre><code>new Visualiser(matsimStuff.config,matsimStuff.scenario).visualizeLive(carriers);
