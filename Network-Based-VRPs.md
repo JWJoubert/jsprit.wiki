@@ -47,12 +47,13 @@ new CarrierVehicleTypeReader(vehicleTypes).read("yourFolder/vehicleTypes.xml");
 new CarrierVehicleTypeLoader(carriers).loadVehicleTypes(vehicleTypes);
 </code></pre>
 
-Solve the vehicle-routing-problem for the carrier with the id 'gridCarrier'.
- 
-<pre><code>//get carrier you want to solve the vrp for
-Carrier gridCarrier = carriers.getCarriers().get(new IdImpl("gridCarrier");
+Get the carrier you want to solve the problem for. Here, there is only one carrier with the carrierId 'gridCarrier'
+<pre><code>Carrier gridCarrier = carriers.getCarriers().get(new IdImpl("gridCarrier");
+</code></pre>
 
-//build the routing problem - here jsprit comes into play (if you know some of the jsprit-examples this might be familiar to you)
+Use jsprit to solve the vehicle-routing-problem for 'gridCarrier'.
+ 
+<pre><code>//build the routing problem - here jsprit comes into play (if you know some of the jsprit-examples this might be familiar to you)
 VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProblemBuilder(gridCarrier,matsimStuff.getNetwork());
 
 /*
@@ -73,6 +74,11 @@ VehicleRoutingProblem vrp = vrpBuilder.build();
 
 //read and create a pre-configured algorithms to solve the vrp
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"yourFolder/algorithm.xml);
+
+//solve the problem
+Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
+//get best (here, there is only one)
+VehicleRoutingProblemSolution solution = Solutions.getBest(solutions);
 </code></pre>
 
    
