@@ -16,6 +16,8 @@ This example covers:
 - <a href="http://matsim.org/files/builds/" target="blank_">Download</a> the latest nightly build of the freight extension [freight-#.#.#-SNAPSHOT-r#####.zip]
 - <a href="http://matsim.org/files/builds/" target="blank_">Download</a> the latest nightly build of OTFVis [otfvis-#.#.#-SNAPSHOT-r#####.zip]
 
+Note that if you have included the freight extension, you automatically have jsprit (so you do not have to add the dependencies additionally).
+
 ##### 2) Unzip
 Put these files into a shared folder and unzip the zip-files.
 
