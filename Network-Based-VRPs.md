@@ -21,4 +21,5 @@ Put these files into a shared folder and unzip the zip-files.
 ##### 3) Classpath
 Add the jar-files to your classpath. If you use Eclipse, right-click your java-project, go to <em>Properties</em>, go to <em>Java Build Path</em> and <em>Add External JARs...</em>. 
 
-Lets assume the following network.
+Lets assume the following scenario:
+![scen](https://github.com/jsprit/misc-rep/raw/master/wiki-images/netbased_scen_small.png)
