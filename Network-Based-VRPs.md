@@ -61,7 +61,7 @@ VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProb
  * by default, transportTimes are calculated with the freeSpeed values defined for each link in the network 
  * and the maxVelocity defined in vehicleTypes.xml (if maxVelocity is less than freeSpeed then it uses maxVelocity, otherwise freeSpeed)
  * The default-leastCostPathCalculator is a fast version of the Dijkstra-algorithm.
- * Unit costs per time and distance-unit are retrieve from vehicleType.
+ * Unit costs per time and distance-unit are retrieved from vehicleType.
  */
 NetworkBasedTransportCosts netBasedCosts = 
    NetworkBasedTransportCosts.Builder.newInstance(matsimStuff.getNetwork(), vehicleTypes.getVehicleTypes().values()).build();
