@@ -81,5 +81,5 @@ Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 VehicleRoutingProblemSolution solution = Solutions.getBest(solutions);
 </code></pre>
 
-You can now either display and analyse this solution with the tools described in [jsprit-example]() or you can make use of matsim's dynamic visualizer. 
+You can now either display and analyse this solution with the tools described in [jsprit-example](https://github.com/jsprit/jsprit/wiki/More-Examples) or you can make use of matsim's dynamic visualizer. 
    
