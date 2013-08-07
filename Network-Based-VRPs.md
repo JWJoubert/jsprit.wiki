@@ -82,4 +82,20 @@ VehicleRoutingProblemSolution solution = Solutions.getBest(solutions);
 </code></pre>
 
 You can now either display and analyse this solution with the tools described in [jsprit-example](https://github.com/jsprit/jsprit/wiki/More-Examples) or you can make use of matsim's dynamic visualizer 'OTFVis'. To get to know some prerequisites, please visit MATSim's <a href="http://www.matsim.org/docs/extensions/otfvis" target="blank_">OTFVIS-Site</a>.
+
+To use the latter, transform the solution back to the carrier yielding to a CarrierPlan.
+
+<pre><code>//create a carrierPlan from the solution 
+CarrierPlan plan = MatsimJspritFactory.createPlan(gridCarrier, solution);
+</code></pre>
+
+jsprit does not memorizes the actual paths through the network (it only memorizes their costs), thus you need to route the CarrierPlan again.
+
+<pre><code>//route plan 
+NetworkRouter.routePlan(plan,netBasedCosts);
+
+//assign this plan now to the carrier and make it the selected carrier plan by coding
+gridCarrier.setSelectedPlan(plan);
+</code></pre>
+
    
