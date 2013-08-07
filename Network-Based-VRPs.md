@@ -54,14 +54,14 @@ Carrier gridCarrier = carriers.getCarriers().get(new IdImpl("gridCarrier");
 
 //build the routing problem - here jsprit comes into play (if you know some of the jsprit-examples this might be familiar to you)
 VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProblemBuilder(gridCarrier,matsimStuff.getNetwork());
-</code></pre>
+
 
 /*
  * constructs the network-based routing costs
  * by default, transportTimes are calculated with the freeSpeed values defined for each link in the network 
  * and the maxVelocity defined in vehicleTypes.xml (if maxVelocity < freeSpeed then it uses maxVelocity, 
  * otherwise freeSpeed)
-//
-
+*/
+</code></pre>
 
    
