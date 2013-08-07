@@ -63,7 +63,7 @@ VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProb
  * Unit costs per time and distance-unit are retrieve from vehicleType.
  */
 NetworkBasedTransportCosts netBasedCosts = 
-NetworkBasedTransportCosts.Builder.newInstance(matsimStuff.getNetwork(), vehicleTypes.getVehicleTypes().values()).build();
+   NetworkBasedTransportCosts.Builder.newInstance(matsimStuff.getNetwork(), vehicleTypes.getVehicleTypes().values()).build();
 </code></pre>
 
    
