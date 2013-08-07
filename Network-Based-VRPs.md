@@ -27,4 +27,4 @@ Lets assume the following grid-scenario (representing a distribution case for a 
 
 with one depot and 10 customers each demanding 1 unit of something.
 
-The carrier is defined and describe in an xml-file [carrier.xml]. The vehicle-types a carrier can employ is defined in vehicleTypes.xml. The network in turn is defined in network.xml.   
+The carrier is defined and describe in an xml-file [carrier.xml]. The vehicle-types a carrier can employ are defined in vehicleTypes.xml. The network in turn is defined in network.xml.   
