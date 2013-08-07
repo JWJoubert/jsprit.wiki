@@ -5,7 +5,7 @@
 - download latest Freight-SNAPSHOT.zip
 
 ##### 2) Unzip
-Put these four files in a folder (e.g. 'myFolder') and unzip the zip-files.
+Put these files into a shared folder (e.g. 'myFolder') and unzip the zip-files.
 
 ##### 3) Classpath
 Add them to your classpath. If you use Eclipse (here: Juno), right-click your project, go to Properties, go to Java Build Path and Add External jars. 
