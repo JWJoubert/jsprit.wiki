@@ -14,6 +14,7 @@ This example covers:
 ##### 1) Downloads (see <a href="http://matsim.org/downloads/nightly" target="blank_">how to use nightly builds of MATSim</a>) 
 - <a href="http://matsim.org/files/builds/" target="blank_">Download</a> the latest nightly build of MATSim [MATSim_r####.jar] and its according libs MATSim_libs.zip
 - <a href="http://matsim.org/files/builds/" target="blank_">Download</a> the latest nightly build of the freight extension [freight-#.#.#-SNAPSHOT-r#####.zip]
+- <a href="http://matsim.org/files/builds/" target="blank_">Download</a> the latest nightly build of OTFVis [otfvis-#.#.#-SNAPSHOT-r#####.zip]
 
 ##### 2) Unzip
 Put these files into a shared folder and unzip the zip-files.
