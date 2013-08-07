@@ -7,7 +7,7 @@ This example covers:
 - transforming problem and solution to MATSim-Carrier again and
 - visualize the solution dynamically
 
-Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know its license.
+<strong>Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know its license.</strong>
 
 ### Prerequisites:
 
