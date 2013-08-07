@@ -64,6 +64,15 @@ VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProb
  */
 NetworkBasedTransportCosts netBasedCosts = 
    NetworkBasedTransportCosts.Builder.newInstance(matsimStuff.getNetwork(), vehicleTypes.getVehicleTypes().values()).build();
+
+//assign routingCosts to the routingProblem
+vrpBuilder.setRoutingCost(netBasedCosts);
+
+//build the problem
+VehicleRoutingProblem vrp = vrpBuilder.build();
+
+//read and create a pre-configured algorithms to solve the vrp
+VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"yourFolder/algorithm.xml);
 </code></pre>
 
    
