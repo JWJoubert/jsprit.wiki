@@ -1,3 +1,8 @@
+
+<textarea name="note" cols="25" rows="5">
+Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know the license of MATSim.
+</textarea><br>
+
 ### Prerequisites:
 
 ##### 1) Downloads (see <a href="http://matsim.org/downloads/nightly" target="blank_">how to use nightly builds of MATSim</a>) 
@@ -10,6 +15,3 @@ Put these files into a shared folder and unzip the zip-files.
 ##### 3) Classpath
 Add the jar-files to your classpath. If you use Eclipse, right-click your java-project, go to <em>Properties</em>, go to <em>Java Build Path</em> and <em>Add External JARs...</em>. 
 
-<textarea name="comments" cols="25" rows="5">
-Enter your comments here...
-</textarea><br>
