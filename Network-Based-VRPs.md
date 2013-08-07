@@ -27,4 +27,6 @@ Lets assume the following grid-scenario (representing a distribution case for a 
 
 with one depot and 10 customers each demanding 1 unit of something.
 
-All required entities of this scenario are defined in xml-files. The carrier is defined and describe in <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/carrier.xml" target="blank_">carrier.xml</a>. The vehicle-types a carrier can employ are defined in <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/vehicleTypes.xml" target="blank_">vehicleTypes.xml</a>. The network in turn is defined in <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/network.xml" target="blank_">network.xml</a>. To download these files, click on it, right click <em>Raw</em> and <em>save target as</em>.   
+All required entities of this scenario are defined in xml-files. The carrier is defined and describe in <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/carrier.xml" target="blank_">carrier.xml</a>. Here you can basically find the vehicle-routing-problem a carrier face and the resources it can employ, i.e. vehicles. The vehicle-types a carrier can employ are defined in <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/vehicleTypes.xml" target="blank_">vehicleTypes.xml</a>. The network in turn is defined in <a href="https://github.com/jsprit/misc-rep/blob/master/wiki/network.xml" target="blank_">network.xml</a>. To download these files, click on it, right click <em>Raw</em> and <em>save target as</em>.
+
+   
