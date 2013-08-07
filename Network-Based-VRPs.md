@@ -1,3 +1,12 @@
+This example covers:
+- loading a network
+- loading Carriers with their VehicleRoutingProblem and their locations based on the network
+- defining the routing problem, i.e. transforming the problem into a jsprit-vrp
+- loading a vehicle-routing-algorithm
+- solving the problem
+- transforming problem and solution to MATSim-Carrier again and
+- visualize the solution dynamically
+
 Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know its license.
 
 ### Prerequisites:
