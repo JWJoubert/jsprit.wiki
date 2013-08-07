@@ -62,7 +62,9 @@ VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProb
  * The default-leastCostPathCalculator is a fast version of the Dijkstra-algorithm.
  * Unit costs per time and distance-unit are retrieve from vehicleType.
  */
-NetworkBasedTransportCosts netBasedCosts = NetworkBasedTransportCosts.Builder.newInstance(matsimStuff.getNetwork(), vehicleTypes.getVehicleTypes().values()).build();
+NetworkBasedTransportCosts netBasedCosts = 
+
+NetworkBasedTransportCosts.Builder.newInstance(matsimStuff.getNetwork(), vehicleTypes.getVehicleTypes().values()).build();
 </code></pre>
 
    
