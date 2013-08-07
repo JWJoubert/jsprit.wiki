@@ -21,8 +21,10 @@ Put these files into a shared folder and unzip the zip-files.
 ##### 3) Classpath
 Add the jar-files to your classpath. If you use Eclipse, right-click your java-project, go to <em>Properties</em>, go to <em>Java Build Path</em> and <em>Add External JARs...</em>. 
 
-Lets assume the following grid-scenario
+Lets assume the following grid-scenario (representing a distribution case for a transport carrier)
 
 ![scen](https://github.com/jsprit/misc-rep/raw/master/wiki-images/netbased_scen_small.png)
 
 with one depot and 10 customers each demanding 1 unit of something.
+
+The carrier is defined and describe in an xml-file [carrier.xml]. The vehicle-types a carrier can employ is defined in vehicleTypes.xml. The network in turn is defined in network.xml.   
