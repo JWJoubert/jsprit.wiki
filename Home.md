@@ -6,7 +6,8 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - VRP with heterogeneous fleet
 - Time-dependent VRP
 
-Modifying the algorithms and visualising the discovered solutions is as easy and handy as reading classical VRP instances to benchmark the algorithms.
+Modifying the algorithms and visualizing the discovered solutions is as easy and handy as reading classical VRP instances to benchmark the algorithms. 
+Additionally, jsprit can be used along with MATSim to solve network-based problems (with a variety of leastCostPathCalculators such as Dijkstra and A*), and to visualize the problem solution dynamically and interactively.  
 
 ## [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 
