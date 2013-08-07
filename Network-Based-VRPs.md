@@ -8,5 +8,5 @@
 Put these files into a shared folder and unzip the zip-files.
 
 ##### 3) Classpath
-Add them to your classpath. If you use Eclipse, right-click your project, go to Properties, go to Java Build Path and Add External jars. 
+Add them to your classpath. If you use Eclipse, right-click your java-project, go to <em>Properties</em>, go to Java Build Path and Add External jars. 
 
