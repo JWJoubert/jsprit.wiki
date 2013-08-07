@@ -98,4 +98,8 @@ NetworkRouter.routePlan(plan,netBasedCosts);
 gridCarrier.setSelectedPlan(plan);
 </code></pre>
 
+Now you can write out the carrierPlan to an xml-file (for later use and/or analysis)
+<pre><code>new CarrierPlanXmlWriterV2(carriers).write("yourFolder/plannedCarrier.xml");
+</code></pre>
+
    
