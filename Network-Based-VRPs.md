@@ -47,6 +47,14 @@ new CarrierVehicleTypeReader(vehicleTypes).read("yourFolder/vehicleTypes.xml");
 new CarrierVehicleTypeLoader(carriers).loadVehicleTypes(vehicleTypes);
 </code></pre>
 
+Solve the vehicle-routing-problem for the carrier with the id 'gridCarrier'.
+ 
+<pre><code>//get carrier you want to solve the vrp for
+Carrier gridCarrier = carriers.getCarriers().get(new IdImpl("gridCarrier");
+
+//build the routing problem - here jsprit comes into play (if you know some of the jsprit-examples this might be familiar to you)
+VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProblemBuilder(gridCarrier,matsimStuff.getNetwork());
+</code></pre>
 
 
    
