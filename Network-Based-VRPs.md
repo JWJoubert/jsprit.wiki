@@ -1,7 +1,4 @@
-
-<textarea name="note" cols="25" rows="5">
 Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know the license of MATSim.
-</textarea><br>
 
 ### Prerequisites:
 
