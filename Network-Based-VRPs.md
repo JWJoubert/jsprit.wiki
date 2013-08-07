@@ -108,4 +108,11 @@ To make a live visualisation of this plan, code:
 </code></pre>
 which should work if your graphic card supports this (see <a href="http://www.matsim.org/docs/extensions/otfvis" target="blank_">OTFVIS-Site</a>). You might have to increase the HeapMemory for this, by adding for example -Xmx1024m to your VM. In eclipse, this works as follows: Right click your main.java, <em>Run As</em>, <em>Run Configurations...</em>, <em>(x)= Arguments</em>, <em>VM arguments: -Xmx1024m</em>.
 
+You might also want to make a movie for later use. Instead of visualizeLive(carriers), code:
+<pre><code>new Visualiser(matsimStuff.config,matsimStuff.scenario).makeMVI(carriers,"yourFolder/carrierMVI.mvi",1);
+
+//to watch this write
+OTFVis.playMVI("yourFolder/carrierMVI.mvi");
+</code></pre>
+
 ... now play with results.
