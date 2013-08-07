@@ -58,8 +58,7 @@ VehicleRoutingProblem.Builder vrpBuilder = MatsimJspritFactory.createRoutingProb
 /*
  * constructs the network-based routing costs
  * by default, transportTimes are calculated with the freeSpeed values defined for each link in the network 
- * and the maxVelocity defined in vehicleTypes.xml (if maxVelocity < freeSpeed then it uses maxVelocity, 
- * otherwise freeSpeed)
+ * and the maxVelocity defined in vehicleTypes.xml (if maxVelocity is less than freeSpeed then it uses maxVelocity, otherwise freeSpeed)
  */
 </code></pre>
 
