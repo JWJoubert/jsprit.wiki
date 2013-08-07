@@ -33,5 +33,20 @@ To solve the network-based routing problem, you first need to load the network a
 <pre><code>MatsimStuff matsimStuff = MatsimStuffLoader.loadNetworkAndGetStuff("yourFolder/network.xml");
 </code></pre>
 
+Read the carrier with its problem, its vehicles and its vehicle-types:
+<pre><code>//make carrier container
+Carriers carriers = new Carriers();
+
+//read carriers and their capabilities
+new CarrierPlanXmlReaderV2(carriers).read("yourFolder/carrier.xml");
+
+//read vehicle-types
+CarrierVehicleTypes vehicleTypes = new CarrierVehicleTypes();
+new CarrierVehicleTypeReader(vehicleTypes).read("yourFolder/vehicleTypes.xml");
+//assign them to their corresponding vehicles (defined in carrier.xml)
+new CarrierVehicleTypeLoader(carriers).loadVehicleTypes(vehicleTypes);
+</code></pre>
+
+
 
    
