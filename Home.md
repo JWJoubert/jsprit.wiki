@@ -8,7 +8,7 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 
 Modifying the algorithms and visualizing the discovered solutions is as easy and handy as reading classical VRP instances to benchmark the algorithms. 
 
-Additionally, jsprit can be used along with <a href="https://www.matsim.org" target="blank_">MATSim</a> to solve the above problem-types in real networks (<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/network_small.png" title="Code Example - NetworkBased VRP"></a>) by means of a variety of shortest path algorithms (e.g. Dijkstra, A*), and to visualize the problem solution dynamically and interactively.
+Additionally, jsprit can be used along with <a href="http://www.matsim.org" target="blank_">MATSim</a> to solve the above problem-types in real networks (<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/network_small.png" title="Code Example - NetworkBased VRP"></a>) by means of a variety of shortest path algorithms (e.g. Dijkstra, A*), and to visualize the problem solution dynamically and interactively.
 
 ## [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 
