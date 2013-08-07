@@ -1,4 +1,4 @@
-Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know the license of MATSim.
+Note that this example is based on <a href="www.matsim.org" target="blank_">MATSim</a> stuff. If you want to use this, get to know its license.
 
 ### Prerequisites:
 
