@@ -33,4 +33,4 @@ The bullet points show you what the respective example covers.
 - defining a problem with infinite fleet-size
 - reading, creating and running an algorithm
 
-#### [Network-Based VRP]()
+#### [Network-Based VRP](https://github.com/jsprit/jsprit/wiki/Network-Based-VRPs)
