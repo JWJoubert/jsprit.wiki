@@ -34,3 +34,10 @@ The bullet points show you what the respective example covers.
 - reading, creating and running an algorithm
 
 #### [Network-Based VRP](https://github.com/jsprit/jsprit/wiki/Network-Based-VRPs)
+- loading a network
+- loading Carriers with their VehicleRoutingProblem and their locations based on the network
+- defining the routing problem, i.e. transforming the problem into a jsprit-vrp
+- loading a vehicle-routing-algorithm
+- solving the problem
+- transforming problem and solution to MATSim-Carrier again and
+- visualize the solution dynamically
