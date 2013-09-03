@@ -41,3 +41,4 @@ and proceed with what you know from SimpleExample. The entire code of the exampl
 
 The entire code of more advanced examples dealing with VRP with backhauls can be found here:
 - <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
+- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample2.java" target="blank_">Example 2</a> which is an adopted problem from Cristophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50
