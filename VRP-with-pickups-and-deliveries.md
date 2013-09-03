@@ -26,6 +26,6 @@ VehicleRoutingProblem problem = vrpBuilder.build();
 
 and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimplePickupAndDeliveryExample.java" target="blank_">here</a>.
 
-The entire code of more advanced examples dealing with the pickup and deliveries can be found here:
+The code of more advanced examples dealing with the pickup and deliveries can be found here:
 - <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
 - <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample2.java" target="blank_">Example 2</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50
