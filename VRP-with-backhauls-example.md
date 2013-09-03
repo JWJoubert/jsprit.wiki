@@ -1,16 +1,6 @@
 This example assumes that you know [SimpleExample](https://github.com/jsprit/jsprit/wiki/Simple-Example) and covers:
 - defining pickups and deliveries
 
-Before you start, [add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom). Additionally, create an output folder in your project directory. Either do it manually or add the following lines to your code (even this obfuscates the code-example a bit):
-<pre><code>File dir = new File("output");
-// if the directory does not exist, create it
-if (!dir.exists()){
-	System.out.println("creating directory ./output");
-	boolean result = dir.mkdir();  
-	if(result) System.out.println("./output created");  
-}
-</code></pre>
-
 This example is built upon [SimpleExample](https://github.com/jsprit/jsprit/wiki/Simple-Example). The only difference compared to SimpleExample is the definition of pickups and deliveries instead of the more general service. However, you define it much like you define services:
 <pre><code>/*
  * build pickups and deliveries at the required locations, each with a capacity-demand of 1.
