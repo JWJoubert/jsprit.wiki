@@ -1,7 +1,7 @@
 This example assumes that you know [SimpleExample](https://github.com/jsprit/jsprit/wiki/Simple-Example) and covers:
 - defining pickups and deliveries
 
-Note that the VRP with pickups and deliveries described here assumes that all deliveries are loaded in the depot at the beginning of a tour and all pickups are unloaded in the depot at as well the end. En route pickup and deliveries such that a shipment is loaded at location A and unloaded again at location B within the same route (where A and B are unequal to the depot location) cannot be covered yet.
+<strong>Note that the VRP with pickups and deliveries described here assumes that all deliveries are loaded in the depot at the beginning of a tour and all pickups are unloaded in the depot at as well the end. En route pickup and deliveries such that a shipment is loaded at location A and unloaded again at location B within the same route (where A and B are unequal to the depot location) cannot be covered yet.</strong>
 
 Before you start, [add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom). Additionally, create an output folder in your project directory. Either do it manually or add the following lines to your code (even this obfuscates the code-example a bit):
 <pre><code>File dir = new File("output");
@@ -30,11 +30,6 @@ vrpBuilder.addVehicle(vehicle);
  * add pickups and deliveries to the problem
  */
 vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addService(delivery2);
-</code></pre>
-
-If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add the following constraint to your problem:
-
-<pre><code>vrpBuilder.addProblemConstraint(Constraint.DELIVERIES_FIRST);
 
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
