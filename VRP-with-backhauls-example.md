@@ -1,7 +1,5 @@
-This example covers:
+This example assumes that you know SimpleExample and covers:
 - defining pickups and deliveries
-- defining a problem with infinite fleet-size
-- reading, creating and running an algorithm
 
 Before you start, [add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom). Additionally, create an output folder in your project directory. Either do it manually or add the following lines to your code (even this obfuscates the code-example a bit):
 <pre><code>File dir = new File("output");
