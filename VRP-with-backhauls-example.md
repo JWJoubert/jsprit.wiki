@@ -11,7 +11,7 @@ if (!dir.exists()){
 }
 </code></pre>
 
-This example is built upon SimpleExample. The only difference compared to SimpleExample is the definition of pickups and deliveries instead of the more general service. However, you define it much like you define services:
+This example is built upon [SimpleExample](https://github.com/jsprit/jsprit/wiki/Simple-Example). The only difference compared to SimpleExample is the definition of pickups and deliveries instead of the more general service. However, you define it much like you define services:
 <pre><code>/*
  * build pickups and deliveries at the required locations, each with a capacity-demand of 1.
  */
