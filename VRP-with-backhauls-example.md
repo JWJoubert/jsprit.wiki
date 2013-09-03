@@ -30,7 +30,7 @@ vrpBuilder.addVehicle(vehicle);
 vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addService(delivery2);
 </code></pre>
 
-If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add a constraint to your problem:
+If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add the following constraint to your problem:
 
 <pre><code>vrpBuilder.addProblemConstraint(Constraint.DELIVERIES_FIRST);
 
