@@ -37,4 +37,6 @@ If you now want to restrict your problem to the VRP with backhauls, i.e. deliver
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
-and proceed with what you know from SimpleExample.
+and proceed with what you know from SimpleExample. The entire code of the example can be found here.
+
+[Show me](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP-with-Penalty-Vehicles) a more advanced example dealing with VRP with backhauls.
