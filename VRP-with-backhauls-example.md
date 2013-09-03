@@ -37,7 +37,7 @@ If you now want to restrict your problem to the VRP with backhauls, i.e. deliver
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
-and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimplePickupAndDeliveryExample.java" target="blank_">here</a>.
+and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimpleVRPWithBackhaulsExample.java" target="blank_">here</a>.
 
 The entire code of more advanced examples dealing with VRP with backhauls can be found here:
 - <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
