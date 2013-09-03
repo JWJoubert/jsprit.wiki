@@ -26,8 +26,9 @@ Delivery delivery2 = (Delivery) Delivery.Builder.newInstance("4", 1).setCoord(Co
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 vrpBuilder.addVehicle(vehicle);
 
-//add pickups and deliveries to the problem
-		vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addService(delivery2);
+/*
+ * add pickups and deliveries to the problem
+ */		vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addService(delivery2);
 </code></pre>
 
 If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add a constraint to your problem:
