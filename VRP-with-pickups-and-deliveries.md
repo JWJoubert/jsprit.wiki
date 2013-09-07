@@ -28,6 +28,8 @@ and proceed with what you know from SimpleExample. The entire code of the exampl
 
 The code of more advanced examples dealing with the pickup and deliveries can be found here:
 - <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
-- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample2.java" target="blank_">Example 2</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50
+- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample2.java" target="blank_">Example 2</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50 yielding to the following solutin:
 
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/pd_christophides_vrpnc1_solution.png">
+
+The first customer in a route is marked with a red circle to indicate the orientation of the route.
