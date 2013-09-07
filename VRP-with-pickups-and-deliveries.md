@@ -32,4 +32,4 @@ The code of more advanced examples dealing with the pickup and deliveries can be
 
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/pd_christophides_vrpnc1_solution.png">
 
-The first customer in a route is marked with a red circle to indicate the orientation of the route. The labels represent the size of the pickup and delivery respectively.
+The first customer in a route is marked with a red circle to indicate the orientation of the route. The labels represent the size of the pickup and delivery respectively. It is interesting to compare this with the solution of the same problem but with backhauls constraint.
