@@ -30,5 +30,10 @@ VehicleRoutingProblem problem = vrpBuilder.build();
 and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimpleVRPWithBackhaulsExample.java" target="blank_">here</a>.
 
 The entire code of more advanced examples dealing with VRP with backhauls can be found here:
-- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
-- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample2.java" target="blank_">Example 2</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50
+- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample2.java" target="blank_">Example 1</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50
+- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample.java" target="blank_">Example 2</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows yielding to the results below. Additionally, the impact of backhauls constraint and time-windows are illustrated (based on the same instance).
+
+R101 without time-windows and without backhaul-constraint
+<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/pd_solomon_r101_withoutTWs_solution.png">
+
+The first customer in a route is marked with a red circle to indicate the orientation of the route. The labels represent the size of the pickup and delivery respectively. 
