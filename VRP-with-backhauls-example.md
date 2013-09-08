@@ -41,6 +41,6 @@ The first customer in a route is marked with a red circle to indicate the orient
 R101 without time-windows and <strong>with</strong> backhaul-constraint:
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/vrpwbh_solomon_r101_withoutTWs_solution.png">
 
-R101 <strong>with</strong>time-windows and <strong>with</strong> backhaul-constraint:
+R101 <strong>with</strong> time-windows and <strong>with</strong> backhaul-constraint:
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/vrpwbh_solomon_r101_solution.png">
 
