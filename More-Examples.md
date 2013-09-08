@@ -41,3 +41,11 @@ The bullet points show you what the respective example covers.
 - solving the problem
 - transforming problem and solution to MATSim-Carrier again and
 - visualize the solution dynamically
+
+#### [VRP with backhauls](https://github.com/jsprit/jsprit/wiki/VRP-with-time-windows-example)
+- defining and creating pickup and deliveries
+- defining backhaul constraint
+
+#### [VRP with pickup and deliveries](https://github.com/jsprit/jsprit/wiki/VRP-with-time-windows-example)
+- defining and creating pickup and deliveries
+
