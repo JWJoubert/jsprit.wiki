@@ -20,17 +20,17 @@ vrpBuilder.addVehicle(vehicle);
 vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addService(delivery2);
 </code></pre>
 
-If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add the following constraint to your problem:
+If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add the following constraint to your problem
 
 <pre><code>vrpBuilder.addProblemConstraint(Constraint.DELIVERIES_FIRST);
 </code></pre>
 
-build the problem
+and build the problem.
 
 <pre><code>VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
-and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimpleVRPWithBackhaulsExample.java" target="blank_">here</a>.
+Now proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimpleVRPWithBackhaulsExample.java" target="blank_">here</a>.
 
 The entire code of more advanced examples dealing with VRP with backhauls can be found here:
 - <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/VRPWithBackhaulsExample2.java" target="blank_">Example 1</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50
