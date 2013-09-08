@@ -23,8 +23,11 @@ vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addServ
 If you now want to restrict your problem to the VRP with backhauls, i.e. deliveries have to be conducted first, just add the following constraint to your problem:
 
 <pre><code>vrpBuilder.addProblemConstraint(Constraint.DELIVERIES_FIRST);
+</code></pre>
 
-VehicleRoutingProblem problem = vrpBuilder.build();
+build the problem
+
+<pre><code>VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
 and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimpleVRPWithBackhaulsExample.java" target="blank_">here</a>.
