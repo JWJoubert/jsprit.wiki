@@ -1,7 +1,7 @@
 This example assumes that you know [SimpleExample](https://github.com/jsprit/jsprit/wiki/Simple-Example) and covers:
 - defining pickups and deliveries
 
-The only difference compared to SimpleExample is the creation of pickups and deliveries instead of the more general service. However, you define them much like you define services:
+The only difference compared to SimpleExample is the creation of pickups and deliveries instead of the more general services. However, you define them much like you define services:
 <pre><code>/*
  * build pickups and deliveries at the required locations, each with a capacity-demand of 1.
  */
