@@ -69,7 +69,7 @@ VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(proble
 Collection&lt;VehicleRoutingProblemSolution&gt; solutions = algorithm.searchSolutions();
 
 /*
- * use the static helper-method in the utility class Solutions to get the best solution (in terms of least cost)
+ * use the static helper-method in the utility class Solutions to get the best solution (in terms of least costs)
  */
 VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
 </code></pre>
