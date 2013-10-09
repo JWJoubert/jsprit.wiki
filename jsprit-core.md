@@ -1,10 +1,10 @@
 ### Dependencies
 - log4j (v1.2.15)
-- junit (v4.10)[scope: test]
-- mockito (v1.9.5)[scope: test]
 - commons-math (v2.2)
 - commons-configurations (v1.9)
 - xerces (v2.4.0)
+- junit (v4.10)[scope: test]
+- mockito (v1.9.5)[scope: test]
 
 ### Installation
 <pre><code>&lt;dependency&gt;
