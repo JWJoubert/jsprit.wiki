@@ -32,7 +32,7 @@ Shows a set of algorithm configurations benchmarked against classical benchmarki
 
 ## [Modules and Dependencies](https://github.com/jsprit/jsprit/wiki/Modules)
 
-Describes the modules jsprit consists of and its according dependencies.
+Describes the modules jsprit consists of and their according dependencies.
 
 ## Contributions
 
