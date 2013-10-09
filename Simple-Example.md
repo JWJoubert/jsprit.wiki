@@ -57,7 +57,7 @@ VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
 
-To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implementation of [Schrimpf et al.](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
+To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFactory creates an algo which is an implementation of [Schrimpf et al.: Record Breaking Optimization Results Using the Ruin and Recreate Principle](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
 <pre><code>/*
 * get the algorithm out-of-the-box. 
 */
