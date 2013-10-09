@@ -64,10 +64,10 @@ To solve it, define an algorithm. Here, it comes out-of-the-box. The SchrimpfFac
 VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(problem);		
 
 /*
-* and search a solution which returns a collection of solution (here only one solution is in the collection)
+* and search a solution which returns a collection of solutions (here only one solution is constructed)
 */
-Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions();
-	
+Collection&lt;VehicleRoutingProblemSolution&gt solutions = algorithm.searchSolutions();
+
 /*
  * use helper to get the best 
  */
