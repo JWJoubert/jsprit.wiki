@@ -30,6 +30,8 @@ Shows various features of jsprit.
 
 Shows a set of algorithm configurations benchmarked against classical benchmarking instances and their performances. These configurations are ready to use, i.e. you can load and use them within seconds.
 
+## [Modules and its Dependencies](https://github.com/jsprit/jsprit/wiki/Benchmarks)
+
 ## Contributions
 
 If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
