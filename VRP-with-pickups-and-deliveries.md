@@ -1,7 +1,7 @@
 This example assumes that you know [SimpleExample](https://github.com/jsprit/jsprit/wiki/Simple-Example) and covers:
 - defining pickups and deliveries
 
-<strong>Note</strong> that the VRP with pickups and deliveries described here assumes that all deliveries are loaded in the depot at the beginning of a tour and all pickups are unloaded in the depot as well (at the end of the tour). En route pickup and deliveries such that a shipment is loaded at location A and unloaded again at location B within the same route (where A and B are unequal to the depot location) cannot be covered yet.
+<strong>Note</strong> that the VRP with Backhauls with mixed pickups and deliveries described here assumes that all deliveries are loaded in the depot at the beginning of a tour and all pickups are unloaded in the depot as well (at the end of the tour). En route pickup and deliveries such that a shipment is loaded at location A and unloaded again at location B within the same route (where A and B are unequal to the depot location) cannot be covered yet.
 
 The only difference compared to SimpleExample is the creation of pickups and deliveries instead of the more general services. However, you define them much like you define services:
 <pre><code>/*
