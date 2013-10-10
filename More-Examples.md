@@ -47,5 +47,5 @@ The bullet points show you what the respective example covers.
 - defining backhaul constraint
 
 #### [VRP with backhauls (with mixed pickup and deliveries)](https://github.com/jsprit/jsprit/wiki/VRP-with-pickups-and-deliveries)
-- defining and creating pickup and deliveries
+- defining and creating pickups and deliveries
 
