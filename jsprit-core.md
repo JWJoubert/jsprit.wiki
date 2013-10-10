@@ -13,3 +13,5 @@
    &lt;version&gt;release/snapshot-version&lt;/version&gt;
 &lt;/dependency&gt;
 </code></pre>
+
+See also [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started).
