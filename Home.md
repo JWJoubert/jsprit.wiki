@@ -34,10 +34,6 @@ Shows a set of algorithm configurations benchmarked against classical benchmarki
 
 Describes the modules jsprit consists of and their according dependencies.
 
-## Contributions
-
-If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
-
 ## [Building jsprit](https://github.com/jsprit/jsprit/wiki/Building-jsprit-with-maven) 
 
 Build the code (to develop it).
@@ -49,6 +45,10 @@ Shows you changes in the api to fix your code easily.
 ## [Releases](https://github.com/jsprit/jsprit/wiki/Releases)
 
 Gives an overview of the releases.
+
+## Contributions
+
+If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
 
 ## About
 The jsprit-project is created and maintained by Stefan Schröder. It is motivated by two issues. 
