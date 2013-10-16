@@ -1,1 +1,13 @@
-sf
+### Dependencies 
+- jsprit-core [scope: provided]
+- jfreechart (v1.0.14)
+
+### Installation
+<pre><code>&lt;dependency&gt;
+   &lt;groupId&gt;jsprit&lt;/groupId&gt;
+   &lt;artifactId&gt;jsprit-analysis&lt;/artifactId&gt;
+   &lt;version&gt;release/snapshot-version&lt;/version&gt;
+&lt;/dependency&gt;
+</code></pre>
+
+See also [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started).### Dependencies
