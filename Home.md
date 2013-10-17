@@ -38,10 +38,6 @@ Describes the modules jsprit consists of and their according dependencies.
 
 Build the code (to develop it).
 
-## [Releases](https://github.com/jsprit/jsprit/wiki/Releases)
-
-Gives an overview of the releases.
-
 ## Contributions
 
 If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
