@@ -4,6 +4,7 @@ An open source library for solving the capacitated vehicle routing problem writt
 #### [OptaPlanner](https://http://www.optaplanner.org/)
 OptaPlanner is a lightweight, embeddable planning engine written in Java™. It can be used to solve the capacitated vehicle routing problem (with time windows). 
 
-#### [OpenVRP]
+#### [OpenVRP](https://github.com/mck-/Open-VRP)
+
 
 If you know another promising open source implementation, report it.
