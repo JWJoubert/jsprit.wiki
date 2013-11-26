@@ -73,8 +73,8 @@ Put vehicle and services together to setup the problem.
  */
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 vrpBuilder.addVehicle(vehicle);
-vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
-vrpBuilder.addService(service5).addService(service6);
+vrpBuilder.addJob(service1).addJob(service2).addJob(service3).addJob(service4);
+vrpBuilder.addJob(service5).addJob(service6);
 /*
  * build the problem
  * by default, the problem is specified such that FleetSize is INFINITE, i.e. an infinite number of 
@@ -102,7 +102,7 @@ Collection<VehicleRoutingProblemSolution> solutions = algorithm.searchSolutions(
 /*
  * use helper to get the best 
  */
-VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
+VehicleRoutingProblemSolution bestSolution = Solutions.bestOf(solutions);
 </code></pre>
 
 Please visit <a href="https://github.com/jsprit/jsprit/wiki/Simple-Example">Simple Example</a> to get to know how you can analyse the solution.
