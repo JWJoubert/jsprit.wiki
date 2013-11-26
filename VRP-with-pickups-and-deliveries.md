@@ -19,7 +19,7 @@ vrpBuilder.addVehicle(vehicle);
 /*
  * add pickups and deliveries to the problem
  */
-vrpBuilder.addService(pickup1).addService(pickup2).addService(delivery1).addService(delivery2);
+vrpBuilder.addJob(pickup1).addJob(pickup2).addJob(delivery1).addJob(delivery2);
 
 VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
@@ -27,8 +27,8 @@ VehicleRoutingProblem problem = vrpBuilder.build();
 and proceed with what you know from SimpleExample. The entire code of the example can be found <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimplePickupAndDeliveryExample.java" target="blank_">here</a>.
 
 The code of more advanced examples dealing with the pickup and deliveries can be found here:
-- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
-- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/PickupAndDeliveryExample2.java" target="blank_">Example 2</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50 yielding to the following solution:
+- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/PickupAndDeliveryExample.java" target="blank_">Example 1</a> which is an adopted problem from Solomon R101 with random pickups and deliveries with time-windows
+- <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/PickupAndDeliveryExample2.java" target="blank_">Example 2</a> which is an adopted problem from Christophides vrpnc1 with random pickups and deliveries and a vehicle capacity of 50 yielding to the following solution:
 
 <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/pd_christophides_vrpnc1_solution.png">
 
