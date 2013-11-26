@@ -46,7 +46,7 @@ Put vehicles and services together to setup the problem.
  */
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 vrpBuilder.addVehicle(vehicle);
-vrpBuilder.addService(service1).addService(service2).addService(service3).addService(service4);
+vrpBuilder.addJob(service1).addJob(service2).addJob(service3).addJob(service4);
 /*
  * build the problem
  * by default, the problem is specified such that FleetSize is INFINITE, i.e. an infinite number of 
@@ -71,7 +71,7 @@ Collection&lt;VehicleRoutingProblemSolution&gt; solutions = algorithm.searchSolu
 /*
  * use the static helper-method in the utility class Solutions to get the best solution (in terms of least costs)
  */
-VehicleRoutingProblemSolution bestSolution = Solutions.getBest(solutions);
+VehicleRoutingProblemSolution bestSolution = Solutions.bestOf(solutions);
 </code></pre>
 
 Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, either create it manually or add the following lines to your code (even this obfuscates the code-example a bit):
