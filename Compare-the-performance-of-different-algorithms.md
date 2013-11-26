@@ -164,4 +164,4 @@ Finally, the algorithm finnished after 174 iterations in 0.157 seconds. The prog
 
 ![withBreak](https://github.com/jsprit/misc-rep/raw/master/wiki-images/schrimpfGreedy_progress_withBreak.png)
 
-The entire code of this example can be found [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/CompareAlgorithmExample.java).
+The entire code of this example can be found [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/CompareAlgorithmExample.java).
