@@ -5,8 +5,12 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - VRP with Time Windows<a href="https://github.com/jsprit/jsprit/wiki/VRP-with-time-windows-example"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a><a href="https://github.com/jsprit/jsprit/wiki/Benchmark-VRPTW"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/1372278707_table_chart.png" title="Benchmark"></a>
 - VRP with Backhauls (Deliveries first)<a href="https://github.com/jsprit/jsprit/wiki/VRP-with-backhauls-example"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a>
 - VRP with Backhauls (mixed Pickups and Deliveries)<a href="https://github.com/jsprit/jsprit/wiki/VRP-with-pickups-and-deliveries"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a>
+- VRP with Pickups and Deliveries
 - VRP with Heterogeneous Fleet
 - Time-dependent VRP
+- Traveling Salesman Problem
+- Dial-a-Ride Problem
+- Various combination of these types
 
 Setting up the problem, modifying the algorithms and visualizing the discovered solutions is as easy and handy as reading classical VRP instances to benchmark the algorithms. 
 
