@@ -94,6 +94,6 @@ the following solution:
 
 ![p01](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p01_solution.png)
 
-You can find the entire code <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/MultipleDepotExample.java" target="_blank">here</a>.
+You can find the entire code <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/MultipleDepotExample.java" target="_blank">here</a>.
 
 [Show me](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP-with-Penalty-Vehicles) a more advanced example dealing with Multiple Depot VRP.
