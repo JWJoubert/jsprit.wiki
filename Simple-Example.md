@@ -105,4 +105,4 @@ or plot the results with
 
 and you get [solution.png](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solution.png).
 
-You can find the entire code [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/examples/SimpleExample.java).
+You can find the entire code [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/SimpleExample.java).
