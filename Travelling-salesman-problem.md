@@ -18,7 +18,7 @@ Vehicle vehicle = vehicleBuilder.build();
 or services that have a capacity-demand of 0.
 
 <pre><code>/*
- * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
+ * build services with id 1...4 at the required locations, each with a capacity-demand of 0.
  * Note, that the builder allows chaining which makes building quite handy
  */
 Service service1 = Service.Builder.newInstance("1", 0).setCoord(Coordinate.newInstance(5, 7)).build();
