@@ -1,0 +1,1 @@
+TSP problem can be modelled by defining a vehicle routing problem with either a vehicle that has a sufficiently high capacity (to accomodate all services) or services that have a capacity-demand of 0.
