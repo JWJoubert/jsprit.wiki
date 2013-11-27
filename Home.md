@@ -8,8 +8,8 @@ It is lightweight and easy-to-use, and based on heuristics currently solving the
 - VRP with Pickups and Deliveries<a href="https://github.com/jsprit/jsprit/wiki/VRP-with-pickups-and-deliveries"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a>
 - VRP with Heterogeneous Fleet
 - Time-dependent VRP
-- Traveling Salesman Problem
-- Dial-a-Ride Problem
+- Traveling Salesman Problem<a href="https://github.com/jsprit/jsprit/wiki/Travelling-Salesman-Problem"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a>
+- Dial-a-Ride Problem<a href="https://github.com/jsprit/jsprit/wiki/Dial-a-Ride-Problem"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/examples_small.png" title="Code Example"></a>
 - Various combination of these types
 
 Setting up the problem, modifying the algorithms and visualizing the discovered solutions is as easy and handy as reading classical VRP instances to benchmark the algorithms. 
