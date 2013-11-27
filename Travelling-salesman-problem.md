@@ -16,3 +16,13 @@ Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
 
 or services that have a capacity-demand of 0.
+
+<pre><code>/*
+ * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
+ * Note, that the builder allows chaining which makes building quite handy
+ */
+Service service1 = Service.Builder.newInstance("1", 0).setCoord(Coordinate.newInstance(5, 7)).build();
+Service service2 = Service.Builder.newInstance("2", 0).setCoord(Coordinate.newInstance(5, 13)).build();
+Service service3 = Service.Builder.newInstance("3", 0).setCoord(Coordinate.newInstance(15, 7)).build();
+Service service4 = Service.Builder.newInstance("4", 0).setCoord(Coordinate.newInstance(15, 13)).build();
+</code></pre>
