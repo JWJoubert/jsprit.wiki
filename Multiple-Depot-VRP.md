@@ -93,10 +93,13 @@ Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 the following solution:
 
 <pre><code>Plotter plotter = new Plotter(vrp,Solutions.bestOf(solutions));
-		plotter.plot("output/p01_solution.png", "p01");
+plotter.plot("output/p01_solution.png", "p01");
 </code></pre>
 
 ![p01](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p01_solution.png)
+
+<pre><code>SolutionPrinter.print(vrp,Solutions.bestOf(solutions),Print.VERBOSE);
+</code></pre>
 
 <pre><samp>+--------------------------+
 | problem                  |
