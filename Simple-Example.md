@@ -117,7 +117,7 @@ which results in
 
 or you use the Print.VERBOSE level such as 
 
-<code>SolutionPrinter.print(problem, bestSolution, Print.CONCISE);</code>
+<code>SolutionPrinter.print(problem, bestSolution, Print.VERBOSE);</code>
 
 and you get this addtionally:
 <pre><samp>+--------------------------------------------------------------------------------------------------------------------------------+
