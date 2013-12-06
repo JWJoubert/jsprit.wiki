@@ -92,6 +92,10 @@ Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/input/algorithmConfig.xml" target="_blank">Here</a> you can find the algorithm ("input/algorithmConfig.xml") used above, which yields to 
 the following solution:
 
+<pre><code>Plotter plotter = new Plotter(vrp,Solutions.bestOf(solutions));
+		plotter.plot("output/p01_solution.png", "p01");
+</code></pre>
+
 ![p01](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p01_solution.png)
 
 <pre><samp>+--------------------------+
