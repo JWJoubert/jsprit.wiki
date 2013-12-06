@@ -115,6 +115,29 @@ which results in
 +----------------------------------------------------------+
 </samp></pre>
 
+or you use the Print.VERBOSE level such as 
+
+<code>SolutionPrinter.print(problem, bestSolution, Print.CONCISE);</code>
+
+and you get this addtionally:
+<pre><samp>+--------------------------------------------------------------------------------------------------------------------------------+
+| detailed solution                                                                                                              |
++---------+----------------------+-----------------------+-----------------+-----------------+-----------------+-----------------+
+| route   | vehicle              | activity              | job             | arrTime         | endTime         | costs           |
++---------+----------------------+-----------------------+-----------------+-----------------+-----------------+-----------------+
+| 1       | vehicle              | start                 | -               | undef           | 0               | 0               |
+| 1       | vehicle              | service               | 2               | 6               | 6               | 6               |
+| 1       | vehicle              | service               | 1               | 12              | 12              | 12              |
+| 1       | vehicle              | end                   | -               | 18              | undef           | 18              |
++---------+----------------------+-----------------------+-----------------+-----------------+-----------------+-----------------+
+| 2       | vehicle              | start                 | -               | undef           | 0               | 0               |
+| 2       | vehicle              | service               | 3               | 6               | 6               | 6               |
+| 2       | vehicle              | service               | 4               | 12              | 12              | 12              |
+| 2       | vehicle              | end                   | -               | 18              | undef           | 18              |
++--------------------------------------------------------------------------------------------------------------------------------+
+</samp></pre>
+
+
 or plot the results with
 
 <code>SolutionPlotter.plotSolutionAsPNG(problem, bestSolution, "output/solution.png", "solution");</code>
