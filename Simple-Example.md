@@ -92,11 +92,27 @@ which looks like this: [problem-with-solution.xml](https://github.com/jsprit/mis
 
 Or print the results to the console concisely with
 
-<code>SolutionPrinter.print(bestSolution);</code>
+<code>SolutionPrinter.print(problem, bestSolution, Print.CONCISE);</code>
 
 which results in
-<pre><samp>[costs=35.3238075793812]
-[#vehicles=2]
+<pre><samp>+--------------------------+
+| problem                  |
++---------------+----------+
+| indicator     | value    |
++---------------+----------+
+| nJobs         | 4        | 
+| nServices     | 4        | 
+| nShipments    | 0        | 
+| fleetsize     | INFINITE | 
++--------------------------+
++----------------------------------------------------------+
+| solution                                                 |
++---------------+------------------------------------------+
+| indicator     | value                                    |
++---------------+------------------------------------------+
+| costs         | 35.3238075793812                         | 
+| nVehicles     | 2                                        | 
++----------------------------------------------------------+
 </samp></pre>
 
 or plot the results with
