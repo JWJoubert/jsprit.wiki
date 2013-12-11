@@ -142,6 +142,11 @@ or plot the results with
 
 <code>SolutionPlotter.plotSolutionAsPNG(problem, bestSolution, "output/solution.png", "solution");</code>
 
-and you get [solution.png](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solution.png).
+and you get [solution.png](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solution.png)
+
+or use the <em>very basic version</em> of the GraphStreamViewer which dynamically plots you the problem and its according solution by coding
+
+<code>new GraphStreamViewer(problem, bestSolution).setRenderDelay(100).display();</code>
+
 
 You can find the entire code [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/SimpleExample.java).
