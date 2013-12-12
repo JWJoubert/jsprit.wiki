@@ -144,7 +144,7 @@ or plot the results with
 
 and you get [solution.png](https://github.com/jsprit/misc-rep/blob/master/wiki-images/solution.png)
 
-or use the <em>very basic version</em> of the GraphStreamViewer which dynamically plots you the problem and its according solution by coding
+or use the <em>very basic version</em> of the GraphStreamViewer which dynamically renders the problem and its according solution by coding
 
 <code>new GraphStreamViewer(problem, bestSolution).setRenderDelay(100).display();</code>
 
