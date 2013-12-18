@@ -23,7 +23,7 @@ and for releases, add
 &lt;/repository&gt;
 </code></pre>
 
-Now tell maven how to identify the module-artifact in this repository by adding the artifact-dependency itself:
+Now tell Maven how to identify the module-artifact in this repository by adding the artifact-dependency itself:
 <pre><code>&lt;dependency&gt;
    &lt;groupId&gt;jsprit&lt;/groupId&gt;
    &lt;artifactId&gt;${module-name}&lt;/artifactId&gt;
