@@ -19,7 +19,7 @@ Additionally, jsprit can be used along with <a href="http://www.matsim.org" targ
 to solve the above problem-types in real networks <img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/network_small.png" title="Code Example - NetworkBased VRP"></a> (i.e. without preprocessing transport times and costs). A variety of least cost path algorithms such as Dijkstra and A*
 can be used, and a dynamic and interactive visualiser greatly enhances the analysis.
 
-## [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
+## [Get Started](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 
 Setting up jsprit and the like.
 
