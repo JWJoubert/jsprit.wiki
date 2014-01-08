@@ -9,4 +9,4 @@
 
 #### What is meant with 'rich'?
 
-The richness of the algorithm/solver is understood to be the solver's ability to accomodate various real-world problem constraints.
+The richness of the algorithm/solver is understood to be the solver's ability to accomodate an arbitrary number of real-world problem constraints.
