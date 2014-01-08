@@ -1,4 +1,4 @@
-The following tutorials introduce you to the various features of jsprit.
+#### The following tutorials introduce you to the various features of jsprit.
 
 * [Quickstart](https://github.com/jsprit/jsprit/wiki/Getting-Started)
 * Constraint Definition Tutorial
@@ -6,3 +6,7 @@ The following tutorials introduce you to the various features of jsprit.
 * Rich VRP Tutorial - Bicycle messenger
 * Rich VRP Tutorial - Skilled craftsman
 * Rich VRP Tutorial - Carrier
+
+#### What is meant with 'rich'?
+
+The richness of the algorithm/solver is understood to be the ability to accomodate various real-world problem constraints.
