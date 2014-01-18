@@ -49,7 +49,7 @@ Lets assume the following 3 vehicle types at a single location
 To implement the above problem types you need to code:
 <p><b>FSMD</b>
 <pre><code>/*
- * get a vehicle type-builder and build the types and vehicles from table above 
+ * build the types and vehicles from table above 
  * here it is assumed the variable costs are dependent on distance (rather than time or any other measure)
  */
 VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("1",120).setCostPerDistance(1.0).build();
@@ -61,15 +61,12 @@ VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCo
 VehicleTypeImpl vehicleType3 = VehicleTypeImpl.Builder.newInstance("1",300).setCostPerDistance(1.4).build();
 VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
 
+//Use VehicleRoutingProblem.Builder to specify the problem
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+vrpBuilder.addVehicle(vehicle1).addVehicle(vehicle2).addVehicle(vehicle3);
 
-
-/*
- * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
- */
-VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
-vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
-vehicleBuilder.setType(vehicleType); 
-Vehicle vehicle = vehicleBuilder.build();
+//set fleetSize to FleetSize.INFINITE (which you actually do not need to set since it is the default option)
+vrpBuilder.setFleetSize(FleetSize.INFINITE);
 </code></pre>
 
 
