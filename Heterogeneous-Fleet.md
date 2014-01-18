@@ -119,9 +119,12 @@ vrpBuilder.setFleetSize(FleetSize.FINITE);
 
 /*
  * add penalty vehicles
- * 
+ * para1 is a penalty-factor - variable costs are penalty-factor higher than in the original vehicle
+ * para2 is a penalty-fixed costs - if fixed costs are 0.0 in the original vehicle, multiplying it with
+ * penalty factor does not make much sense (at least has no effect), thus penalty fixed costs are an absolute penalty value
  */
 vrpBuilder.addPenaltyVehicles(5.0, 5000);
+
 //add jobs as you know it from SimpleExample and build the routing problem
 ...
 VehicleRoutingProblem vrp = vrpBuilder.build();
