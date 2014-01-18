@@ -145,6 +145,7 @@ It is basically an allocation approach that distinguishes between different inse
 
 The 'weight' attribute specifies a fixed costs scaling parameter and determines the importance of fixed costs compared to variable costs. If weight is 0.0, fixed costs do not matter (are not considered). You need to find out an appropriate parameter for your problem. 'weight=1.0' is a good point to start from.
 
+Play around with this option and also omit 'considerFixedCosts' to get a notion of its impact.
 
 
 
