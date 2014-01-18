@@ -105,7 +105,8 @@ VehicleImpl vehicle1_1 = VehicleImpl.Builder.newInstance("vehicle1_1").setLocati
 VehicleImpl vehicle1_2 = VehicleImpl.Builder.newInstance("vehicle1_2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
 
 VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("1",160).setCostPerDistance(1.2).build();
-VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2_1 = VehicleImpl.Builder.newInstance("vehicle2_1").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2_2 = VehicleImpl.Builder.newInstance("vehicle2_2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
 
 VehicleTypeImpl vehicleType3 = VehicleTypeImpl.Builder.newInstance("1",300).setCostPerDistance(1.4).build();
 VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
@@ -119,7 +120,7 @@ vrpBuilder.setFleetSize(FleetSize.FINITE);
 
 /*
  * add penalty vehicles
- * para1 is a penalty-factor - variable costs are penalty-factor times than in the original vehicle
+ * para1 is a penalty-factor - variable costs are penalty-factor times higher than in the original vehicle
  * para2 is a penalty-fixed costs - if fixed costs are 0.0 in the original vehicle, multiplying it with
  * penalty factor does not make much sense (at least has no effect), thus penalty fixed costs are an absolute penalty value
  */
