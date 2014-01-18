@@ -46,6 +46,12 @@ Lets assume the following 3 vehicle types at a single location
 </tr>
 </table> 
 
+To implement the above problem types you need to code:
+<b>FSMD</b>
+<code>
+
+</code>
+
 
 
 
