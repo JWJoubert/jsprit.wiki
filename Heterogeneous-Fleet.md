@@ -15,6 +15,7 @@ Assuming you know the basics of jsprit, implementing these types is fairly strai
 
 Lets assume the following 3 vehicle types at a single location
 vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
+
 <table border="1">
 <tr>
 <th>vehicleId</th>
@@ -41,6 +42,7 @@ vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
 <td></td>
 </tr>
 </table> 
+
 vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
 * 1 120 1000 1.0 2
 * 2 160 1500 1.1 1
