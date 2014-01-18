@@ -67,6 +67,10 @@ vrpBuilder.addVehicle(vehicle1).addVehicle(vehicle2).addVehicle(vehicle3);
 
 //set fleetSize to FleetSize.INFINITE (which you actually do not need to set since it is the default option)
 vrpBuilder.setFleetSize(FleetSize.INFINITE);
+
+//add jobs as you know it from SimpleExample and proceed with specifying the algorithm
+...
+VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
 
