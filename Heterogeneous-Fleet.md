@@ -29,7 +29,7 @@ vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
 <td>120</td>
 <td>1000</td>
 <td>1.0</td>
-<td>2.0</td>
+<td>2</td>
 </tr>
 <tr>
 <td>2</td>
