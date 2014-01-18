@@ -3,6 +3,8 @@ This example covers
 - building heterogeneous fleet with its vehicles and vehicle-types,
 - defining the algorithm
 
+#### Specifying the problem
+
 <a href="http://link.springer.com/article/10.1007%2Fs10732-011-9186-y" target="_blank">Penna et al. (2013)</a> distinguish 5 types of VRP dealing with heterogeneous fleet.
 
 <b>FSMD</b> - Fleet Size and Mix with Dependent costs
@@ -132,6 +134,9 @@ VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
 Accordingly, you implement the HVRPFD problem by additionally setting fixed costs as illustrated above (see FSMF).
+
+#### Specifying the algorithm
+
 
 
 
