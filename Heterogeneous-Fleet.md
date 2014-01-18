@@ -21,32 +21,33 @@ vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
 <th>vehicleId</th>
 <th>capacity</th>
 <th>fixed costs</th>
+<th>variable costs</th>
 <th>#vehicles</th>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>1</td>
+<td>120</td>
+<td>1000</td>
+<td>1.0</td>
+<td>2.0</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>2</td>
+<td>160</td>
+<td>1500</td>
+<td>1.1</td>
+<td>2</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>3</td>
+<td>300</td>
+<td>3500</td>
+<td>1.4</td>
+<td>1</td>
 </tr>
 </table> 
 
-vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
-* 1 120 1000 1.0 2
-* 2 160 1500 1.1 1
-* 3 300 3500 1.4 1
+
 
 
 
