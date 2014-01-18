@@ -72,6 +72,14 @@ vrpBuilder.setFleetSize(FleetSize.INFINITE);
 ...
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
+<p><b>FSMF</b>
+The only difference to the FSMD is that you specify fixed costs rather than distance-dependent costs such as
+<pre><code>/*
+ * Still you probably want to somehow consider variable distance costs, thus distance-costs are equally set to 1.0 (which is the default value - thus you do not need to set explicitly).
+ */
+VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("1",120).setFixedCosts(1000).build();
+VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+</code></pre>
 
 
 
