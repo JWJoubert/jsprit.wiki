@@ -14,7 +14,6 @@ This example covers
 Assuming you know the basics of jsprit, implementing these types is fairly straighforward. Basically, you specify these types with the VehicleRoutingProblem.Builder and the specification of different VehicleType(s).
 
 Lets assume the following 3 vehicle types at a single location
-vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
 
 <table>
 <tr>
