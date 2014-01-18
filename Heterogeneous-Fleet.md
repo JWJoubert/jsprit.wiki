@@ -83,6 +83,16 @@ VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("1",120).setF
 VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
 </code></pre>
 
+<p><b>FSMFD</b>
+
+Both fixed and variable costs are specified here such as
+<pre><code>/*
+ * Still you probably want to somehow consider variable distance costs, thus distance-costs are equally set
+ * to 1.0 (which is the default value - thus you do not need to set explicitly).
+ */
+VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("1",160).setFixedCosts(1500).setCostPerDistance(1.2).build();
+VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+</code></pre>
 
 
 
