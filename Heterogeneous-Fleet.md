@@ -17,7 +17,7 @@ Generally, Fleet Size and Mix (FSM) is applied on tactical level to design a veh
  
 Assuming you know the basics of jsprit, implementing these types is fairly straightforward. Basically, you specify these types with the VehicleRoutingProblem.Builder and a specification of different VehicleType(s).
 
-Lets assume the following 3 vehicle types at a single location
+Lets assume the following 3 vehicle types:
 
 <table>
 <tr>
@@ -50,7 +50,7 @@ Lets assume the following 3 vehicle types at a single location
 </tr>
 </table> 
 
-To implement the above problem types you need to code:
+To implement the above problem types you need to code (assuming one depot a location with coordinate (40,40):
 <p><b>FSMD</b>
 <pre><code>/*
  * build the types and vehicles from table above 
