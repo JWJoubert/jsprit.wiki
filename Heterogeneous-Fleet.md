@@ -13,7 +13,7 @@ This example covers
 
 Generally, Fleet Size and Mix (FSM) is applied on tactical level to design a vehicle fleet, whereas HVRP is applied on operational level to employ existing vehicles/fleet as efficient as possible.
  
-Assuming you know the basics of jsprit, implementing these types is fairly straighforward. Basically, you specify these types with the VehicleRoutingProblem.Builder and the specification of different VehicleType(s).
+Assuming you know the basics of jsprit, implementing these types is fairly straightforward. Basically, you specify these types with the VehicleRoutingProblem.Builder and the specification of different VehicleType(s).
 
 Lets assume the following 3 vehicle types at a single location
 
