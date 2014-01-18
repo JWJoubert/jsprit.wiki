@@ -16,7 +16,7 @@ Assuming you know the basics of jsprit, implementing these types is fairly strai
 Lets assume the following 3 vehicle types at a single location
 vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
 
-<table border="1">
+<table>
 <tr>
 <th>vehicleId</th>
 <th>capacity</th>
