@@ -94,7 +94,7 @@ VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCo
 
 <p><b>HVRPD</b>
 
-As already mentioned, the HVRP distinguishes itself from FSM such that vehicle fleet is given. Thus you need to implement each and every vehicle and set the fleetSize to FleetSize.FINITE.
+As already mentioned, the HVRP distinguishes itself from FSM such that the vehicle fleet is given. Thus you need to implement each and every vehicle and set the fleet-size to FINITE. Additionally, you need to allow the algorithm to temporarilly generate infeasable solution (i.e. with vehicles you actually do not have in your fleet). By setting reasonable penalties, you should end up with a feasible solution (assuming a feasible solution is possible).
 
 <pre><code>/*
  * build the types and vehicles from table above 
@@ -117,6 +117,11 @@ vrpBuilder.addVehicle(vehicle1).addVehicle(vehicle2).addVehicle(vehicle3);
 //set fleetSize to FleetSize.FINITE 
 vrpBuilder.setFleetSize(FleetSize.FINITE);
 
+/*
+ * add penalty vehicles
+ * 
+ */
+vrpBuilder.addPenaltyVehicles(5.0, 5000);
 //add jobs as you know it from SimpleExample and build the routing problem
 ...
 VehicleRoutingProblem vrp = vrpBuilder.build();
