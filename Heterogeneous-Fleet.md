@@ -94,7 +94,7 @@ VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCo
 
 <p><b>HVRPD</b>
 
-As already mentioned, the HVRP distinguishes itself from FSM such that the vehicle fleet is given. Thus you need to implement each and every vehicle and set the fleet-size to FINITE. Additionally, you need to allow the algorithm to temporarilly generate infeasable solution (i.e. with vehicles you actually do not have in your fleet). By setting reasonable penalties, you should end up with a feasible solution (assuming a feasible solution is possible).
+As already mentioned, the HVRP distinguishes itself from FSM such that the vehicle fleet is given. Thus you need to implement each and every vehicle and set the fleet-size to FINITE. Additionally, you need to allow the algorithm to temporarilly generate infeasable solution (i.e. with vehicles you actually do not have in your fleet). By setting reasonable penalties, you should end up with a feasible solution (assuming there is one).
 
 <pre><code>/*
  * build the types and vehicles from table above 
