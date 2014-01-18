@@ -11,6 +11,44 @@ This example covers
 <p><b>HVRPD</b> - Heterogeneous Vehicle Routing Problem with Dependent costs and finite (limited) fleet
 <p><b>HVRPFD</b> - Heterogeneous Vehicle Routing Problem with Fixed and Dependent costs and finite (limited) fleet
 
+Assuming you know the basics of jsprit, implementing these types is fairly straighforward. Basically, you specify these types with the VehicleRoutingProblem.Builder and the specification of different VehicleType(s).
+
+Lets assume the following 3 vehicle types at a single location
+vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
+<table border="1">
+<tr>
+<th>vehicleId</th>
+<th>capacity</th>
+<th>fixed costs</th>
+<th>#vehicles</th>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table> 
+vehicles (id,cap,fixed costs, perDistance, #vehicles) at location (40,40)
+* 1 120 1000 1.0 2
+* 2 160 1500 1.1 1
+* 3 300 3500 1.4 1
+
+
+
+
 
  
 
