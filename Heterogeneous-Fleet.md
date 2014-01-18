@@ -92,7 +92,35 @@ Both fixed and variable costs are specified here such as
 VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
 </code></pre>
 
+<p><b>HVRPD</b>
 
+As already mentioned, the HVRP distinguishes itself from FSM such that vehicle fleet is given. Thus you need to implement each and every vehicle and set the fleetSize to FleetSize.FINITE.
+
+<pre><code>/*
+ * build the types and vehicles from table above 
+ * here it is assumed the variable costs are dependent on distance (rather than time or any other measure)
+ */
+VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("1",120).setCostPerDistance(1.0).build();
+VehicleImpl vehicle1_1 = VehicleImpl.Builder.newInstance("vehicle1_1").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+VehicleImpl vehicle1_2 = VehicleImpl.Builder.newInstance("vehicle1_2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+
+VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("1",160).setCostPerDistance(1.2).build();
+VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+
+VehicleTypeImpl vehicleType3 = VehicleTypeImpl.Builder.newInstance("1",300).setCostPerDistance(1.4).build();
+VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
+
+//Use VehicleRoutingProblem.Builder to specify the problem
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+vrpBuilder.addVehicle(vehicle1).addVehicle(vehicle2).addVehicle(vehicle3);
+
+//set fleetSize to FleetSize.FINITE 
+vrpBuilder.setFleetSize(FleetSize.FINITE);
+
+//add jobs as you know it from SimpleExample and build the routing problem
+...
+VehicleRoutingProblem vrp = vrpBuilder.build();
+</code></pre>
 
 
 
