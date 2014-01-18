@@ -47,10 +47,22 @@ Lets assume the following 3 vehicle types at a single location
 </table> 
 
 To implement the above problem types you need to code:
-<b>FSMD</b>
-<code>
+<p><b>FSMD</b>
+<pre><code>/*
+ * get a vehicle type-builder and build the types and vehicles from table above 
+ * here it is assumed the variable costs are dependent on distance (rather than time or any other measure)
+ */
+VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("1",120).setCostPerDistance(1.0).build();
+VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
 
-</code>
+/*
+ * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
+ */
+VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
+vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
+vehicleBuilder.setType(vehicleType); 
+Vehicle vehicle = vehicleBuilder.build();
+</code></pre>
 
 
 
