@@ -137,6 +137,8 @@ Accordingly, you implement the HVRPFD problem by additionally setting fixed cost
 
 #### Specifying the algorithm
 
+Have a look at the following xml-file: <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/input/algorithmConfig_considerFixedCosts.xml" target="blank_">algorith-config.xml</a>
+
 
 
 
