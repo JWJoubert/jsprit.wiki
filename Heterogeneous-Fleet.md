@@ -130,6 +130,8 @@ vrpBuilder.addPenaltyVehicles(5.0, 5000);
 VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
+Accordingly, you implement the HVRPFD problem by setting fixed costs as illustrated above (see FSMF).
+
 
 
 
