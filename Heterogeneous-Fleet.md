@@ -147,7 +147,10 @@ The 'weight' attribute specifies a fixed costs scaling parameter and determines 
 
 Play around with this option and also omit 'considerFixedCosts' to get a notion of its impact.
 
-Just download the above xml-file by right-clicking raw and 'save as target' and load it as it is described in the tutorials.
+Loading and using the above algorithm is as simple as taking the following two steps: 
+
+1. Download config-file (open config-file in Browser (just click on link), right click 'Raw' and save target as) and
+2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/downloadedConfigFile.xml")</code>
 
 
 
