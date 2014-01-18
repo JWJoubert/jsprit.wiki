@@ -115,7 +115,7 @@ VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setLocationCo
 
 //Use VehicleRoutingProblem.Builder to specify the problem
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
-vrpBuilder.addVehicle(vehicle1).addVehicle(vehicle2).addVehicle(vehicle3);
+vrpBuilder.addVehicle(vehicle1_1).addVehicle(vehicle1_2).addVehicle(vehicle2_1).addVehicle(vehicle2_2).addVehicle(vehicle3);
 
 //set fleetSize to FleetSize.FINITE 
 vrpBuilder.setFleetSize(FleetSize.FINITE);
@@ -143,5 +143,4 @@ Accordingly, you implement the HVRPFD problem by additionally setting fixed cost
 
 
  
-
 
