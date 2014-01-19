@@ -3,8 +3,8 @@
 - [commons-math](http://commons.apache.org/proper/commons-math/) (v2.2)
 - [commons-configurations](http://commons.apache.org/proper/commons-configuration/) (v1.9)
 - [xerces](xerces.apache.org/) (v2.4.0)
-- junit (v4.10)[scope: test]
-- mockito (v1.9.5)[scope: test]
+- [junit](http://junit.org/) (v4.10)[scope: test]
+- [mockito](http://code.google.com/p/mockito/) (v1.9.5)[scope: test]
 
 ### Installation
 <pre><code>&lt;dependency&gt;
