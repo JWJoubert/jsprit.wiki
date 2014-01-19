@@ -1,4 +1,6 @@
 ### Dependencies
+jsprit-core depends on the following artifacts and their dependencies.
+
 - [log4j](http://logging.apache.org/log4j/2.x/) (v1.2.15)
 - [commons-math](http://commons.apache.org/proper/commons-math/) (v2.2)
 - [commons-configurations](http://commons.apache.org/proper/commons-configuration/) (v1.9)
