@@ -1,5 +1,5 @@
 ### Dependencies
-- log4j (v1.2.15)
+- [log4j](http://logging.apache.org/log4j/2.x/) (v1.2.15)
 - commons-math (v2.2)
 - commons-configurations (v1.9)
 - xerces (v2.4.0)
