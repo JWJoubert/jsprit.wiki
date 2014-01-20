@@ -9,7 +9,15 @@ Instances are collected from http://mistic.heig-vd.ch/taillard/problemes.dir/vrp
 
 Best known solutions are from [Penna et al. (2013)](http://link.springer.com/article/10.1007%2Fs10732-011-9186-y).
 
-<b>Note</b> that for this benchmark no parameters have been tuned (i.e. weight of fixed costs). By tuning it, you might find better results).
+<b>Note</b> that for this benchmark no parameters had been tuned (i.e. weight of fixed costs). By tuning it, you might find better results).
+
+Benchmarks are made according to the following problem types:
+
+<b>FSMD</b> - Fleet Size and Mix with Dependent costs
+<p><b>FSMF</b> - Fleet Size and Mix with Fixed costs
+<p><b>FSMFD</b> - Fleet Size and Mix with Fixed and Dependent costs
+<p><b>HVRPD</b> - Heterogeneous Vehicle Routing Problem with Dependent costs and finite (limited) fleet
+<p><b>HVRPFD</b> - Heterogeneous Vehicle Routing Problem with Fixed and Dependent costs and finite (limited) fleet
 
 <table>
 <tr>
