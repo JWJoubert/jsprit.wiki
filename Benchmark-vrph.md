@@ -38,6 +38,7 @@ Best known solutions are from [Penna et al. (2013)](http://link.springer.com/art
 
 </table>
 
+
 Loading and using one of the above algorithms is as simple as taking the following two steps: 
 
 1. Download config-file (open config-file in Browser (just click on config-icon), right click 'Raw' and save target as) and
