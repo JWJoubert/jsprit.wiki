@@ -56,12 +56,12 @@ Best known solutions are from [Penna et al. (2013)](http://link.springer.com/art
 <td>extensive search</td>
 <td>FSMD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">4.81</td>
-<td align="right">4444.85</td>
-<td align="right">11.88</td>
-<td align="right">5.71</td>
+<td align="right">44.97</td>
+<td align="right">1264.15</td>
+<td align="right">6.33</td>
+<td align="right">4.25</td>
 <td align="right">n.a.</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMF,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMD,13-20%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
 </table>
