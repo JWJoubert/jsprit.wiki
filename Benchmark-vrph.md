@@ -114,7 +114,7 @@ Benchmarks are conducted according to the following problem types:
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
-<td>VRPHD 13-20</td>
+<td>HVRPD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
 <td align="right">5.7</td>
 <td align="right">4729.59</td>
