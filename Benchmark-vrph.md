@@ -34,7 +34,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/FSM_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
 <td>FSMF 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -47,7 +47,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/FSM_algorithmConfig_greedySearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>FSMF 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -60,7 +60,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/FSM_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
 <td>FSMD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -73,7 +73,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/FSM_algorithmConfig_greedySearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>FSMD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -86,7 +86,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/FSM_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
 <td>FSMFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -99,7 +99,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/FSM_algorithmConfig_greedySearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>FSMFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -112,7 +112,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/VRPH_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
 <td>HVRPD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -125,7 +125,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/VRPH_algorithmConfig_greedySearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>HVRPD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -138,7 +138,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/VRPH_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
 <td>HVRPFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
@@ -151,7 +151,7 @@ Benchmarks are conducted according to the following problem types:
 </tr>
 
 <tr>
-<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/VRPH_algorithmConfig_greedySearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>greedy search</td>
 <td>HVRPFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
