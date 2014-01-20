@@ -90,12 +90,12 @@ Benchmarks are conducted according to the following problem types:
 <td>extensive search</td>
 <td>FSMFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">5.24</td>
-<td align="right">1281.69</td>
-<td align="right">6.18</td>
-<td align="right">5.69</td>
+<td align="right">41.39</td>
+<td align="right">4686.66</td>
+<td align="right">15.83</td>
+<td align="right">4.55</td>
 <td align="right">n.a.</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMD,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMFD,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
 </table>
