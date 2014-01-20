@@ -157,7 +157,7 @@ Loading and using the above algorithm is as simple as taking the following two s
 
 Have a look at [this example](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/HVRPBenchmarkExample.java). It shows you how to benchmark the algorith on classical VRP instances with heterogeneous fleet.
 
-For two algorithm-configuration (an extensive search and a greedy one) you can find benchmarking results for the above problem types [here]().
+For two algorithm-configuration (an extensive search and a greedy one) you can find benchmarking results for the above problem types [here](https://github.com/jsprit/jsprit/wiki/Benchmark-VRPH).
 
  
 
