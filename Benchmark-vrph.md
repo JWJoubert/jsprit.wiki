@@ -129,10 +129,10 @@ Benchmarks are conducted according to the following problem types:
 <td>greedy search</td>
 <td>HVRPD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">6.68</td>
-<td align="right">1355.08</td>
-<td align="right">10.75</td>
-<td align="right">10.36</td>
+<td align="right">11.23</td>
+<td align="right">1346.78</td>
+<td align="right">10.63</td>
+<td align="right">9.69</td>
 <td align="right">n.a.</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=VRPHD,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
