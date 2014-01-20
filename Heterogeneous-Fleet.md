@@ -2,6 +2,7 @@ This example covers
 - illustrating different problem types,
 - specifying heterogeneous fleet with its vehicles and vehicle-types,
 - specifying the algorithm
+- benchmarking the algorithm
 
 #### Specifying the problem
 
@@ -152,7 +153,11 @@ Loading and using the above algorithm is as simple as taking the following two s
 1. Download config-file (open config-file in Browser (just click on link), right click 'Raw' and save target as) and
 2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/downloadedConfigFile.xml")</code>
 
+#### Benchmarking the algorithm
 
+Have a look at [this example](). It shows you how to benchmark the algorith on classical VRP instances with heterogeneous fleet.
+
+For two algorithm-configuration (an extensive search and a greedy one) you can find benchmarking results for the above problem types [here]().
 
  
 
