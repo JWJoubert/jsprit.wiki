@@ -9,6 +9,8 @@ Instances are collected from http://mistic.heig-vd.ch/taillard/problemes.dir/vrp
 
 Best known solutions are from [Penna et al. (2013)](http://link.springer.com/article/10.1007%2Fs10732-011-9186-y).
 
+<b>Note</b> that for this benchmark no parameters have been tuned (i.e. weight of fixed costs). By tuning it, you might find better results).
+
 <table>
 <tr>
 <th>config file</th>
