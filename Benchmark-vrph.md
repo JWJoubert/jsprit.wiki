@@ -116,10 +116,10 @@ Benchmarks are conducted according to the following problem types:
 <td>extensive search</td>
 <td>HVRPD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">5.7</td>
-<td align="right">4729.59</td>
-<td align="right">15.8</td>
-<td align="right">5.5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">n.a.</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=VRPHD,13-20%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
@@ -129,10 +129,10 @@ Benchmarks are conducted according to the following problem types:
 <td>greedy search</td>
 <td>HVRPD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">5.7</td>
-<td align="right">4729.59</td>
-<td align="right">15.8</td>
-<td align="right">5.5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">n.a.</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=VRPHD,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
@@ -142,10 +142,10 @@ Benchmarks are conducted according to the following problem types:
 <td>extensive search</td>
 <td>HVRPFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">5.7</td>
-<td align="right">4729.59</td>
-<td align="right">15.8</td>
-<td align="right">5.5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">n.a.</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=HVRPFD,13-20%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
@@ -155,10 +155,10 @@ Benchmarks are conducted according to the following problem types:
 <td>greedy search</td>
 <td>HVRPFD 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">5.7</td>
-<td align="right">4729.59</td>
-<td align="right">15.8</td>
-<td align="right">5.5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">n.a.</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=HVRPFD,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
