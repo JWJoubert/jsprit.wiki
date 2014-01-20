@@ -26,13 +26,13 @@ Best known solutions are from [Penna et al. (2013)](http://link.springer.com/art
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
-<td>C1</td>
+<td>13-20</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">6.58</td>
-<td align="right">839.87</td>
-<td align="right">10.0</td>
-<td align="right">1.39</td>
-<td align="right">0.0</td>
+<td align="right">29.64</td>
+<td align="right">4371.89</td>
+<td align="right">12.33</td>
+<td align="right">3.98</td>
+<td align="right">-</td>
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,C1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
