@@ -11,7 +11,7 @@ Best known solutions are from [Penna et al. (2013)](http://link.springer.com/art
 
 <b>Note</b> that for this benchmark no parameters had been tuned (i.e. weight of fixed costs). By tuning it, you might find better results).
 
-Benchmarks are made according to the following problem types:
+Benchmarks are conducted according to the following problem types:
 
 <b>FSMD</b> - Fleet Size and Mix with Dependent costs
 <p><b>FSMF</b> - Fleet Size and Mix with Fixed costs
