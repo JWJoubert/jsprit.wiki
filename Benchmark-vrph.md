@@ -1,4 +1,4 @@
-This benchmark is based on the instances defined by:
+These benchmarks are based on the instances defined by:
 
 <em>Golden BL, Assad AA, Levy L, Gheysens FG (1984) The feet size and mix vehicle routing problem. Comput & Oper Res 11:49–66</em> and
 
