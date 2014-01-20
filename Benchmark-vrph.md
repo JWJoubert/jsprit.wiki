@@ -95,7 +95,7 @@ Benchmarks are conducted according to the following problem types:
 <td align="right">15.83</td>
 <td align="right">4.55</td>
 <td align="right">n.a.</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMFD,13-20%5D%5Balgo=greedy%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMFD,13-20%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
 </table>
