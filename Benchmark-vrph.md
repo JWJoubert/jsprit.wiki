@@ -59,9 +59,6 @@ Loading and using one of the above algorithms is as simple as taking the followi
 
 If you do not know yet how to set up a problem and run an algorithm, please visit <a href="https://github.com/jsprit/jsprit/wiki/Simple-Example">Simple Example</a>.
 
-Did you find a better configuration? Report it and you will find yourself in the tables above.
-
-
 
 
 
