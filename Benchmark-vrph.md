@@ -36,6 +36,19 @@ Best known solutions are from [Penna et al. (2013)](http://link.springer.com/art
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMF,13-20%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 
+<tr>
+<td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_greedy.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
+<td>greedy search</td>
+<td>FSMF 13-20</td>
+<td>3.2 GHz Intel Core i3</td>
+<td align="right">29.64</td>
+<td align="right">4371.89</td>
+<td align="right">12.33</td>
+<td align="right">3.98</td>
+<td align="right">-</td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrph%5D%5Binst=FSMF,13-20%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+
 </table>
 
 
