@@ -24,10 +24,10 @@
 <tr>
 <td>cn_13mix.txt</td>
 <td>1</td>
-<td>4.89</td>
-<td>1731.92</td>
-<td>1731.92</td>
-<td>1731.92</td>
+<td>12.2</td>
+<td>1690.4</td>
+<td>1690.4</td>
+<td>1690.4</td>
 <td>0.0</td>
 <td>17.0</td>
 <td>17.0</td>
@@ -39,10 +39,10 @@
 <tr>
 <td>cn_14mix.txt</td>
 <td>1</td>
-<td>4.41</td>
-<td>651.96</td>
-<td>651.96</td>
-<td>651.96</td>
+<td>8.28</td>
+<td>638.36</td>
+<td>638.36</td>
+<td>638.36</td>
 <td>0.0</td>
 <td>7.0</td>
 <td>7.0</td>
@@ -54,10 +54,10 @@
 <tr>
 <td>cn_15mix.txt</td>
 <td>1</td>
-<td>6.82</td>
-<td>1075.02</td>
-<td>1075.02</td>
-<td>1075.02</td>
+<td>7.49</td>
+<td>1067.8</td>
+<td>1067.8</td>
+<td>1067.8</td>
 <td>0.0</td>
 <td>9.0</td>
 <td>9.0</td>
@@ -69,10 +69,10 @@
 <tr>
 <td>cn_16mix.txt</td>
 <td>1</td>
-<td>4.95</td>
-<td>1212.61</td>
-<td>1212.61</td>
-<td>1212.61</td>
+<td>5.6</td>
+<td>1191.32</td>
+<td>1191.32</td>
+<td>1191.32</td>
 <td>0.0</td>
 <td>9.0</td>
 <td>9.0</td>
@@ -84,10 +84,10 @@
 <tr>
 <td>cn_17mix.txt</td>
 <td>1</td>
-<td>11.66</td>
-<td>1194.36</td>
-<td>1194.36</td>
-<td>1194.36</td>
+<td>15.85</td>
+<td>1189.97</td>
+<td>1189.97</td>
+<td>1189.97</td>
 <td>0.0</td>
 <td>11.0</td>
 <td>11.0</td>
@@ -99,10 +99,10 @@
 <tr>
 <td>cn_18mix.txt</td>
 <td>1</td>
-<td>5.82</td>
-<td>1966.25</td>
-<td>1966.25</td>
-<td>1966.25</td>
+<td>17.02</td>
+<td>2044.43</td>
+<td>2044.43</td>
+<td>2044.43</td>
 <td>0.0</td>
 <td>13.0</td>
 <td>13.0</td>
@@ -114,14 +114,14 @@
 <tr>
 <td>cn_19mix.txt</td>
 <td>1</td>
-<td>9.39</td>
-<td>1216.85</td>
-<td>1216.85</td>
-<td>1216.85</td>
+<td>11.34</td>
+<td>1204.71</td>
+<td>1204.71</td>
+<td>1204.71</td>
 <td>0.0</td>
-<td>7.0</td>
-<td>7.0</td>
-<td>7.0</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>6.0</td>
 <td>0.0</td>
 <td>1117.51
 </td><td>null
@@ -129,10 +129,10 @@
 <tr>
 <td>cn_20mix.txt</td>
 <td>1</td>
-<td>5.53</td>
-<td>1791.65</td>
-<td>1791.65</td>
-<td>1791.65</td>
+<td>12.04</td>
+<td>1747.27</td>
+<td>1747.27</td>
+<td>1747.27</td>
 <td>0.0</td>
 <td>13.0</td>
 <td>13.0</td>
@@ -144,20 +144,20 @@
 <tr>
 <td>&Oslash;</td>
 <td>1</td>
-<td>6.68</td>
-<td>1355.08</td>
-<td>1355.08</td>
-<td>1355.08</td>
+<td>11.23</td>
+<td>1346.78</td>
+<td>1346.78</td>
+<td>1346.78</td>
 <td>0.0</td>
-<td>10.75</td>
-<td>10.75</td>
-<td>10.75</td>
+<td>10.63</td>
+<td>10.63</td>
+<td>10.63</td>
 <td>0.0</td>
 <td>1227.85</td>
 <td>null</td>
 </tr>
 </table>
-avg. percentage deviation to best-known result: 10.36
+avg. percentage deviation to best-known result: 9.69
 
 avg. absolute deviation to best-known vehicles: null
 <table>
@@ -166,10 +166,10 @@ avg. absolute deviation to best-known vehicles: null
 <td></td>
 <td></td>
 <td></td>
-<td align="right">6.68</td>
-<td align="right">1355.08</td>
-<td align="right">10.75</td>
-<td align="right">10.36</td>
+<td align="right">11.23</td>
+<td align="right">1346.78</td>
+<td align="right">10.63</td>
+<td align="right">9.69</td>
 <td>n.a.</td>
 </tr>
 </table>
