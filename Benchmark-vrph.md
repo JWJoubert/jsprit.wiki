@@ -26,7 +26,7 @@ Best known solutions are from [Penna et al. (2013)](http://link.springer.com/art
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/fsm_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
-<td>13-20</td>
+<td>FSMF 13-20</td>
 <td>3.2 GHz Intel Core i3</td>
 <td align="right">29.64</td>
 <td align="right">4371.89</td>
