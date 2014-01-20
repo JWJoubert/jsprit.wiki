@@ -7,5 +7,5 @@ Ope ́rationnelle 33:1–14</em>
 
 Instances are collected from http://mistic.heig-vd.ch/taillard/problemes.dir/vrp.dir/vrp.html.
 
-Best known solutions are from [Penna et al. (2013)](http://link.springer.com/article/10.1007%2Fs10732-011-9186-y)
+Best known solutions are from [Penna et al. (2013)](http://link.springer.com/article/10.1007%2Fs10732-011-9186-y).
 
