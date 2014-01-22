@@ -8,6 +8,7 @@ It is hosted in this repository:
 
 [https://github.com/jsprit/mvn-rep](https://github.com/jsprit/mvn-rep.git)
 
+####Maven way
 To use one of these modules, add the following lines to your pom. At first, tell Maven where to find the module-artifacts, i.e. add the jsprit-repository. If you want to use snapshots, add
 
 <pre><code>&lt;repository&gt;
