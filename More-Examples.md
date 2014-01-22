@@ -46,8 +46,8 @@ The bullet points show you what the respective example covers.
 - defining and creating pickup and deliveries
 - defining backhaul constraint
 
-#### [VRP with backhauls (with mixed pickup and deliveries)](https://github.com/jsprit/jsprit/wiki/VRP-with-pickups-and-deliveries)
-- defining and creating pickups and deliveries
+#### [VRP with backhauls (with mixed pickup and deliveries)](https://github.com/jsprit/jsprit/wiki/VRP-with-depot-bounded-pickups-and-deliveries)
+- defining and creating depot-bounded pickups and deliveries
 
 #### [VRP with heterogeneous fleet](https://github.com/jsprit/jsprit/wiki/Heterogeneous-Fleet)
 - illustrating different problem types,
