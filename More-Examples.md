@@ -50,3 +50,7 @@ The bullet points show you what the respective example covers.
 - defining and creating pickups and deliveries
 
 #### [VRP with heterogeneous fleet](https://github.com/jsprit/jsprit/wiki/Heterogeneous-Fleet)
+- illustrating different problem types,
+- specifying heterogeneous fleet with its vehicles and vehicle-types,
+- specifying the algorithm
+- benchmarking the algorithm
