@@ -49,7 +49,7 @@ The bullet points show you what the respective example covers.
 #### [VRP with backhauls (with mixed pickup and deliveries)](https://github.com/jsprit/jsprit/wiki/VRP-with-depot-bounded-pickups-and-deliveries)
 - defining and creating depot-bounded pickups and deliveries
 
-#### [VRP with pickup and delivieries](https://github.com/jsprit/jsprit/wiki/VRP-pickups-and-deliveries)
+#### [VRP with pickup and delivieries](https://github.com/jsprit/jsprit/wiki/VRP-with-pickups-and-deliveries)
 - defining and creating pickups and deliveries
 
 #### [VRP with heterogeneous fleet](https://github.com/jsprit/jsprit/wiki/Heterogeneous-Fleet)
