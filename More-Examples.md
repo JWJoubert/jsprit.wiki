@@ -52,5 +52,5 @@ The bullet points show you what the respective example covers.
 #### [VRP with heterogeneous fleet](https://github.com/jsprit/jsprit/wiki/Heterogeneous-Fleet)
 - illustrating different problem types,
 - specifying heterogeneous fleet with its vehicles and vehicle-types,
-- specifying the algorithm
+- specifying the algorithm,
 - benchmarking the algorithm
