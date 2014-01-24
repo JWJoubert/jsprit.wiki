@@ -4,7 +4,6 @@ The meta-heuristic that is applied to solve the various vehicle routing problems
 ![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algo_pseudoCode_v2.png)
 
 <b>Why this approach?</b>
-* it is an all-purpose meta-heuristics,
 * it is best suited for complex problems that have many constraints and a discontinue solution space (Schrimpf et al. [2000, pg. 142]),
 * it is extendable to a number of classical VRP types, 
 * it provides competitive results to these types (see [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)), 
