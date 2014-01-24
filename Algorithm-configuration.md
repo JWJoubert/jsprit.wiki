@@ -34,7 +34,7 @@ The overall meta-heuristics can be extended by an arbitrary number of additional
 
 The algorithm config building blocks can be described with the following figures:
 
-![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algoBuildingBlocks.png)
+![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config1.png)
 
 What is the structure of the overall search strategy?
 
