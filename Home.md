@@ -28,7 +28,7 @@ Setting up jsprit and the like.
 * [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
 * [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
 
-## [The Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/More-Examples)
+## [The Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic-and-Configuration)
 
 Gives a basic description of the applied meta-heuristics and shows how to configure it.
 
