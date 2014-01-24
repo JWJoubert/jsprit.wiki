@@ -1,7 +1,7 @@
 #### The Meta-Heuristic
 The meta-heuristic was developed by <a href="http://www.sciencedirect.com/science/article/pii/S0021999199964136" target="_blank">Schrimpf et al. (2000)</a> who formulated the <em>ruin-and-recreate</em> principle. It is a large neighborhood search that combines elements of simulated annealing and threshold-accepting algorithms (Schrimpf et al. [2000, pg. 142]). Starting with an initial solution, it disintegrates parts of the solution leading to (i) a set of jobs that are not served by a vehicle anymore and to (ii) a partial solution containing all other jobs. Thus, this step is called <em>ruin</em> step. Based on the partial solution (ii) all jobs from (i) are re-integrated again, which is therefore referred to as <em>recreation</em> yielding to a new solution. If the new solution has a certain quality, it is accepted as new best solution, whereupon a new <em>ruin-and-recreate</em> iteration starts. These steps are repeated over and over again until a certain termination criterion is met (e.g. computation time, #iterations, etc.). The basic approach is scetched again in the pseudo-code below.
 
-![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_pseudoCode.png)
+![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algo_pseudoCode.png)
 
 #### Ruin
 
