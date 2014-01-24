@@ -3,6 +3,9 @@ The meta-heuristic was developed by <a href="http://www.sciencedirect.com/scienc
 
 ![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_pseudoCode.png)
 
+#### Ruin
+
+#### Recreation
 The algorithm config description is based on the algorithm behind the SchrimpfFactory. You can find the algo-config.xml [here](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config.
 
 
