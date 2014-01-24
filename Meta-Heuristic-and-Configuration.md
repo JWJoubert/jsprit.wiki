@@ -16,7 +16,7 @@ The meta-heuristic that is applied to solve the various vehicle routing problems
 
 
 #### Ruin
-The strategies implemented here are: random and radial ruin which are adopted from Schrimpf et al. (2000). But the implementation allows you to apply an arbitrary number of ruin strategies.
+The ruin strategies implemented here are: random and radial ruin which are adopted from Schrimpf et al. (2000). But the implementation allows you to apply an arbitrary number of ruin strategies.
 
 ##### Random Ruin
 The random ruin strategy ruins a feasible solution of the vehicle routing problem randomly, i.e. a number of jobs are identified according to a random number generator, and are removed from the solution. 
