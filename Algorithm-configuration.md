@@ -11,7 +11,7 @@ The all-purpose meta-heuristic was developed by <a href="http://www.sciencedirec
 * it can be computed concurrently in an intuitive way, 
 * basic search strategies (or local moves) can be easily varied to small and large moves according to the complexity of the problem,
 * can generate whole new neighborhood structures,
-* the number of search strategies can be kept low, 
+* the number of search strategies can be kept low and thus 
 * it is appealing simple in structure and thus comparably easy to understand (no inter/intra-route two-opt, n-opt, 2-edge-exchange, n-edge-exchange, crossover etc. "just" <em>ruin</em> and <em>recreate</em>) and 
 * there is a clear distinction between these two steps which makes constraint checking simpler.
 
