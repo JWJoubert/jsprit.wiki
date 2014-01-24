@@ -28,6 +28,9 @@ The radial ruin strategy ruins a given solution more systematically. One job is 
 #### Recreation
 The basic idea of the implemented recreation strategy is adopted from Schrimpf et al. (2000) either. It is the simplest recreation strategy. The unassigned jobs are shuffled and subsequently inserted into the existing solution. Let k be the job to be inserted next. For each route r in the existing solution, the best insertion position for \(k\) is determined such that insertion costs are minimal. This strategy is further called <em>BestInsertion</em>.
 
+#### Acceptance
+The acceptance function compares the generated solution with the current best solution. If the new solution has a certain quality in terms of the function defines quality, the new solution becomes the current best solution. Here, the Schrimpf-Acceptance and a Greedy-Acceptance are implemented. However, implementing you own function is fairly straightforward.
+
 #### XML-Configuration
 
 The overall meta-heuristics can be extended by an arbitrary number of additional ruin and recreation strategies, and it can be configured via a xml-configuration file. Here you can find a typical [algo-config.xml](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config. 
