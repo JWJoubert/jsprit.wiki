@@ -23,13 +23,14 @@ can be used, and a dynamic and interactive visualiser greatly enhances the analy
 
 Setting up jsprit and the like.
 
-## [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
+## Examples 
 
-Illustrates the basic concept of jsprit. Learn how to set up a problem, define and run an algorithm and analyse the discovered solution. 
+* [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
+* [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
 
-## [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
+## [The Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/More-Examples)
 
-Shows various features of jsprit.
+Gives a basic description of the applied meta-heuristics and shows how to configure it.
 
 ## [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)
 
