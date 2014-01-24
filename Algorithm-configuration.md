@@ -1,4 +1,10 @@
+#### Meta-Heuristic
+The meta-heuristic has been developed by [Schrimpf et al. (2000)]() who formulated the \emph{ruin-and-recreate} principle.  The \emph{ruin-and-recreate} approach is a large neighborhood search that combines elements of simulated annealing and threshold-accepting algorithms \citep[pg. 142]{Schrimpf00}. Starting with an initial solution, it disintegrates parts of the solution leading to (i) a set of customers who are not served by a vehicle anymore and to (ii) a partial solution containing all other customers. Thus, this step is called \emph{ruin} step. Based on the partial solution (ii) all customers from (i) are reintegrated again, which is therefore referred to as \emph{recreation}. This yields to a new solution. If the new solution has a certain quality, it is accepted as new best solution, whereupon a new \emph{ruin-and-recreate} iteration starts. These steps are repeated over and over again until a final solution is reached.
+
+
+
 The algorithm config description is based on the algorithm behind the SchrimpfFactory. You can find the algo-config.xml [here](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config.
+
 
 The algorithm config building blocks:
 
