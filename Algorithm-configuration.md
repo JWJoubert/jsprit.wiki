@@ -38,11 +38,11 @@ The algorithm config building blocks can be described with the following figures
 
 What is the structure of the overall search strategy?
 
-![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/strategyBuildingBlocks.png)
+![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config2.png)
 
 How does the individual modules look like?
 
-![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/searchStrategy.png)
+![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config3.png)
 
 Now that you know the algorithm config, discover the effects of a config-change - and thus different algorithm - for your own. Try out and change for example
 - the share of services to be removed,
