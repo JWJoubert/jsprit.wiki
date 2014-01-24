@@ -30,7 +30,7 @@ The basic idea of the implemented recreation strategy is adopted from Schrimpf e
 
 #### XML-Configuration
 
-The overall meta-heuristics can be extended by an arbitrary number of additional ruin and recreation stratiegies, and it can be configured via a xml-configuration file. Here you can find a typical [algo-config.xml](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config. 
+The overall meta-heuristics can be extended by an arbitrary number of additional ruin and recreation strategies, and it can be configured via a xml-configuration file. Here you can find a typical [algo-config.xml](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config. 
 
 The algorithm config building blocks can be described with the following figures:
 
