@@ -23,7 +23,7 @@ The strategies implemented here are: random and radial ruin which are adopted fr
 The random ruin strategy ruins a feasible solution of the vehicle routing problem randomly, i.e. a number of jobs are identified according to a random number generator, and are removed from the solution. 
 
 ##### Radial Ruin
-The radial ruin strategy ruins a given solution more systematically. One job is randomly selected as target job. This job and its neighboring jobs are then removed from the solution. The neighborhood is defined as jobs that are closest to the target jobs in terms of whatever distance measure is used, e.g. Euclidean distance.
+The radial ruin strategy ruins a given solution more systematically. One job is randomly selected as target job. This job and its neighboring jobs are then removed from the solution. The neighborhood is defined as jobs that are closest to the target job in terms of whatever distance measure is used, e.g. Euclidean distance.
 
 #### Recreation
 The basic idea of the implemented recreation strategy is adopted from Schrimpf et al. (2000) either. It is the simplest recreation strategy. The unassigned jobs are shuffled and subsequently inserted into the existing solution. Let k be the job to be inserted next. For each route r in the existing solution, the best insertion position for \(k\) is determined such that insertion costs are minimal. This strategy is further called <em>BestInsertion</em>.
