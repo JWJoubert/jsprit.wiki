@@ -30,7 +30,7 @@ Setting up jsprit and the like.
 
 ## [Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic-and-Configuration)
 
-Gives a basic description of the applied meta-heuristics and shows how to configure it.
+Gives a basic description of the applied meta-heuristic and shows how to configure it.
 
 ## [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)
 
