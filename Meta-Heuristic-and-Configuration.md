@@ -11,7 +11,7 @@ The meta-heuristic that is applied to solve the various vehicle routing problems
 * basic search strategies (or local moves) can be easily varied to small and large moves according to the complexity of the problem,
 * it can generate whole new neighborhood structures,
 * the number of search strategies can be kept low and thus 
-* it is appealing simple in structure and thus comparably easy to understand (no one-point move, n-point-move, inter/intra-route two-opt, n-opt, 2-edge-exchange, n-edge-exchange, cross-exchange and their combinations "just" <em>ruin</em> and <em>recreate</em>) and 
+* it is appealing simple in structure and thus comparably easy to understand (no one-point move, n-point-move, inter/intra-route two-opt, n-opt, 2-edge-exchange, n-edge-exchange, cross-exchange and their various combinations "just" <em>ruin</em> and <em>recreate</em>) and 
 * there is a clear distinction between these two steps which - the author thinks - makes constraint checking simpler.
 
 
