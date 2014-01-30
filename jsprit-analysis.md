@@ -1,6 +1,6 @@
 ### Dependencies 
 - jsprit-core [scope: provided]
-- jfreechart (v1.0.14)
+- [jfreechart](http://www.jfree.org/jfreechart/) (v1.0.14)
 - graphstream (v1.2)
 
 ### Installation
