@@ -20,7 +20,7 @@ To use all modules (without jsprit-examples), make sure you added the following 
 
 &lt;repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
   &lt;repository&gt;
-    &lt;id&gt;jsprit-snapshots&lt;/id&gt;
+    &lt;id&gt;jsprit-releases&lt;/id&gt;
     &lt;url&gt;https://github.com/jsprit/mvn-rep/raw/master/releases&lt;/url&gt;
   &lt;/repository&gt;
 &lt;/repositories&gt; &lt;!-- add this, if you don't have any repository definitions yet --&gt;
