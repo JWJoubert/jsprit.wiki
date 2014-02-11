@@ -74,14 +74,8 @@ Collection&lt;VehicleRoutingProblemSolution&gt; solutions = algorithm.searchSolu
 VehicleRoutingProblemSolution bestSolution = Solutions.bestOf(solutions);
 </code></pre>
 
-Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, either create it manually or add the following lines to your code (even this obfuscates the code-example a bit):
-<pre><code>File dir = new File("output");
-// if the directory does not exist, create it
-if (!dir.exists()){
-	System.out.println("creating directory ./output");
-	boolean result = dir.mkdir();  
-	if(result) System.out.println("./output created");  
-}
+Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, either create it manually or add the following line to your code:
+<pre><code>Examples.createOutputFolder();
 </code></pre>
 
 
