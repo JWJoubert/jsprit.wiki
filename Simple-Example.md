@@ -10,7 +10,7 @@ This example covers
 
 [Add the latest snapshot to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-snapshot-to-your-pom).
 
-Assume the following problem. We can employ one vehicle(-type) located at (10,10) with a capacity of 2 to delivery four customers at [(5,7),(5,13),(15,7),(15,13)], each with a demand of 1. The employed vehicles need to return to their start-locations. Setting up this problem and solving it is as simple as coding the following lines: 
+Assume the following problem. We can employ one vehicle(-type) located at (10,10) with a capacity of 2 to delivery four customers at [(5,7),(5,13),(15,7),(15,13)], each with a demand of 1. All employed vehicles need to return to their start-location. Setting up this problem and solving it is as simple as coding the following lines: 
 
 First, build a vehicle with its vehicle-type:
 
