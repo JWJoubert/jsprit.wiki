@@ -10,7 +10,7 @@ VehicleType vehicleType = vehicleTypeBuilder.build();
  * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
  */
 VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
-vehicleBuilder.setLocationCoord(Coordinate.newInstance(10, 10));
+vehicleBuilder.setStartLocationCoordinate(Coordinate.newInstance(10, 10));
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
