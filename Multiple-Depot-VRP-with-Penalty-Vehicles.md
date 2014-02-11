@@ -96,7 +96,7 @@ To avoid this, just give your algorithm some space to search for a valid solutio
 <pre><code>vrpBuilder.addPenaltyVehicles(3, 50);
 </code></pre>
 
-This adds penalty vehicles with 3 times higher variable transport costs and fixed costs of 50.
+This adds penalty vehicles with 3 times higher variable transport costs and additional fixed costs of 50.
 The problem will be looking like this:
 
 ![p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem08.png)
