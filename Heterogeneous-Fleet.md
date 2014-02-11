@@ -58,13 +58,13 @@ To implement the above problem types you need to code:
  * here it is assumed the variable costs are dependent on distance (rather than time or any other measure)
  */
 VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("1",120).setCostPerDistance(1.0).build();
-VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
 
 VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("1",160).setCostPerDistance(1.2).build();
-VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
 
 VehicleTypeImpl vehicleType3 = VehicleTypeImpl.Builder.newInstance("1",300).setCostPerDistance(1.4).build();
-VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setLocationCoord(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
+VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
 
 //Use VehicleRoutingProblem.Builder to specify the problem
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
@@ -160,4 +160,3 @@ Have a look at [this example](https://github.com/jsprit/jsprit/blob/master/jspri
 For two algorithm-configuration (an extensive search and a greedy one) you can find benchmarking results for the above problem types [here](https://github.com/jsprit/jsprit/wiki/Benchmark-VRPH).
 
  
-
