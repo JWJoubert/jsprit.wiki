@@ -29,7 +29,7 @@ vehicleBuilder.setType(vehicleType);
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
 
-Define the deliveries now by coding:
+Second, Define the deliveries:
 <pre><code>/*
  * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
  * Note, that the builder allows chaining which makes building quite handy
