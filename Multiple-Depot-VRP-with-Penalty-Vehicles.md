@@ -91,65 +91,12 @@ Exception in thread "main" java.lang.IllegalStateException: given the vehicles, 
 	- if you deal with finite vehicles, and the available vehicles are already fully employed, no vehicle can be found anymore to transport the job [add penalty-vehicles]
 </samp></pre>
 
-To avoid this, just give your algorithm some space to search for a valid solution by allowing invalid solutions temporarily. Go back to the problem definition where you defined the vehicles and add penalty-vehicles to your problem. The vehicles are named penalty-vehicles here, since their employment is penalized with higher costs, e.g. higher fixed and variable costs. You determine the magnitude of the penalty.
+To avoid this, just give your algorithm some space to search for a valid solution by allowing invalid solutions temporarily. Just add the following line before you build the problem.
 
-<pre><code>/*
- * add vehicles with its depots
- * 2 depots with the following coordinates:
- * (-33,33), (33,-33)
- * 
- * each with 14 vehicles each with a capacity of 500 and a maximum duration of 310
- */
-int nuOfVehicles = 14;
-int capacity = 500;
-double maxDuration = 310;
-Coordinate firstDepotCoord = Coordinate.newInstance(-33, 33);
-Coordinate second = Coordinate.newInstance(33, -33);
-int depotCounter = 1;
-
-for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
-&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i&lt;nuOfVehicles;i++){
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String typeId = depotCounter + "_type";
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleType vehicleType = VehicleTypeImpl.Builder.newInstance(typeId,capacity).setCostPerDistance(1.0).build();
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_vehicle";
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance(vehicleId);
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(vehicleType)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vehicle vehicle = vehicleBuilder.build();
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(vehicle);
-	}
-&nbsp;&nbsp;&nbsp;&nbsp;/*
-&nbsp;&nbsp;&nbsp;&nbsp; * Define penalty-vehicles and their locations
-&nbsp;&nbsp;&nbsp;&nbsp; * here: at each depot penalty vehicles are introduced each with a fixed cost value of 50 and variable costs 
-&nbsp;&nbsp;&nbsp;&nbsp; * that are 3 time higher than the vehicles in your regular fleet
-&nbsp;&nbsp;&nbsp;&nbsp; * make sure your penaltyType has the same id as the types in your regular fleet (to mark the  
-&nbsp;&nbsp;&nbsp;&nbsp; * penaltyVehicleType as penalty-type for the vehicle-type you actually want to be penalized after 
-&nbsp;&nbsp;&nbsp;&nbsp; * the number of regular vehicles are exceeded).
-&nbsp;&nbsp;&nbsp;&nbsp; * Note that only one penalty vehicle is defined which can be employed as often as it is required.
-&nbsp;&nbsp;&nbsp;&nbsp; */
-&nbsp;&nbsp;&nbsp;&nbsp;VehicleType penaltyBaseType = VehicleTypeImpl.Builder.newInstance(depotCounter + "_type",capacity).setFixedCosts(50.0).setCostPerDistance(3.0).build();
-&nbsp;&nbsp;&nbsp;&nbsp;/*
-&nbsp;&nbsp;&nbsp;&nbsp;* to mark the penalty-type as penalty-type, wrap it with PenaltyVehicleType
-&nbsp;&nbsp;&nbsp;&nbsp;* to tell the fleetManager that this is not a regular but a penalty vehicle
-&nbsp;&nbsp;&nbsp;&nbsp;*/
-&nbsp;&nbsp;&nbsp;&nbsp;PenaltyVehicleType penaltyVehicleType = new PenaltyVehicleType(penaltyBaseType);
-
-&nbsp;&nbsp;&nbsp;&nbsp;String vehicleId = depotCounter + "_" + (i+1) + "_penaltyVehicle";
-&nbsp;&nbsp;&nbsp;&nbsp;VehicleImpl.Builder vehicleBuilder = VehicleImpl.Builder.newInstance(vehicleId);
-&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLocationCoord(depotCoord);  //defines the location of the vehicle and thus the depot
-
-&nbsp;&nbsp;&nbsp;&nbsp;//set the penaltyVehicleType
-&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setType(penaltyVehicleType)
-
-&nbsp;&nbsp;&nbsp;&nbsp;vehicleBuilder.setLatestArrival(maxDuration);
-&nbsp;&nbsp;&nbsp;&nbsp;Vehicle penaltyVehicle = vehicleBuilder.build();
-&nbsp;&nbsp;&nbsp;&nbsp;vrpBuilder.addVehicle(penaltyVehicle);
-
-&nbsp;&nbsp;&nbsp;&nbsp;depotCounter++;
-}
+<pre><code>vrpBuilder.addPenaltyVehicles(3, 50);
 </code></pre>
 
+This adds penalty vehicles with 3 times higher variable transport costs and fixed costs of 50.
 The problem will be looking like this:
 
 ![p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem08.png)
