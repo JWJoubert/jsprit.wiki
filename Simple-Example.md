@@ -75,7 +75,13 @@ VehicleRoutingProblemSolution bestSolution = Solutions.bestOf(solutions);
 </code></pre>
 
 Analysing the solution here, requires an output folder in your project-directory. If you do not have one, either create it manually or add the following line to your code:
-<pre><code>Examples.createOutputFolder();
+<pre><code>File dir = new File("output");
+// if the directory does not exist, create it
+if (!dir.exists()){
+	System.out.println("creating directory ./output");
+	boolean result = dir.mkdir();  
+	if(result) System.out.println("./output created");  
+}
 </code></pre>
 
 
