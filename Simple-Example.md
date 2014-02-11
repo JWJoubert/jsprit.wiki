@@ -74,7 +74,7 @@ Collection&lt;VehicleRoutingProblemSolution&gt; solutions = algorithm.searchSolu
 VehicleRoutingProblemSolution bestSolution = Solutions.bestOf(solutions);
 </code></pre>
 
-Analysing the solution here, requires an output folder in your prj-directory. If you do not have one, either create it manually or add the following line to your code:
+Analysing the solution here, requires an output folder in your project-directory. If you do not have one, either create it manually or add the following line to your code:
 <pre><code>Examples.createOutputFolder();
 </code></pre>
 
