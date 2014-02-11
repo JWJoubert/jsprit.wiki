@@ -32,7 +32,7 @@ VehicleType vehicleType = vehicleTypeBuilder.build();
  * to 0 by default).
  */
 VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
-vehicleBuilder.setLocationCoord(Coordinate.newInstance(40, 50));
+vehicleBuilder.setStartLocationCoordinate(Coordinate.newInstance(40, 50));
 vehicleBuilder.setLatestArrival(1236);
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
