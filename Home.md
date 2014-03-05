@@ -6,7 +6,7 @@ Setting up jsprit and the like.
 
 * [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
 * [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
-* [Examples of classical and idealized VRP/TSP problems](https://github.com/jsprit/jsprit/wiki/Classical-Problems-Examples)
+* [Examples of classical and idealized VRP/TSP](https://github.com/jsprit/jsprit/wiki/Classical-Problems-Examples)
 
 ## [Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic-and-Configuration)
 
