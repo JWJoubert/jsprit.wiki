@@ -23,7 +23,7 @@ First, build a vehicle with a capacity of 200. Its maximum operating time is 123
 <pre><code>/*
  * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 200
  */
-VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",200);
+VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType").addCapacityDimension(0,200);
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
 /*
@@ -45,7 +45,7 @@ Build services 1-6 now by coding:
  * Note, that the builder allows chaining which makes building quite handy
  */
 //define a service-builder and initialise it with serviceId=1 and demand=10
-Service.Builder sBuilder1 = Service.Builder.newInstance("1", 10);
+Service.Builder sBuilder1 = Service.Builder.newInstance("1").addSizeDimension(0,10);
 //set coordinate
 sBuilder1.setCoord(Coordinate.newInstance(45, 68))
 //set service-time
@@ -55,7 +55,7 @@ sBuilder1.setTimeWindow(TimeWindow.newInstance(912,967));
 //and build service
 Service service1 = sBuilder1.build();
 
-Service.Builder sBuilder2 = Service.Builder.newInstance("2", 30);
+Service.Builder sBuilder2 = Service.Builder.newInstance("2").addSizeDimension(0,30);
 sBuilder2.setCoord(Coordinate.newInstance(45, 70));
 sBuilder2.setServiceTime(90);
 sBuilder2.setTimeWindow(TimeWindow.newInstance(825,870));
