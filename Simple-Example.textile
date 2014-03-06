@@ -31,7 +31,7 @@ vehicleBuilder.setType(vehicleType);
 Vehicle vehicle = vehicleBuilder.build();
 </code></pre>
 
-Second, define the deliveries as services
+Second, define the deliveries as services. Make sure their size dimensions are in line with your vehicle capacity dimensions (thus here the weight-index is made final and also used to define services).
 <pre><code>/*
  * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
  * Note, that the builder allows chaining which makes building quite handy
