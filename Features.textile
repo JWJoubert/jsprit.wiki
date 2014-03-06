@@ -12,4 +12,5 @@
 - Visualization Tools
 - Active Development
 - Comprehensive Unit and Integration Tests
+- Comprehensive docs with a number of code examples
 - Open Source (LGPL License)
