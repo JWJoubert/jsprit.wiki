@@ -8,3 +8,7 @@
 - Service Times
 - Time Windows
 - Arbitrary Number of Additional Stateless and Stateful Constraints/Conditions
+
+- Visualization tools
+- Active development
+- Comprehensive unit and integration tests
