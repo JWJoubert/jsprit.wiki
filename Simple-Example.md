@@ -17,7 +17,7 @@ First, build a vehicle with its vehicle-type:
 <pre><code>/*
  * get a vehicle type-builder and build a type with the typeId "vehicleType" and a capacity of 2
  */
-VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType",2);
+VehicleTypeImpl.Builder vehicleTypeBuilder = VehicleTypeImpl.Builder.newInstance("vehicleType").addCapacityDimension(0,2);
 VehicleType vehicleType = vehicleTypeBuilder.build();
 
 /*
