@@ -9,6 +9,7 @@
 - Time Windows
 - Additional Stateless and Stateful Constraints/Conditions to Account for the Richness of Your Problem
 
-- Visualization tools
-- Active development
-- Comprehensive unit and integration tests
+- Visualization Tools
+- Active Development
+- Comprehensive Unit and Integration Tests
+- Open Source (LGPL License)
