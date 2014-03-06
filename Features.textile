@@ -7,7 +7,7 @@
 - Pickup and Deliveries
 - Service Times
 - Time Windows
-- Arbitrary Number of Additional Stateless and Stateful Constraints/Conditions
+- Additional Stateless and Stateful Constraints/Conditions to Account for the Richness of Your Problem
 
 - Visualization tools
 - Active development
