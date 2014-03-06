@@ -1,0 +1,10 @@
+- Infinite and Finite Fleets
+- Heterogeneous Fleet
+- Multiple Depots
+- Open Routes
+- Routes with Specified Start and End Locations
+- Multiple Capacity Dimensions/Compartments
+- Pickup and Deliveries
+- Service Times
+- Time Windows
+- Arbitrary Number of Additional Stateless and Stateful Constraints/Conditions
