@@ -11,13 +11,13 @@ The only difference compared to SimpleExample is the creation of shipments inste
 * 4: (15,13)->(14,11)
 */
 
-Shipment shipment1 = Shipment.Builder.newInstance("1",1).setPickupCoord(Coordinate.newInstance(5,7))
+Shipment shipment1 = Shipment.Builder.newInstance("1").addSizeDimension(0,1).setPickupCoord(Coordinate.newInstance(5,7))
 .setDeliveryCoord(Coordinate.newInstance(6, 9)).build();
-Shipment shipment2 = Shipment.Builder.newInstance("2", 1).setPickupCoord(Coordinate.newInstance(5,13))
+Shipment shipment2 = Shipment.Builder.newInstance("2").addSizeDimension(0,1).setPickupCoord(Coordinate.newInstance(5,13))
 .setDeliveryCoord(Coordinate.newInstance(6, 11)).build();
-Shipment shipment3 = Shipment.Builder.newInstance("3", 1).setPickupCoord(Coordinate.newInstance(15,7))
+Shipment shipment3 = Shipment.Builder.newInstance("3").addSizeDimension(0,1).setPickupCoord(Coordinate.newInstance(15,7))
 .setDeliveryCoord(Coordinate.newInstance(14, 9)).build();
-Shipment shipment4 = Shipment.Builder.newInstance("4", 1).setPickupCoord(Coordinate.newInstance(15,13))
+Shipment shipment4 = Shipment.Builder.newInstance("4").addSizeDimension(0,1).setPickupCoord(Coordinate.newInstance(15,13))
 .setDeliveryCoord(Coordinate.newInstance(14, 11)).build();
                 
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
