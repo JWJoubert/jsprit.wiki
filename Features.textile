@@ -9,6 +9,7 @@
 - Time Windows
 - Additional Stateless and Stateful Constraints/Conditions to Account for the Richness of Your Problem
 
+- Benchmarks against classical problem instances
 - Visualization Tools
 - Active Development
 - Comprehensive Unit and Integration Tests
