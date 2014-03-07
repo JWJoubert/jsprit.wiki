@@ -4,7 +4,7 @@
 - Open Routes
 - Routes with Specified Start and End Locations
 - Multiple Capacity Dimensions/Compartments
-- Pickup and Deliveries
+- Pickups and Deliveries
 - Service Times
 - Time Windows
 - Additional Stateless and Stateful Constraints/Conditions to Account for the Richness of Your Problem
