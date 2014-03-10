@@ -1,17 +1,17 @@
-- Infinite and Finite Fleets
-- Heterogeneous Fleet
-- Multiple Depots
-- Open Routes
-- Routes with Specified Start and End Locations
-- Multiple Capacity Dimensions/Compartments
-- Pickups and Deliveries
-- Service Times
-- Time Windows
-- Additional Stateless and Stateful Constraints/Conditions to Account for the Richness of Your Problem
+- infinite and finite fleets
+- heterogeneous fleet
+- multiple depots
+- open routes
+- routes with different start and end locations
+- multiple capacity dimensions/compartments
+- en-route pickups and deliveries
+- service times
+- time windows
+- possibility to define additional stateless and stateful constraints/conditions to account for the richness of your problem
 
-- Benchmarks Against Classical Problem Instances
-- Visualization Tools
-- Active Development
-- Comprehensive Unit and Integration Tests
-- Comprehensive Docs with a Number of Code Examples
-- Open Source (LGPL License)
+- benchmarks against classical problem instances
+- visualization tools
+- active development
+- comprehensive unit and integration tests
+- comprehensive docs with a number of code examples
+- open source (LGPLicence)
