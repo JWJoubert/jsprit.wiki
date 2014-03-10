@@ -27,3 +27,7 @@ Build the code (to develop it).
 ## Contributions
 
 If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
+
+## Roadmap
+
+Shows current/future developments. 
