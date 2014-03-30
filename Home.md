@@ -26,7 +26,7 @@ Build the code (to develop it).
 
 ## Contributions
 
-If you want to contribute (which would be great) or customize jsprit, checkout and build the code.
+If you want to contribute to jsprit (which would be great), fork, checkout and build the code, make changes, run your and jsprit's test case and make a pull request (see [help.github.contribute](https://help.github.com/articles/fork-a-repo for details)).
 
 ## [Roadmap](https://github.com/jsprit/jsprit/issues/milestones)
 
